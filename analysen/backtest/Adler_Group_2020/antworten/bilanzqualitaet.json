@@ -1,0 +1,28 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Kein eingeschränktes Testat und keine Korrekturen. Aber die Bilanz besteht überwiegend aus Immobilien zum beizulegenden Zeitwert (11,4 Mrd. EUR) plus 1,2 Mrd. EUR Goodwill, dessen erste Werthaltigkeitsprüfung erst 2021 stattfindet (Regel: ermessensintensive Bewertung mit hohem Bilanzanteil = gelb).",
+ "funde": [
+  {
+   "beschreibung": "Immobilien zum beizulegenden Zeitwert 11,4 Mrd. EUR",
+   "seite": 57,
+   "zitat": "Beizulegender Zeitwert der Immobilien (einschließlich Anzahlungen) 11.430.611",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Goodwill 1,2 Mrd. EUR, erster Impairment-Test erst 2021",
+   "seite": 38,
+   "zitat": "Die erste jährliche Prüfung auf Wertminderung soll im Jahr 2021 stattfin",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Gesamt-EBITDA enthält Zeitwerterhöhung von Entwicklungsprojekten",
+   "seite": 55,
+   "zitat": "Erhöhung des beizulegenden Zeitwerts von Build-to-Hold Entwicklungsprojekten 39.780",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Welche Gutachter bewerten das Portfolio und wie haben sich die Bewertungsannahmen verändert?",
+  "Wie ist der Goodwill auf die zahlungsmittelgenerierenden Einheiten verteilt?"
+ ]
+}

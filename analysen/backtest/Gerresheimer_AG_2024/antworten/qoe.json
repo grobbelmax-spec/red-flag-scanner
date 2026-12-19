@@ -1,0 +1,17 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 419.4,
+ "ebitda_seite": 11,
+ "ebitda_zitat": "Adjusted EBITDA 419.4 404.5 14.9",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Net financial debt (laut Unternehmen, inkl. Leasing, bereits saldiert)",
+   "betrag": 1100.3,
+   "art": "finanzschulden",
+   "seite": 15,
+   "zitat": "Net financial debt 1,100.3 924.3 176.0"
+  }
+ ]
+}

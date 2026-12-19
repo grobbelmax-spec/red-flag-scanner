@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Management stellt ausdrücklich fest, dass keine bestandsgefährdenden Risiken bestehen; kein Prüferhinweis.",
+ "funde": [
+  {
+   "beschreibung": "Keine bestandsgefährdenden Risiken",
+   "seite": 143,
+   "zitat": "weder einzeln noch in ihrer Gesamtheit einen bestandsgefährdenden Charakter",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist der ungenutzte Kreditrahmen?"
+ ]
+}

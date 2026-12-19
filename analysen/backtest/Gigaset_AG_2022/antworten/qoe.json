@@ -1,0 +1,31 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 17.9,
+ "ebitda_seite": 31,
+ "ebitda_zitat": "amounted to EUR 17.9 million for the 2022 financial year",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Bankdarlehen",
+   "betrag": 12.1,
+   "art": "finanzschulden",
+   "seite": 104,
+   "zitat": "The loan balance as of December 31, 2022 is EUR 12.1 million"
+  },
+  {
+   "bezeichnung": "Pensionsrückstellungen",
+   "betrag": 62.4,
+   "art": "schuldenaehnlich",
+   "seite": 158,
+   "zitat": "EUR 62.4 million (32.6% of consolidated total assets)"
+  },
+  {
+   "bezeichnung": "Zahlungsmittel",
+   "betrag": 21.5,
+   "art": "liquiditaet",
+   "seite": 32,
+   "zitat": "Cash and cash equivalents amounted to EUR 21.5 million as of December 31, 2022"
+  }
+ ]
+}

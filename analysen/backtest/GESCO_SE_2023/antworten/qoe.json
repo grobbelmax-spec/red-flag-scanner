@@ -1,0 +1,31 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 59.0,
+ "ebitda_seite": 180,
+ "ebitda_zitat": "erreichte 59,0 Mio. € (67,7 Mio. €)",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Verbindlichkeiten Kreditinstitute",
+   "betrag": 87.1,
+   "art": "finanzschulden",
+   "seite": 254,
+   "zitat": "Verbindlichkeiten Kreditinstitute 87.068"
+  },
+  {
+   "bezeichnung": "Leasingverbindlichkeiten",
+   "betrag": 18.0,
+   "art": "schuldenaehnlich",
+   "seite": 254,
+   "zitat": "Leasingverbindlichkeiten 18.007"
+  },
+  {
+   "bezeichnung": "Liquide Mittel",
+   "betrag": 34.5,
+   "art": "liquiditaet",
+   "seite": 183,
+   "zitat": "Die liquiden Mittel lagen zum Bilanzstichtag mit 34,5 Mio. €"
+  }
+ ]
+}

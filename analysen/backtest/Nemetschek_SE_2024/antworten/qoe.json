@@ -1,0 +1,24 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 257.7,
+ "ebitda_seite": 128,
+ "ebitda_zitat": "257,7 Mio. EUR, 30,3 %",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Finanzschulden",
+   "betrag": 500.3,
+   "art": "finanzschulden",
+   "seite": 120,
+   "zitat": "Summe Finanzschulden 500,3 6,9"
+  },
+  {
+   "bezeichnung": "Liquidität",
+   "betrag": 205.7,
+   "art": "liquiditaet",
+   "seite": 120,
+   "zitat": "Summe Liquidität 205,7 268,0"
+  }
+ ]
+}

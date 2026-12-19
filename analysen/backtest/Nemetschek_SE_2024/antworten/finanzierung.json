@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Covenants des Konsortialkredits eingehalten, keine Anzeichen für einen Ausfall. Net Debt 294,6 Mio. EUR bei 257,7 Mio. EUR EBITDA (ca. 1,1x).",
+ "funde": [
+  {
+   "beschreibung": "Covenants eingehalten",
+   "seite": 126,
+   "zitat": "wurden zum 31. Dezember 2024 eingehalten",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wann wird der Akquisitionskredit fällig und wie ist die Tilgung geplant?"
+ ]
+}

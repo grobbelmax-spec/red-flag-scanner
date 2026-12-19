@@ -1,0 +1,21 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Drei Kunden mit jeweils über 10 % stehen zusammen für 49 % des Umsatzes, knapp unter der 50-%-Grenze für rot. Alle Verträge sind vom Kunden jederzeit kündbar.",
+ "funde": [
+  {
+   "beschreibung": "Drei Kunden = 49 % des Umsatzes",
+   "seite": 12,
+   "zitat": "were derived from three customers comprising 49% of revenue",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Kündigung aus Zweckmäßigkeit möglich",
+   "seite": 12,
+   "zitat": "includes termination for convenience provisions",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie verteilen sich die 49 % auf die drei Kunden und wann laufen die Verträge aus?"
+ ]
+}

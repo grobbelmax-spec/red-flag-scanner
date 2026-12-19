@@ -1,0 +1,22 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Covenants werden laut Bericht eingehalten. Nettoverschuldung inkl. Leasing 1,2x EBITDA, deutlich unter der Regelgrenze von 3,0x.",
+ "funde": [
+  {
+   "beschreibung": "Covenants bei Tochtergesellschaften eingehalten",
+   "seite": 258,
+   "zitat": "Aufgrund der Einhaltung der Covenants durch die Tochter",
+   "schwere": "niedrig"
+  },
+  {
+   "beschreibung": "Net Debt / EBITDA 0,9x bzw. 1,2x inkl. IFRS 16",
+   "seite": 183,
+   "zitat": "liegt die Net Debt",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Welche Covenants gelten und wie groß ist der Spielraum?",
+  "Wann werden die Bankdarlehen fällig?"
+ ]
+}

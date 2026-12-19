@@ -72,18 +72,36 @@ Ergebnisse: [Foliensatz (PDF)](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_
 [PowerPoint](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_2025.pptx) ·
 [Onepager](analysen/Nemetschek_SE_2025/Onepager_Nemetschek_SE_2025.md)
 
-## Zwischenstand der Validierung
+## Validierung
 
+### 1. Ex-ante-Backtest: Warnsignale ein Jahr vor der Krise
+Bericht aus dem Jahr **vor** der Krise, bewertet nach [vorab festgelegten und committeten Regeln](backtest/bewertungsregeln.md),
+Firmennamen in den Anfragen anonymisiert. Details, Auslegungen und Grenzen: [backtest/ergebnisse.md](backtest/ergebnisse.md).
+
+| Unternehmen | Bericht | Was danach passierte | Rote Bereiche | Gesamturteil |
+|---|---|---|---|---|
+| VARTA (Batterien) | GB 2022 | 2024 StaRUG-Sanierung | Fortbestand, Finanzierung | Hohes Risiko |
+| Gigaset (Telekom-Hardware) | GB 2022 | 2023 Insolvenz | Finanzierung | Erhöhtes Risiko |
+| Adler Group (Immobilien) | GB 2020 | 2022 Testat verweigert | Finanzierung | Erhöhtes Risiko |
+| BigBear.ai (KI/Software) | 10-K 2023 | 2025 Korrektur dieses Abschlusses | Finanzierung | Erhöhtes Risiko |
+| Gerresheimer (Pharma-Verpackung) | GB 2024 | 2025/26 Bilanzierungskrise | Finanzierung | Erhöhtes Risiko |
+| GESCO (Vergleichsfirma) | GB 2023 | – | keine | Kein Hinweis |
+| Nemetschek (Vergleichsfirma) | GB 2024 | – | keine | Kein Hinweis |
+
+**Ergebnis:** In allen 5 Krisenfällen stand im Vorjahresbericht mindestens ein rotes Warnsignal, bei keiner Vergleichsfirma.
+Das Frühsignal kam fast immer aus der Finanzierung (Covenant-Brüche, Waiver, kurzfristige Fälligkeiten).
+Die späteren Bilanzierungsprobleme bei Adler, BigBear.ai und Gerresheimer waren im Vorjahresbericht dagegen *nicht* erkennbar.
+Eine reine Stichwortsuche ohne KI markierte alle 7 Berichte rot und trennt damit gar nicht.
+Grenzen: kleine Stichprobe, und der Bewerter kennt die Fälle (Rückschaufehler nur verringert, nicht ausgeschlossen).
+Folien und Belege: [analysen/backtest/](analysen/backtest/).
+
+### 2. Berichte mitten in der Krise
 | Bericht | Lage | Rote Bereiche | Gesamturteil |
 |---|---|---:|---|
 | Leoni AG 2022 | Restrukturierung (StaRUG) 2023 | 3 von 5 | Hohes Risiko |
 | Gerresheimer AG 2025 | Bilanzierungskrise, BaFin-Prüfung | 4 von 5 | Hohes Risiko |
 | BigBear.ai 2024 | Restatement, hohe Verluste | 2 von 5 | Hohes Risiko |
 | Nemetschek SE 2025 | gesund | 0 von 5 | Keine wesentlichen Red Flags |
-
-Ehrliche Einordnung: In allen drei Krisenfällen standen die Probleme bereits im jeweiligen Bericht. Das zeigt, dass
-das Tool vorhandene Warnsignale zuverlässig findet und belegt, aber noch nicht, dass es Krisen *vorab* erkennt.
-Dafür wären Berichte ein bis zwei Jahre vor der Krise nötig.
 
 ## Entstehung
 

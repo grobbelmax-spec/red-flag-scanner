@@ -1,0 +1,38 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 67.0,
+ "ebitda_seite": 50,
+ "ebitda_zitat": "EBITDA 66.986 282.179",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Schuldscheindarlehen",
+   "betrag": 250.0,
+   "art": "finanzschulden",
+   "seite": 52,
+   "zitat": "langfristige Schuldscheindarlehen in Höhe von 250,0 Mio. €"
+  },
+  {
+   "bezeichnung": "Konsortialkredit (vollständig gezogen)",
+   "betrag": 235.0,
+   "art": "finanzschulden",
+   "seite": 52,
+   "zitat": "die vollständige Kreditlinie des Konsortialkredites in Höhe von 235,0 Mio. € gezogen"
+  },
+  {
+   "bezeichnung": "Leasingverbindlichkeiten",
+   "betrag": 87.1,
+   "art": "schuldenaehnlich",
+   "seite": 166,
+   "zitat": "Leasingverbindlichkeiten 87.097 90.701"
+  },
+  {
+   "bezeichnung": "Zahlungsmittel",
+   "betrag": 108.7,
+   "art": "liquiditaet",
+   "seite": 163,
+   "zitat": "Zahlungsmittel und Zahlungsmitteläquivalente 108.709 73.107"
+  }
+ ]
+}

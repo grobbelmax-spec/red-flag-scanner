@@ -1,0 +1,21 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Die größten Kunden im Segment CoinPower haben ihren Abnahmemix geändert; der Segmentumsatz fiel um 47 %. Umsatzanteile einzelner Kunden werden nicht genannt, daher nur gelb.",
+ "funde": [
+  {
+   "beschreibung": "Große Kunden änderten ihren Abnahmemix",
+   "seite": 42,
+   "zitat": "Im TWS-Markt haben große Kunden ihren Batterie-Abnahmemix geänd",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Segmentumsatz CoinPower −47 %",
+   "seite": 57,
+   "zitat": "Umsatz (in T€) 136.552 257.612 -47,0%",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welcher Umsatzanteil entfällt auf die fünf größten Kunden?"
+ ]
+}

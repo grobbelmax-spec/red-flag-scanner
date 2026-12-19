@@ -1,0 +1,26 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 247.3,
+ "ebitda_seite": 55,
+ "ebitda_zitat": "Gesamt-EBITDA 247.349 95.887 89.639 20.051",
+ "anpassungen": [
+  {
+   "bezeichnung": "Zeitwerterhöhung Build-to-Hold-Projekte (nicht zahlungswirksam)",
+   "betrag": -39.8,
+   "einschaetzung": "fraglich",
+   "kommentar": "Bewertungsgewinn ist kein operativer Mittelzufluss",
+   "seite": 55,
+   "zitat": "Erhöhung des beizulegenden Zeitwerts von Build-to-Hold Entwicklungsprojekten 39.780"
+  }
+ ],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Nettofinanzverbindlichkeiten (laut Unternehmen, bereits saldiert)",
+   "betrag": 6150.3,
+   "art": "finanzschulden",
+   "seite": 57,
+   "zitat": "Nettofinanzverbindlichkeiten 6.150.293 893.106"
+  }
+ ]
+}

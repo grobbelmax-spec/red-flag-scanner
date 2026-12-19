@@ -1,0 +1,21 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Keine Testatseinschränkung, keine Korrektur. Der Prüfer nennt den Goodwill (676,4 Mio. EUR, 17,8 % der Bilanzsumme) als Key Audit Matter (Regel: ermessensintensive Bewertung mit hohem Bilanzanteil = gelb). Sonderaufwendungen von 27,7 Mio. EUR werden herausgerechnet, deutlich unter 20 % des EBITDA.",
+ "funde": [
+  {
+   "beschreibung": "Goodwill 17,8 % der Bilanzsumme, Key Audit Matter",
+   "seite": 88,
+   "zitat": "goodwill amounted to EUR 676.4 million and, at 17.8% of total assets",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Sonderaufwendungen 27,7 Mio. EUR",
+   "seite": 11,
+   "zitat": "Exceptional income and expenses including restructuring 27.7 9.2 18.5",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist der Puffer im Goodwill-Test je Einheit, vor allem bei Moulded Glass?"
+ ]
+}

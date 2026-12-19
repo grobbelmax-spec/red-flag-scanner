@@ -1,0 +1,28 @@
+{
+ "ampel": "rot",
+ "begruendung": "200 Mio. USD Wandelanleihe (fällig 2026) bei negativem EBITDA (−38,6 Mio. USD, bereinigt −3,2 Mio. USD). Der Verschuldungsgrad ist damit nicht darstellbar und wird wie > 4,0x gewertet. Covenants sind zum Stichtag eingehalten; der Revolver ist erst bei positivem Adjusted EBITDA verfügbar.",
+ "funde": [
+  {
+   "beschreibung": "Gesamtverschuldung 201 Mio. USD, fast nur Wandelanleihe",
+   "seite": 78,
+   "zitat": "Total debt 201,229 202,059",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Revolver erst bei positivem Adjusted EBITDA nutzbar",
+   "seite": 46,
+   "zitat": "the Company must report Adjusted EBITDA of at least one dollar",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Covenants zum Stichtag eingehalten",
+   "seite": 78,
+   "zitat": "the Company was in compliance with all covenants related to the Convertible Notes",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie soll die Wandelanleihe 2026 refinanziert oder zurückgezahlt werden?",
+  "Welche Verwässerung entsteht bei Wandlung?"
+ ]
+}

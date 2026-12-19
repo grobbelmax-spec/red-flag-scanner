@@ -1,0 +1,41 @@
+{
+ "einheit": "Mio. USD",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": -38.6,
+ "ebitda_seite": 75,
+ "ebitda_zitat": "EBITDA (38,556) (101,197) (107,444)",
+ "anpassungen": [
+  {
+   "bezeichnung": "Aktienvergütung",
+   "betrag": 18.7,
+   "einschaetzung": "fraglich",
+   "kommentar": "Echter Personalaufwand, wiederkehrend",
+   "seite": 75,
+   "zitat": "Equity-based compensation 18,671"
+  },
+  {
+   "bezeichnung": "Übrige Bereinigungen bis Adjusted EBITDA",
+   "betrag": 16.7,
+   "einschaetzung": "fraglich",
+   "kommentar": "Restbetrag der Überleitung, Einzelposten nicht geprüft",
+   "seite": 75,
+   "zitat": "Adjusted EBITDA $ (3,203) $ (17,085) $ 4,852"
+  }
+ ],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Total debt",
+   "betrag": 201.2,
+   "art": "finanzschulden",
+   "seite": 78,
+   "zitat": "Total debt 201,229 202,059"
+  },
+  {
+   "bezeichnung": "Cash and cash equivalents",
+   "betrag": 32.6,
+   "art": "liquiditaet",
+   "seite": 90,
+   "zitat": "Cash and cash equivalents $ 32,557 $ 12,632"
+  }
+ ]
+}

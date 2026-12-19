@@ -1,0 +1,15 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Konkrete, nicht bezifferte Verfahren werden genannt, u. a. ein Schiedsverfahren gegen frühere Käufer einer Tochter (Regel: Verfahren ohne Bezifferung = gelb).",
+ "funde": [
+  {
+   "beschreibung": "Verschiedene Rechtsstreitigkeiten und Schiedsverfahren",
+   "seite": 43,
+   "zitat": "is involved in various legal disputes in connection with its general operations",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Welche Verfahren haben einen Streitwert über 1 Mio. EUR?"
+ ]
+}

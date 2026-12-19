@@ -1,0 +1,28 @@
+{
+ "ampel": "rot",
+ "begruendung": "Der Abschlussprüfer weist auf eine wesentliche Unsicherheit zur Fortführung hin. Die Fortführung hängt an einer Sanierungsvereinbarung mit den Banken und am Erreichen der Budgetziele.",
+ "funde": [
+  {
+   "beschreibung": "Prüfer: wesentliche Unsicherheit zur Fortführung",
+   "seite": 187,
+   "zitat": "Wesentliche Unsicherheit im Zusammenhang mit der Fortführung der Unternehmenstätigkeit",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Bestandsgefährdendes Risiko im Sinne des HGB",
+   "seite": 187,
+   "zitat": "die ein bestandsgefährdendes Risiko im Sinne des § 322 Abs. 2 Satz 3 HGB darstellt",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Fortführung hängt an Sanierungsvereinbarung",
+   "seite": 64,
+   "zitat": "auf den Abschluss einer Sanierungsvereinbarung mit den finanzierenden Banken",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche Bedingungen enthält die Sanierungsvereinbarung?",
+  "Welche Budgetziele müssen erreicht werden und wie realistisch sind sie?"
+ ]
+}

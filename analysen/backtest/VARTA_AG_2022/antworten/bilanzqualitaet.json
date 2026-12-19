@@ -1,0 +1,15 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Der Covenant-Bruch löste Wertminderungstests aus; u. a. 30,4 Mio. EUR Wertminderung bei Large Cells. Ob die Wertminderungen über 10 % des Eigenkapitals liegen, ist auf den Seiten nicht belegt, daher gelb.",
+ "funde": [
+  {
+   "beschreibung": "Wertminderung Lithium-Ion Large Cells",
+   "seite": 125,
+   "zitat": "wurde eine Wertminderung von 30,4 Mio. € erfasst",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch waren alle Wertminderungen 2022 zusammen?"
+ ]
+}

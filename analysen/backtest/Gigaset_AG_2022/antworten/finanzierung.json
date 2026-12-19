@@ -1,0 +1,28 @@
+{
+ "ampel": "rot",
+ "begruendung": "Die Covenants wurden zum Ende 2021 und erneut 2022 nicht eingehalten; die Banken verzichteten auf ihr Kündigungsrecht und setzten die Tilgung mehrfach aus (Regel: Covenant-Bruch/Waiver = rot). Die Covenants wurden im März 2023 erneut angepasst.",
+ "funde": [
+  {
+   "beschreibung": "Covenant zum 31.12.2021 nicht eingehalten",
+   "seite": 103,
+   "zitat": "the covenant as of December 31, 2021, was not complied with",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Covenants 2022 absehbar nicht erfüllbar",
+   "seite": 104,
+   "zitat": "It was already foreseeable before the end of the year that the agreed covenants could not be fulfilled",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Tilgung bis Juni 2023 ausgesetzt",
+   "seite": 104,
+   "zitat": "the suspension of repayment was agreed with the financing banks through June 2023",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Covenants gelten nach März 2023 und wie groß ist der Spielraum?",
+  "Wie wird die Einmalzahlung der ausgesetzten Tilgungen ab Juli 2023 finanziert?"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Kein Prüferhinweis auf eine wesentliche Unsicherheit. Die Fortführungsannahme stützt sich laut Bericht aber ausdrücklich auf die Budgetplanung (Regel: Fortführung hängt an Planannahmen = gelb). Die Liquidität von 21,5 Mio. EUR muss zusätzlich die Kredittilgungen decken.",
+ "funde": [
+  {
+   "beschreibung": "Positive Fortführungsprognose auf Basis der Budgetplanung",
+   "seite": 79,
+   "zitat": "assumes a positive going-concern forecast based on the existing budget plan calculations",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Liquidität 21,5 Mio. EUR muss auch Tilgungen decken",
+   "seite": 69,
+   "zitat": "the cash and cash equivalents must also cover repayments in connection with the external financing",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Annahmen der Budgetplanung tragen die Fortführungsprognose?",
+  "Wie viel Liquiditätspuffer bleibt nach den Tilgungen 2023?"
+ ]
+}
