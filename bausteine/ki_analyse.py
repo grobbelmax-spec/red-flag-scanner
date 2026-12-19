@@ -9,6 +9,7 @@ der angegebenen Seite steht. So fallen erfundene Belege auf.
 
 import json
 import re
+import unicodedata
 
 from bausteine import kosten
 
@@ -62,7 +63,9 @@ def normalisieren(text: str) -> str:
     # Leerzeichen, Zeilenumbrüche und Silbentrennung angleichen, damit der Zitatvergleich fair ist
     # Unsichtbare Steuerzeichen und weiche Trennstriche aus der PDF-Umwandlung entfernen
     text = re.sub(r"[\x00-\x08\x0b-\x1f\u00ad]", "", text)
-    text = text.replace("-\n", "").lower()
+    # Ligaturen wie „ﬁ“ in normale Buchstaben zerlegen (NFKC)
+    text = unicodedata.normalize("NFKC", text)
+    text = re.sub(r"-[ \t]*\n\s*", "", text).lower()
     return re.sub(r"\s+", " ", text).strip()
 
 

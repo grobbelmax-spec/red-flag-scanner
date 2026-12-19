@@ -27,6 +27,23 @@ Ergebnisse: [Foliensatz (PDF)](analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pdf) 
 ![Red-Flag-Übersicht](docs/folie-uebersicht.png)
 ![Quality of Earnings light](docs/folie-qoe.png)
 
+## Beispiel: Gerresheimer AG, Geschäftsbericht 2025
+
+Damaliger MDAX-Konzern mit Bilanzierungskrise. Ergebnis des Scanners:
+
+- **4 von 5 Prüfbereichen rot:** Fortbestand, Finanzierung, Rechtliches (BaFin), Bilanzqualität
+- Erkannt: Hinweis des Abschlussprüfers auf wesentliche Unsicherheit zur Fortführung, Abhängigkeit vom Verkauf der
+  US-Tochter Centor, Verschuldungsgrad 4,95x mit ausgesetzten Covenants, zu früh erfasste Bill-and-Hold-Umsätze
+  (IAS-8-Korrektur), BaFin-Prüfung und Außerkraftsetzung interner Kontrollen
+- **Net Debt (eng) 2.012,9 Mio. €**, deckungsgleich mit der Angabe des Unternehmens. Konservativ (Sonderaufwendungen
+  nicht herausgerechnet, inkl. Pensionen) ergibt sich ein Verschuldungsgrad von 6,7x statt 4,95x
+- Alle 28 Belegzitate (23 Funde, 5 QoE-Zahlen) automatisch auf der genannten Seite bestätigt
+- Gelernt: Der Vorfilter fand die BaFin- und IAS-8-Seiten zunächst nicht; der Prüfkatalog wurde um diese Begriffe ergänzt
+
+Ergebnisse: [Foliensatz (PDF)](analysen/Gerresheimer_AG_2025/Folien_Gerresheimer_AG_2025.pdf) ·
+[PowerPoint](analysen/Gerresheimer_AG_2025/Folien_Gerresheimer_AG_2025.pptx) ·
+[Onepager](analysen/Gerresheimer_AG_2025/Onepager_Gerresheimer_AG_2025.md)
+
 ## Entstehung
 
 Fachliches Konzept, Prüfkatalog und Validierung: Max Grobbel. Der Code ist mit KI-Unterstützung (Claude) entstanden.

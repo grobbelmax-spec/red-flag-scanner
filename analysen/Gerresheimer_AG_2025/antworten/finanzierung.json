@@ -1,0 +1,41 @@
+{
+ "ampel": "rot",
+ "begruendung": "Die Nettofinanzschulden haben sich durch die Bormioli-Übernahme auf 2.012,9 Mio. Euro fast verdoppelt, der Verschuldungsgrad liegt bei 4,95x. Wegen der verspäteten Abschlussveröffentlichung gab es einen technischen Vertragsverstoß, die Covenants wurden bis August 2026 ausgesetzt, und ein Brückenkredit von 525 Mio. Euro läuft bis September 2027.",
+ "funde": [
+  {
+   "beschreibung": "Adjusted EBITDA-Leverage fast verdoppelt auf 4,95x",
+   "seite": 55,
+   "schwere": "hoch",
+   "zitat": "Zum Stichtag 30. November 2025 betrug das Adjusted EBITDA-Leverage 4,95x (Vorjahr: 2,61x, angepasst)"
+  },
+  {
+   "beschreibung": "Technischer Verstoß gegen Kreditverträge, Covenants für vier Stichtage ausgesetzt",
+   "seite": 109,
+   "schwere": "hoch",
+   "zitat": "des damit einhergehenden rein technischen Verstoßes gegen vertragliche Verpflichtungen wurden im April 2026 ergänzende Vereinbarungen mit den Finanzpartnern getroffen"
+  },
+  {
+   "beschreibung": "Neue Auflagen der Banken: Covenant-Grenze 4,75x und Mindestliquidität von 100 Mio. Euro",
+   "seite": 109,
+   "schwere": "mittel",
+   "zitat": "Zu diesen Bedingungen zählt u. a. ein Liquiditäts-Covenant, demnach eine Minimum-Liquidität von 100.000 Tsd. Euro vorzuhalten ist"
+  },
+  {
+   "beschreibung": "Nettofinanzschulden von 1.100,3 auf 2.012,9 Mio. Euro gestiegen, Brückenkredit 525 Mio. Euro",
+   "seite": 20,
+   "schwere": "hoch",
+   "zitat": "Nettofinanzschulden 2.012,9 1.100,3 912,6"
+  },
+  {
+   "beschreibung": "Fällige Schuldscheine über 338,5 Mio. Euro mit dem revolvierenden Kredit refinanziert",
+   "seite": 108,
+   "schwere": "mittel",
+   "zitat": "Die Gegenfinanzierung erfolgte über eine zusätzliche Inanspruchnahme des revolvierenden Darlehens in entsprechender Höhe"
+  }
+ ],
+ "fragen_management": [
+  "Wie sieht die geplante Refinanzierungsstruktur nach dem Centor-Verkauf aus, und welche Tranchen werden zuerst zurückgeführt?",
+  "Wie realistisch ist die Covenant-Grenze von 4,75x zum 30. November 2026 nach aktueller Planung?",
+  "Welche Kosten und Zinsaufschläge haben die Vereinbarungen vom April 2026 verursacht?"
+ ]
+}

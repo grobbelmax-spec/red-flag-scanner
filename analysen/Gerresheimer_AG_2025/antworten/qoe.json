@@ -1,0 +1,7 @@
+{"einheit":"Mio. EUR","ebitda_gefunden":true,"ebitda_berichtet":384.0,"ebitda_seite":14,"ebitda_zitat":"Adjusted EBITDA 384,0 388,0 –4,0",
+"anpassungen":[
+{"bezeichnung":"Sonderaufwendungen inkl. Restrukturierungen (vom Unternehmen herausgerechnet, wiederkehrend)","betrag":-71.8,"einschaetzung":"nachvollziehbar","kommentar":"Gerresheimer zeigt nur ein bereinigtes EBITDA. Die Sonderaufwendungen fallen jedes Jahr an (2024: 27,7) und werden konservativ wieder abgezogen.","seite":14,"zitat":"Sonderaufwendungen und -erträge inklusive Restrukturierungen –71,8 –27,7 –44,1"}],
+"net_debt_posten":[
+{"bezeichnung":"Finanzschulden (inkl. Leasing und Factoring)","betrag":2189.1,"art":"finanzschulden","seite":20,"zitat":"Finanzschulden 2.189,1 1.286,7 902,4"},
+{"bezeichnung":"Zahlungsmittel","betrag":176.2,"art":"liquiditaet","seite":20,"zitat":"Nettofinanzschulden 2.012,9 1.100,3 912,6"},
+{"bezeichnung":"Pensionsrückstellungen","betrag":90.4,"art":"schuldenaehnlich","seite":61,"zitat":"Rückstellungen für Pensionen und ähnliche Verpflichtungen (28) 90.389"}]}

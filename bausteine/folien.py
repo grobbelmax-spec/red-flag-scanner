@@ -52,7 +52,13 @@ def _erster_satz(text: str, max_zeichen: int) -> str:
     """Nimmt den ersten Satz, wenn er kurz genug ist, sonst wird gekürzt."""
     text = " ".join(str(text).split())
     # Satzende = Punkt nach einem Wort und vor einem Großbuchstaben ("Mio. €" zählt nicht)
-    satz = re.split(r"(?<=[a-zäöüß)]{2})\. (?=[A-ZÄÖÜ])", text)[0].rstrip(".") + "."
+    abkuerzungen = {"mio", "mrd", "tsd", "nr", "ca", "bzw", "vgl", "abs", "ziff", "dr", "prof", "st"}
+    satz = text
+    for treffer in re.finditer(r"([A-Za-zÄÖÜäöüß)]+)\. (?=[A-ZÄÖÜ])", text):
+        if treffer.group(1).lower() not in abkuerzungen and len(treffer.group(1)) > 1:
+            satz = text[:treffer.end() - 1]
+            break
+    satz = satz.rstrip(". ") + "."
     return satz if len(satz) <= max_zeichen else _kurz(text, max_zeichen)
 
 
@@ -185,7 +191,7 @@ def _executive_summary(praes, firma, jahr, ergebnisse, katalog, qoe, nummer):
     _text(folie, x + Inches(0.25), Inches(2.0), Inches(3.3), Inches(0.4), "KENNZAHLEN (QoE light)", 12, AKZENT, True)
     if qoe and qoe.get("ebitda_gefunden"):
         einheit = qoe.get("einheit", "")
-        werte = [("EBITDA berichtet", _zahl(qoe["ebitda_berichtet"])),
+        werte = [("EBITDA laut Bericht", _zahl(qoe["ebitda_berichtet"])),
                  ("EBITDA bereinigt (konservativ)", _zahl(qoe["ebitda_konservativ"])),
                  ("Net Debt (eng)", _zahl(qoe["net_debt_eng"])),
                  ("Net Debt (weit, inkl. schuldenähnlich)", _zahl(qoe["net_debt_weit"])),
@@ -334,7 +340,7 @@ def _bruecke(folie, x, y, b, h, schritte, einheit, titel):
               f"{vorzeichen}{_zahl(wert)}", 10, DUNKEL, True, PP_ALIGN.CENTER)
         _text(folie, int(x + i * spalte), y_oben + hoehe + Inches(0.1), int(spalte), Inches(0.6),
               _kurz(name, 40), 9, GRAU, ausrichtung=PP_ALIGN.CENTER)
-    _text(folie, x, y + Inches(0.35), b, Inches(0.3), f"in {einheit}", 9, GRAU)
+    _text(folie, x, y, b, Inches(0.35), f"in {einheit}", 9, GRAU, ausrichtung=PP_ALIGN.RIGHT)
 
 
 def _qoe_folie(praes, firma, jahr, qoe, nummer):
@@ -343,7 +349,7 @@ def _qoe_folie(praes, firma, jahr, qoe, nummer):
                           "Die KI liefert Beträge mit Seite und Zitat, die Rechnung macht der Code. "
                           "Konservativ zählen nur nachvollziehbare Bereinigungen.", firma, jahr, nummer)
     einheit = qoe.get("einheit", "")
-    schritte = [("EBITDA berichtet", qoe["ebitda_berichtet"], "summe")]
+    schritte = [("EBITDA laut Bericht", qoe["ebitda_berichtet"], "summe")]
     schritte += [(a["bezeichnung"], a["betrag"], "delta") for a in qoe["anpassungen"]
                  if a["einschaetzung"] == "nachvollziehbar"]
     schritte.append(("EBITDA konservativ", qoe["ebitda_konservativ"], "summe"))

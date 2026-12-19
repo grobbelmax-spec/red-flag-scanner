@@ -25,7 +25,7 @@ def _qoe_abschnitt(q: dict) -> list[str]:
         z.append("Kein Konzern-EBITDA im Bericht gefunden.")
     else:
         hinweis = "" if q["ebitda_zitat_geprueft"] else PRUEF_HINWEIS
-        z += [f"Berichtetes EBITDA: **{_zahl(q['ebitda_berichtet'])} {e}** (S. {q['ebitda_seite']}){hinweis}", "",
+        z += [f"EBITDA laut Bericht: **{_zahl(q['ebitda_berichtet'])} {e}** (S. {q['ebitda_seite']}){hinweis}", "",
               "| Bereinigung | Betrag | Einschätzung | Seite |", "|---|---:|---|---|"]
         for a in q["anpassungen"]:
             hinweis = "" if a["zitat_geprueft"] else " ⚠️"

@@ -1,4 +1,4 @@
 anthropic
-pypdf
+pypdf[crypto]   # [crypto]: viele Geschäftsberichte sind verschlüsselt (Kopierschutz)
 pyyaml
 python-pptx

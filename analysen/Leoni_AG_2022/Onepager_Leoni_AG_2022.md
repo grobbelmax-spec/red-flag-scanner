@@ -83,7 +83,7 @@ Erstellt am 19.12.2026 · Outside-in-Screening auf Basis des Geschäftsberichts,
 
 ## Quality of Earnings light
 
-Berichtetes EBITDA: **-344,2 Mio. EUR** (S. 147)
+EBITDA laut Bericht: **-344,2 Mio. EUR** (S. 147)
 
 | Bereinigung | Betrag | Einschätzung | Seite |
 |---|---:|---|---|
