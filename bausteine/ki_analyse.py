@@ -98,7 +98,7 @@ def ki_anfrage(client, system: str, nutzer_text: str, schema: dict, zaehler: kos
 
 
 def anfrage_kategorie(seiten: list[str], seitennummern: list[int], kategorie: dict, firma: str) -> str:
-    """Baut den Text, den die KI für eine Kategorie bekommt (für API und Abo-Modus gleich)."""
+    """Baut den Text, den die KI für eine Kategorie bekommt (für API und Export/Import-Modus gleich)."""
     pruefpunkte = "\n".join(f"- {p}" for p in kategorie["pruefpunkte"])
     return (
         f"Unternehmen: {firma}\n"
@@ -110,7 +110,7 @@ def anfrage_kategorie(seiten: list[str], seitennummern: list[int], kategorie: di
 
 
 def antwort_verarbeiten(ergebnis: dict | None, seiten: list[str]) -> dict:
-    """Prüft die Zitate einer KI-Antwort (egal ob von der API oder aus dem Abo-Modus)."""
+    """Prüft die Zitate einer KI-Antwort (egal ob von der API oder aus dem Export/Import-Modus)."""
     if ergebnis is None:
         return {"ampel": "keine_angaben", "begruendung": "Die KI hat die Analyse abgelehnt.",
                 "funde": [], "fragen_management": []}

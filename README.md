@@ -1,196 +1,150 @@
 # Red-Flag-Scanner für Geschäftsberichte
 
-**KI-gestütztes Outside-in-Screening auf Due-Diligence-Warnsignale.** Das Tool liest einen Geschäftsbericht,
-prüft ihn nach einem festen Prüfkatalog (Going Concern, Finanzierung/Covenants, Abhängigkeiten, Rechtsrisiken,
-Bilanzqualität) und erstellt einen Foliensatz im Stil eines DD-Berichts. Jeder Fund ist mit Seitenzahl und
-wörtlichem Zitat belegt, und der Code prüft automatisch, ob das Zitat wirklich auf der Seite steht.
-Dazu kommt ein „Quality of Earnings light“ (bereinigtes EBITDA, Net Debt inkl. schuldenähnlicher Posten),
-bei dem die KI nur Zahlen mit Beleg liefert und der Code rechnet.
+[![Tests](https://github.com/grobbelmax-spec/red-flag-scanner/actions/workflows/tests.yml/badge.svg)](https://github.com/grobbelmax-spec/red-flag-scanner/actions/workflows/tests.yml)
 
-Screening vor dem Datenraum, **kein Ersatz für eine Due Diligence**.
+**KI-gestütztes Outside-in-Screening auf Due-Diligence-Warnsignale.** Der Scanner liest einen Geschäftsbericht,
+prüft ihn nach einem festen Prüfkatalog (Fortbestand, Finanzierung/Covenants, Abhängigkeiten, Rechtliches,
+Bilanzqualität) und erstellt einen Foliensatz im Stil eines Red-Flag-Reports. Jeder Fund ist mit Seitenzahl und
+wörtlichem Zitat belegt, und der Code prüft automatisch, ob das Zitat wirklich auf dieser Seite steht.
+Dazu kommt ein *Quality of Earnings light*: bereinigtes EBITDA und Net Debt, bei dem das Sprachmodell nur belegte
+Zahlen liefert und der Code rechnet.
 
-## Beispiel: Leoni AG, Geschäftsbericht 2022
+Gedacht für die frühe Phase eines Deals, **vor** dem Datenraum. Es ersetzt keine Due Diligence.
 
-Leoni geriet 2023 in eine Restrukturierung nach StaRUG, die Aktionäre gingen leer aus. Der Scanner zeigt im Bericht 2022:
+> **English summary:** An LLM-assisted screening tool that reads annual reports and flags due-diligence red flags
+> (going concern, covenants, concentration, litigation, accounting quality). Every finding is backed by a page
+> reference and a verbatim quote that the code verifies. In an ex-ante backtest with pre-registered rules, the
+> prior-year report showed at least one red flag in 7 of 8 later crisis cases and in none of 4 healthy controls.
 
-- **3 von 5 Prüfbereichen rot:** Fortbestand, Finanzierung, Bilanzqualität
-- Erkannt: Hinweis des Abschlussprüfers auf wesentliche Unsicherheit zur Fortführung, gescheiterte Refinanzierung
-  durch den geplatzten Verkauf der Kabelsparte, 603 Mio. € Wertminderungen
-- **Net Debt (eng) 1.384,9 Mio. €**, deckungsgleich mit Leonis eigener Angabe; weit (inkl. Factoring) 1.850,9 Mio. €
-- Ehrlich: Abhängigkeiten nur gelb ohne Zahlen; ein Zitat mit falscher Seitenangabe wurde von der Zitatprüfung markiert
+## Ergebnis auf einen Blick
 
-Ergebnisse: [Foliensatz (PDF)](analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pdf) ·
-[PowerPoint](analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pptx) ·
-[Onepager](analysen/Leoni_AG_2022/Onepager_Leoni_AG_2022.md)
+![Ex-ante-Backtest: Ampeln je Bericht](docs/backtest-matrix.png)
 
-![Executive Summary](docs/folie-summary.png)
-![Red-Flag-Übersicht](docs/folie-uebersicht.png)
-![Quality of Earnings light](docs/folie-qoe.png)
+| | |
+|---|---|
+| Spätere Krisenfälle mit rotem Bereich **im Bericht des Vorjahres** | **7 von 8** |
+| Gesunde Vergleichsunternehmen mit rotem Bereich | **0 von 4** |
+| Reine Stichwortsuche ohne Bewertung (Vergleichsmaßstab) | 12 von 12 rot, trennt nicht |
+| Belegzitate, die der Code auf der genannten Seite bestätigt hat | alle (Abweichungen werden markiert) |
 
-## Beispiel: Gerresheimer AG, Geschäftsbericht 2025
+Das Frühsignal kam fast immer aus der **Finanzierung**: Covenant-Brüche, Waiver, kurzfristige Fälligkeiten ohne
+Anschlussfinanzierung, Verschuldungsgrad über 4x. Spätere **Bilanzierungsskandale** (Adler, GRENKE) waren im
+Vorjahresbericht dagegen nicht erkennbar. Methode, Auslegungen und Grenzen:
+[backtest/ergebnisse.md](backtest/ergebnisse.md).
 
-Damaliger MDAX-Konzern mit Bilanzierungskrise. Ergebnis des Scanners:
+## Was der Scanner liefert
 
-- **4 von 5 Prüfbereichen rot:** Fortbestand, Finanzierung, Rechtliches (BaFin), Bilanzqualität
-- Erkannt: Hinweis des Abschlussprüfers auf wesentliche Unsicherheit zur Fortführung, Abhängigkeit vom Verkauf der
-  US-Tochter Centor, Verschuldungsgrad 4,95x mit ausgesetzten Covenants, zu früh erfasste Bill-and-Hold-Umsätze
-  (IAS-8-Korrektur), BaFin-Prüfung und Außerkraftsetzung interner Kontrollen
-- **Net Debt (eng) 2.012,9 Mio. €**, deckungsgleich mit der Angabe des Unternehmens. Konservativ (Sonderaufwendungen
-  nicht herausgerechnet, inkl. Pensionen) ergibt sich ein Verschuldungsgrad von 6,7x statt 4,95x
-- Alle 28 Belegzitate (23 Funde, 5 QoE-Zahlen) automatisch auf der genannten Seite bestätigt
-- Gelernt: Der Vorfilter fand die BaFin- und IAS-8-Seiten zunächst nicht; der Prüfkatalog wurde um diese Begriffe ergänzt
+Je Unternehmen einen Foliensatz (PowerPoint und PDF) und einen Onepager:
+Executive Summary, Red-Flag-Übersicht, eine Folie je auffälligem Bereich, Quality of Earnings mit Überleitung,
+priorisierte Fragen an das Management und ein Anhang mit allen Belegstellen.
 
-Ergebnisse: [Foliensatz (PDF)](analysen/Gerresheimer_AG_2025/Folien_Gerresheimer_AG_2025.pdf) ·
-[PowerPoint](analysen/Gerresheimer_AG_2025/Folien_Gerresheimer_AG_2025.pptx) ·
-[Onepager](analysen/Gerresheimer_AG_2025/Onepager_Gerresheimer_AG_2025.md)
-
-## Beispiel: BigBear.ai Holdings, Jahresbericht 2024 (10-K, englisch)
-
-Börsennotiertes US-KI-Unternehmen. Test, ob das Tool auch englische US-Berichte verarbeitet:
-
-- **2 von 5 Prüfbereichen rot:** Abhängigkeiten, Bilanzqualität; Fortbestand und Finanzierung gelb, Rechtliches grün
-- Erkannt: Restatement der Abschlüsse 2022/2023 (Wandlungsrecht der Anleihe 2026 falsch bilanziert), nicht wirksame
-  interne Kontrollen, 85 Mio. USD Goodwill-Abschreibung, vier Kunden mit zusammen 52 % des Umsatzes
-- **QoE:** Das Tool rechnet mit allen Bereinigungen genau das Adjusted EBITDA des Unternehmens nach (−2,4 Mio. USD).
-  Ohne aktienbasierte Vergütung und wiederkehrende „Einmalposten“ bleibt es bei **−36,6 Mio. USD**
-- Kein Going-Concern-Hinweis: Das Tool zeigt hier bewusst nicht rot
-- Gelernt: Englische Suchbegriffe ergänzt (material weakness, restatement, substantial doubt, concentration u. a.)
-
-Ergebnisse: [Foliensatz (PDF)](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pdf) ·
-[PowerPoint](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pptx) ·
-[Onepager](analysen/BigBear.ai_Holdings_2024/Onepager_BigBear.ai_Holdings_2024.md)
-
-## Gegenprobe: Nemetschek SE, Geschäftsbericht 2025
-
-Gesunder MDAX-Konzern als Kontrollfall. Ein brauchbares Screening darf hier nicht anschlagen:
-
-- **0 von 5 Prüfbereichen rot, alle grün:** kein Prüferhinweis, keine Bilanzkorrekturen, kein Kunde mit wesentlichem Umsatzanteil
-- Net Debt 107,5 Mio. € (deckungsgleich mit der Unternehmensangabe), Verschuldungsgrad 0,3x
-- Einziger Beobachtungspunkt: geringer Puffer im Goodwill-Test des Segments Manage (59,7 Mio. €)
-
-Ergebnisse: [Foliensatz (PDF)](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_2025.pdf) ·
-[PowerPoint](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_2025.pptx) ·
-[Onepager](analysen/Nemetschek_SE_2025/Onepager_Nemetschek_SE_2025.md)
-
-## Validierung
-
-### 1. Ex-ante-Backtest: Warnsignale ein Jahr vor der Krise
-Bericht aus dem Jahr **vor** der Krise, bewertet nach [vorab festgelegten und committeten Regeln](backtest/bewertungsregeln.md),
-Firmennamen in den Anfragen anonymisiert. Details, Auslegungen und Grenzen: [backtest/ergebnisse.md](backtest/ergebnisse.md).
-
-| Unternehmen | Bericht | Was danach passierte | Rote Bereiche | Gesamturteil |
-|---|---|---|---|---|
-| VARTA (Batterien) | GB 2022 | 2024 StaRUG-Sanierung | Fortbestand, Finanzierung | Hohes Risiko |
-| Gigaset (Telekom-Hardware) | GB 2022 | 2023 Insolvenz | Finanzierung | Erhöhtes Risiko |
-| Adler Group (Immobilien) | GB 2020 | 2022 Testat verweigert | Finanzierung | Erhöhtes Risiko |
-| BigBear.ai (KI/Software) | 10-K 2023 | 2025 Korrektur dieses Abschlusses | Finanzierung | Erhöhtes Risiko |
-| Gerresheimer (Pharma-Verpackung) | GB 2024 | 2025/26 Bilanzierungskrise | Finanzierung | Erhöhtes Risiko |
-| GESCO (Vergleichsfirma) | GB 2023 | – | keine | Kein Hinweis |
-| Nemetschek (Vergleichsfirma) | GB 2024 | – | keine | Kein Hinweis |
-
-**Ergebnis:** In allen 5 Krisenfällen stand im Vorjahresbericht mindestens ein rotes Warnsignal, bei keiner Vergleichsfirma.
-Das Frühsignal kam fast immer aus der Finanzierung (Covenant-Brüche, Waiver, kurzfristige Fälligkeiten).
-Die späteren Bilanzierungsprobleme bei Adler, BigBear.ai und Gerresheimer waren im Vorjahresbericht dagegen *nicht* erkennbar.
-Eine reine Stichwortsuche ohne KI markierte alle 7 Berichte rot und trennt damit gar nicht.
-Grenzen: kleine Stichprobe, und der Bewerter kennt die Fälle (Rückschaufehler nur verringert, nicht ausgeschlossen).
-Folien und Belege: [analysen/backtest/](analysen/backtest/).
-
-### 2. Berichte mitten in der Krise
-| Bericht | Lage | Rote Bereiche | Gesamturteil |
-|---|---|---:|---|
-| Leoni AG 2022 | Restrukturierung (StaRUG) 2023 | 3 von 5 | Hohes Risiko |
-| Gerresheimer AG 2025 | Bilanzierungskrise, BaFin-Prüfung | 4 von 5 | Hohes Risiko |
-| BigBear.ai 2024 | Restatement, hohe Verluste | 2 von 5 | Hohes Risiko |
-| Nemetschek SE 2025 | gesund | 0 von 5 | Keine wesentlichen Red Flags |
-
-## Entstehung
-
-Fachliches Konzept, Prüfkatalog und Validierung: Max Grobbel. Der Code ist mit KI-Unterstützung (Claude) entstanden.
-Die Geschäftsberichte selbst sind nicht im Repository enthalten.
-
-## So funktioniert es
-
-| Schritt | Datei | Was passiert |
+| Executive Summary | Red-Flag-Übersicht | Quality of Earnings |
 |---|---|---|
-| 1 | `bausteine/pdf_lesen.py` | Text jeder Seite aus dem PDF ziehen |
-| 2 | `bausteine/vorfilter.py` | Pro Kategorie die Seiten mit den meisten Suchbegriffen finden |
-| – | `bausteine/kosten.py` | Kosten vor dem Lauf schätzen, danach tatsächliche Kosten zählen |
-| 3 | `bausteine/ki_analyse.py` | Claude bewertet die Seiten nach dem Prüfkatalog; der Code prüft danach, ob jedes Zitat wirklich auf der Seite steht |
-| 3 (Abo) | `bausteine/abo_modus.py` | Ohne API: Anfragen als Dateien exportieren, Claude antwortet im Chat, Antworten werden geprüft und eingelesen |
-| 3a | `bausteine/qoe.py` | Quality of Earnings light: KI sucht EBITDA, Bereinigungen und Schuldenposten mit Beleg, **der Code rechnet** |
-| 3b | `bausteine/demo.py` | Ohne KI: Stichwort-Baseline (zum Ausprobieren und als Vergleichsmaßstab) |
-| 4 | `bausteine/bericht.py` | Onepager (`ergebnisse/<Firma>_<Jahr>.md`) und Sammeltabelle (`ergebnisse/uebersicht.csv`) |
-| 5 | `bausteine/auswertung.py` | Trefferquote gegen deine Prüfung von Hand und Backtest |
+| ![Executive Summary](docs/folie-summary.png) | ![Red-Flag-Übersicht](docs/folie-uebersicht.png) | ![Quality of Earnings light](docs/folie-qoe.png) |
 
-Was geprüft wird, steht in **`pruefkatalog.yaml`**. Für ein anderes Thema eine Kopie anlegen
-und mit `--katalog` aufrufen; der Code bleibt gleich.
+*Beispiel: Leoni AG, Geschäftsbericht 2022.*
 
-## Einrichten (einmalig, Mac-Terminal)
+## Fallstudien: Berichte mitten in der Krise
+
+| Bericht | Lage | Rote Bereiche | Was der Scanner belegt | Ergebnisse |
+|---|---|:---:|---|---|
+| **Leoni AG 2022** (Autozulieferer) | 2023 StaRUG-Sanierung | 3 von 5 | Prüferhinweis zur Fortführung, geplatzter Verkauf als Refinanzierungsbaustein, 603 Mio. € Wertminderungen; Net Debt 1.384,9 Mio. € wie vom Unternehmen ausgewiesen | [Folien](analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pdf) · [Onepager](analysen/Leoni_AG_2022/Onepager_Leoni_AG_2022.md) |
+| **Gerresheimer AG 2025** (Pharma-Verpackung, damals MDAX) | Bilanzierungskrise, BaFin-Prüfung | 4 von 5 | Prüferhinweis zur Fortführung, ausgesetzte Covenants, zu früh erfasste Bill-and-Hold-Umsätze (IAS 8); Verschuldungsgrad konservativ 6,7x statt 4,95x | [Folien](analysen/Gerresheimer_AG_2025/Folien_Gerresheimer_AG_2025.pdf) · [Onepager](analysen/Gerresheimer_AG_2025/Onepager_Gerresheimer_AG_2025.md) |
+| **BigBear.ai 2024** (KI/Software, 10-K, englisch) | Restatement, hohe Verluste | 2 von 5 | Korrektur früherer Abschlüsse, Schwächen im Kontrollsystem, 4 Kunden mit 52 % des Umsatzes; Adjusted EBITDA exakt nachgerechnet (−2,4 Mio. USD), konservativ −36,6 Mio. USD | [Folien](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pdf) · [Onepager](analysen/BigBear.ai_Holdings_2024/Onepager_BigBear.ai_Holdings_2024.md) |
+| **Nemetschek SE 2025** (Software, MDAX) | gesund (Gegenprobe) | 0 von 5 | Keine Warnsignale; Net Debt 107,5 Mio. € wie ausgewiesen, Verschuldungsgrad 0,3x | [Folien](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_2025.pdf) · [Onepager](analysen/Nemetschek_SE_2025/Onepager_Nemetschek_SE_2025.md) |
+
+Die 12 Backtest-Analysen mit Folien, Onepagern und allen Bewertungen liegen unter [analysen/backtest/](analysen/backtest/).
+
+## Methodik in Kürze
+
+1. **Vorfilter:** Je Prüfbereich werden aus 150–350 Seiten die relevantesten ausgewählt (Suchbegriffe aus dem Prüfkatalog).
+2. **Bewertung:** Ein Sprachmodell bewertet diese Seiten nach festen Regeln und antwortet in einem strengen JSON-Schema.
+3. **Zitatprüfung:** Der Code prüft jedes Zitat wörtlich gegen die Seite. Erfundene Belege fallen auf.
+4. **Quality of Earnings light:** Das Modell liefert nur belegte Zahlen, Bereinigungen und Net Debt rechnet der Code.
+5. **Gesamturteil:** feste Regel, ab zwei roten Bereichen „Hohes Risiko“.
+
+Ausführlich: [docs/methodik.md](docs/methodik.md). Die Regeln des Backtests wurden vor der ersten Analyse
+festgelegt und committet: [backtest/bewertungsregeln.md](backtest/bewertungsregeln.md).
+
+## Aufbau
+
+| Datei | Aufgabe |
+|---|---|
+| `scanner.py` | Einstiegspunkt, steuert den Ablauf |
+| `pruefkatalog.yaml` | Prüfbereiche, Suchbegriffe und Bewertungsregeln (austauschbar) |
+| `bausteine/pdf_lesen.py` | Text je Seite aus PDF oder Textdatei |
+| `bausteine/vorfilter.py` | Seitenauswahl je Prüfbereich |
+| `bausteine/ki_analyse.py` | Bewertung über die Claude API, Antwortschema, Zitatprüfung |
+| `bausteine/abo_modus.py` | Export/Import-Modus ohne API, inklusive Schemaprüfung |
+| `bausteine/qoe.py` | Quality of Earnings light |
+| `bausteine/demo.py` | Stichwort-Baseline ohne Sprachmodell |
+| `bausteine/kosten.py` | Kostenschätzung vor jedem API-Lauf |
+| `bausteine/bericht.py`, `bausteine/folien.py` | Onepager, Sammeltabelle und Foliensatz |
+| `bausteine/auswertung.py`, `auswerten.py` | Abgleich mit manueller Prüfung und Backtest |
+| `tests/` | Tests für Zitatprüfung, QoE-Rechnung, Gesamturteil, Vorfilter und Schemaprüfung |
+
+## Installation
+
+Python 3.10 oder neuer.
 
 ```bash
-cd Pfad/zu/red-flag-scanner
-python3 -m venv .venv            # eigene Python-Umgebung anlegen
-source .venv/bin/activate        # aktivieren (bei jedem neuen Terminal wiederholen)
-pip install -r requirements.txt  # benötigte Pakete installieren
+git clone https://github.com/grobbelmax-spec/red-flag-scanner.git
+cd red-flag-scanner
+python3 -m venv .venv && source .venv/bin/activate
+pip install -r requirements.txt
 ```
 
-Erst für Läufe über die API nötig (der Abo-Modus braucht das nicht): Konto in der Claude Console (getrennt von claude.ai, Abrechnung nach Verbrauch).
-Dann `ant auth login` (Anmeldung im Browser) oder einen API-Key setzen: `export ANTHROPIC_API_KEY="..."`
+Für den API-Modus wird ein Zugang zur Claude API benötigt (`ant auth login` oder `ANTHROPIC_API_KEY`).
+Stichwort-Baseline und Export/Import-Modus laufen ohne API.
 
-## Benutzen
+## Nutzung
 
-Geschäftsberichte als PDF (oder bereits extrahierten Text als .txt, Seiten werden an der Kopfzeile mit Seitenzahl erkannt) in den Ordner `berichte/` legen.
+Geschäftsbericht als PDF in den Ordner `berichte/` legen.
 
 ```bash
-# Kostenlos: Vorfilter + geschätzte Kosten
-python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --ohne-ki
-
-# Kostenlos: kompletter Durchlauf mit Stichwort-Baseline statt KI
+# Ohne Sprachmodell: Stichwort-Baseline, kompletter Durchlauf bis zum Foliensatz
 python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --demo
 
-# Abo-Modus (Standard für private Nutzung, keine API-Kosten)
-python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe --export
-#   -> Claude bearbeitet arbeit/Beispiel_AG_2025/anfragen/*.md und legt antworten/*.json ab
-python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe --import
-
-# Über die API (fragt vorher nach, kostet Geld; erst für die Demo am Ende)
+# API-Modus (schätzt vorher die Kosten und fragt nach)
 python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe
 
-# Auswertung: Trefferquote und Backtest (kostenlos)
+# Export/Import-Modus ohne API
+python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe --export
+#   Anfragen in arbeit/Beispiel_AG_2025/anfragen/ beantworten, Antworten als JSON nach antworten/
+python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe --import
+
+# Auswertung gegen manuelle Prüfung und Backtest-Liste (Vorlagen in vorlagen/)
 python3 auswerten.py
 ```
 
-Für die Auswertung die Vorlagen aus `vorlagen/` in den Hauptordner kopieren und ausfüllen:
-- `pruefung_von_hand.csv`: deine eigene Ampel je Firma, Jahr und Kategorie
-- `backtest.csv`: welche Firmen später in Schieflage gerieten (`ja`/`nein`)
+Ein fiktives Beispiel zum Ausprobieren liegt in `beispiele/`.
 
-Die Auswertung zeigt KI und Stichwort-Baseline nebeneinander, also ob die KI wirklich mehr bringt.
+## Tests
 
-`beispiele/` enthält ein fiktives Test-PDF, die Anfragen und Antworten aus dem Abo-Modus
-(`beispiele/arbeit/`) und die daraus erzeugten Onepager (mit Bewertung und als Demo ohne KI).
+```bash
+pip install pytest
+pytest
+```
 
-## Abo-Modus: so läuft es im Chat
+## Grenzen
 
-1. Max gibt Claude im Projekt einen Geschäftsbericht (PDF).
-2. Claude führt `--export` aus, liest jede Anfrage-Datei und schreibt die Antwort als JSON
-   nach den Regeln und dem Format in der Anfrage. Zitate wörtlich von der genannten Seite.
-3. Claude führt `--import` aus. Das Programm prüft Format und Zitate, rechnet QoE
-   und schreibt Onepager und Tabelle. Falsches Format bricht mit einer klaren Fehlermeldung ab.
+- Outside-in-Screening: Der Scanner sieht nur, was das Unternehmen selbst veröffentlicht.
+- Kleine Validierungsstichprobe (12 Berichte im Backtest); ein Plausibilitätstest, kein statistischer Beweis.
+- Der Bewerter kannte die Backtest-Fälle. Vorab festgelegte Regeln, Platzhalter statt Firmennamen und die
+  Zitatpflicht verringern den Rückschaufehler, schließen ihn aber nicht aus.
+- Für Finanzdienstleister passen die Finanzierungskennzahlen nur eingeschränkt.
 
-## Stand / nächste Schritte
+## Weiterentwicklung
 
-- [x] PDF lesen, Vorfilter, KI-Analyse mit Zitatprüfung, Onepager + Tabelle
-- [x] Kostenschätzung und Kostenabfrage vor jedem KI-Lauf
-- [x] Demo-Modus / Stichwort-Baseline
-- [x] Quality of Earnings light (bereinigtes EBITDA, Net Debt eng/weit, Verschuldungsgrad)
-- [x] Auswertung: Abgleich mit Prüfung von Hand, Backtest
-- [x] Abo-Modus (Export/Import), mit Test-PDF komplett durchgespielt
-- [x] Erster echter Lauf: Leoni AG 2022 (`analysen/Leoni_AG_2022/`)
-- [ ] Weitere Berichte, Suchbegriffe und Prüfpunkte schärfen (Kategorie Abhängigkeiten: „abhängig“ trifft auch „Abhängigkeitsbericht“)
-- [ ] Prüfung von Hand an 5 Berichten, Backtest mit ca. 10 Firmen
-- [ ] Zum Schluss: Demo über die API
-- [ ] Optional: einfache Oberfläche (Streamlit)
+- Unabhängige Bewertung des Backtests (zweite Person oder Modell ohne Vorwissen) und mehr Vergleichsunternehmen
+- Zusätzlicher Prüfbereich für Governance-Signale (Related Parties, Prüferwechsel, Leerverkäufer-Berichte)
+- Vergleich über mehrere Jahre desselben Unternehmens (Trend statt Momentaufnahme)
+- Einfache Weboberfläche zum Hochladen eines Berichts
 
-## Foliensatz
+## Hinweise
 
-Jeder Lauf (Demo, Abo-Modus oder API) erzeugt neben dem Onepager eine PowerPoint-Datei im Stil eines Due-Diligence-Berichts: Titel, Executive Summary, Vorgehen, Red-Flag-Übersicht, eine Folie je roter oder gelber Kategorie, Quality of Earnings (Überleitungen als Wasserfall), Empfehlung mit priorisierten Managementfragen und Anhang mit allen Belegstellen. Code: `bausteine/folien.py`. Das Gesamturteil folgt einer festen Regel (ab 2 roten Kategorien „Hohes Risiko“). Beispiel: `analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pptx`.
+Konzept, Prüfkatalog, Bewertungsregeln und Validierung: Max Grobbel. Der Code ist mit KI-Unterstützung (Claude) entstanden.
+Die Geschäftsberichte selbst und Anfragen mit Seitenauszügen sind aus urheberrechtlichen Gründen nicht enthalten.
+Alle Analysen beruhen ausschließlich auf öffentlich verfügbaren Geschäftsberichten und stellen keine Anlageempfehlung dar.
+
+Lizenz: [MIT](LICENSE)

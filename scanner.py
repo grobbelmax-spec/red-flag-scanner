@@ -9,7 +9,7 @@ Aufruf im Terminal (im Ordner red-flag-scanner):
   Kostenlos, kompletter Durchlauf mit Stichwort-Baseline statt KI:
     python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --demo
 
-  Abo-Modus (kein API-Konto nötig, Bewertung durch Claude im Chat):
+  Export/Import-Modus (kein API-Konto nötig, Bewertung durch Claude im Chat):
     python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe --export
     ... Claude legt die Antworten in arbeit/Beispiel_AG_2025/antworten/ ab ...
     python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe --import
@@ -40,9 +40,9 @@ def main():
     modus = parser.add_mutually_exclusive_group()
     modus.add_argument("--ohne-ki", action="store_true", help="Nur Vorfilter und Kostenschätzung")
     modus.add_argument("--demo", action="store_true", help="Kompletter Durchlauf mit Stichwort-Baseline, ohne KI")
-    modus.add_argument("--export", action="store_true", help="Abo-Modus: Anfragen für Claude im Chat schreiben")
+    modus.add_argument("--export", action="store_true", help="Export/Import-Modus: Anfragen für Claude im Chat schreiben")
     modus.add_argument("--import", dest="importieren", action="store_true",
-                       help="Abo-Modus: Antworten von Claude einlesen und Bericht erstellen")
+                       help="Export/Import-Modus: Antworten von Claude einlesen und Bericht erstellen")
     parser.add_argument("--qoe", action="store_true", help="Zusätzlich Quality of Earnings light (nicht im Demo-Modus)")
     parser.add_argument("--ja", action="store_true", help="Kostenabfrage überspringen")
     args = parser.parse_args()
@@ -61,7 +61,7 @@ def main():
     for schluessel, seitennummern in auswahl.items():
         print(f"  {katalog[schluessel]['name']}: Seiten {seitennummern or '–'}")
 
-    # Abo-Modus, Teil 1: Anfragen schreiben und fertig
+    # Export/Import-Modus, Teil 1: Anfragen schreiben und fertig
     if args.export:
         from bausteine import ki_analyse, qoe
         ordner = abo_modus.arbeitsordner(args.firma, args.jahr)
@@ -78,7 +78,7 @@ def main():
         print(f"Antworten als JSON nach {ordner}/antworten/ legen, dann mit --import weitermachen.")
         return
 
-    # Kostenschätzung für einen Lauf über die API (im Abo-Modus irrelevant)
+    # Kostenschätzung für einen Lauf über die API (im Export/Import-Modus irrelevant)
     if not args.importieren:
         anfragen = [seiten_als_text(seiten, nrn) for nrn in auswahl.values() if nrn]
         if args.qoe:
@@ -95,7 +95,7 @@ def main():
     qoe_ergebnis = None
 
     if args.importieren:
-        # Abo-Modus, Teil 2: Antworten einlesen, prüfen, weiter wie beim API-Weg
+        # Export/Import-Modus, Teil 2: Antworten einlesen, prüfen, weiter wie beim API-Weg
         from bausteine import ki_analyse, qoe
         modus_name = "ki"
         ordner = abo_modus.arbeitsordner(args.firma, args.jahr)
@@ -164,5 +164,5 @@ def main():
 if __name__ == "__main__":
     try:
         main()
-    except ValueError as fehler:   # z. B. eine Antwort im Abo-Modus im falschen Format
+    except ValueError as fehler:   # z. B. eine Antwort im Export/Import-Modus im falschen Format
         print(f"Fehler: {fehler}")

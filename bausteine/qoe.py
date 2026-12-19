@@ -96,7 +96,7 @@ def qoe_seiten(seiten: list[str]) -> list[int]:
 
 
 def anfrage_qoe(seiten: list[str], firma: str) -> str | None:
-    """Baut den Text für die QoE-Anfrage (für API und Abo-Modus gleich)."""
+    """Baut den Text für die QoE-Anfrage (für API und Export/Import-Modus gleich)."""
     seitennummern = qoe_seiten(seiten)
     if not seitennummern:
         return None

@@ -1,12 +1,12 @@
 """
-Abo-Modus: KI-Schritt ohne API
+Export/Import-Modus: KI-Schritt ohne API
 ------------------------------
-Statt Claude über die API aufzurufen (kostet pro Nutzung), läuft die Bewertung
-im Chat mit dem normalen Claude-Abo:
+Statt Claude über die API aufzurufen (Abrechnung pro Nutzung), kann die Bewertung
+auch in einer Chat-Oberfläche erfolgen:
 
   1. scanner.py --export   schreibt pro Kategorie eine Anfrage-Datei (Anweisung,
                            Antwortformat, ausgewählte Seiten) nach arbeit/<Firma>_<Jahr>/anfragen/
-  2. Claude im Chat liest jede Anfrage und legt die Antwort als JSON-Datei nach
+  2. Das Sprachmodell im Chat liest jede Anfrage und legt die Antwort als JSON-Datei nach
                            arbeit/<Firma>_<Jahr>/antworten/<kategorie>.json
   3. scanner.py --import   liest die Antworten ein, prüft Format und Zitate,
                            rechnet QoE und schreibt Onepager und Tabelle.
