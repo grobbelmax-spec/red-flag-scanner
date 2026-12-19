@@ -143,7 +143,7 @@ pytest
 
 ## Hinweise
 
-Konzept, Prüfkatalog, Bewertungsregeln und Validierung: Max Grobbel. Der Code ist mit KI-Unterstützung (Claude) entstanden.
+Projektidee, fachliche Ausrichtung und Validierungsdesign: Max Grobbel. Code, Prüfkatalog und Bewertungsregeln sind mit KI-Unterstützung (Claude) entstanden; die Bewertung der Berichte erfolgte durch ein Sprachmodell im Export/Import-Modus und wird durch die automatische Zitatprüfung abgesichert.
 Die Geschäftsberichte selbst und Anfragen mit Seitenauszügen sind aus urheberrechtlichen Gründen nicht enthalten.
 Alle Analysen beruhen ausschließlich auf öffentlich verfügbaren Geschäftsberichten und stellen keine Anlageempfehlung dar.
 
