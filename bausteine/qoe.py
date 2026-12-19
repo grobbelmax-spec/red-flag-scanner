@@ -17,11 +17,12 @@ from bausteine.vorfilter import relevante_seiten_gruppen
 # Pro Gruppe holt der Vorfilter eigene Seiten, damit seltene Tabellen nicht untergehen
 SUCHGRUPPEN = [
     ["ebitda"],
-    ["sondereffekt", "einmaleffekt", "bereinigt", "adjusted"],
+    ["sondereffekt", "einmaleffekt", "bereinigt", "adjusted", "non-gaap"],
     ["wertminderung", "impairment", "veräußerungsgewinn", "erzielte gewinn"],
     ["nettofinanzschulden", "nettofinanzverschuldung", "nettoverschuldung", "net debt"],
-    ["finanzschulden", "finanzverbindlichkeiten", "liquide mittel", "zahlungsmittel"],
-    ["leasingverbindlichkeiten"],
+    ["finanzschulden", "finanzverbindlichkeiten", "liquide mittel", "zahlungsmittel",
+     "cash and cash equivalents", "convertible notes", "long-term debt", "total debt"],
+    ["leasingverbindlichkeiten", "lease liabilit"],
     ["pensionsrückstellungen", "rückstellungen für pensionen", "pensionsverpflichtungen"],
 ]
 SUCHBEGRIFFE = [b for gruppe in SUCHGRUPPEN for b in gruppe]

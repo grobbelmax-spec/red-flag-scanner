@@ -44,6 +44,22 @@ Ergebnisse: [Foliensatz (PDF)](analysen/Gerresheimer_AG_2025/Folien_Gerresheimer
 [PowerPoint](analysen/Gerresheimer_AG_2025/Folien_Gerresheimer_AG_2025.pptx) ·
 [Onepager](analysen/Gerresheimer_AG_2025/Onepager_Gerresheimer_AG_2025.md)
 
+## Beispiel: BigBear.ai Holdings, Jahresbericht 2024 (10-K, englisch)
+
+Börsennotiertes US-KI-Unternehmen. Test, ob das Tool auch englische US-Berichte verarbeitet:
+
+- **2 von 5 Prüfbereichen rot:** Abhängigkeiten, Bilanzqualität; Fortbestand und Finanzierung gelb, Rechtliches grün
+- Erkannt: Restatement der Abschlüsse 2022/2023 (Wandlungsrecht der Anleihe 2026 falsch bilanziert), nicht wirksame
+  interne Kontrollen, 85 Mio. USD Goodwill-Abschreibung, vier Kunden mit zusammen 52 % des Umsatzes
+- **QoE:** Das Tool rechnet mit allen Bereinigungen genau das Adjusted EBITDA des Unternehmens nach (−2,4 Mio. USD).
+  Ohne aktienbasierte Vergütung und wiederkehrende „Einmalposten“ bleibt es bei **−36,6 Mio. USD**
+- Kein Going-Concern-Hinweis: Das Tool zeigt hier bewusst nicht rot
+- Gelernt: Englische Suchbegriffe ergänzt (material weakness, restatement, substantial doubt, concentration u. a.)
+
+Ergebnisse: [Foliensatz (PDF)](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pdf) ·
+[PowerPoint](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pptx) ·
+[Onepager](analysen/BigBear.ai_Holdings_2024/Onepager_BigBear.ai_Holdings_2024.md)
+
 ## Entstehung
 
 Fachliches Konzept, Prüfkatalog und Validierung: Max Grobbel. Der Code ist mit KI-Unterstützung (Claude) entstanden.

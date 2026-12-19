@@ -1,0 +1,41 @@
+{
+ "ampel": "rot",
+ "begruendung": "Die Abschlüsse 2022, 2023 und mehrere Quartale mussten korrigiert werden, weil das Wandlungsrecht der Anleihe 2026 falsch bilanziert war. Das interne Kontrollsystem ist laut Management nicht wirksam; dazu kommen 85 Mio. USD Goodwill-Abschreibung und 107,7 Mio. USD Verlust aus Derivaten.",
+ "funde": [
+  {
+   "beschreibung": "Restatement früherer Jahres- und Quartalsabschlüsse",
+   "seite": 4,
+   "schwere": "hoch",
+   "zitat": "includes a restatement of the following financial statements"
+  },
+  {
+   "beschreibung": "Ursache: Wandlungsrecht der Anleihe 2026 hätte als Derivat bilanziert werden müssen",
+   "seite": 4,
+   "schwere": "hoch",
+   "zitat": "were ineligible for a scope exception from the bifurcation requirements of ASC 815-15 and, therefore, required bifurcation as a derivative"
+  },
+  {
+   "beschreibung": "Offenlegungskontrollen zum 31.12.2024 nicht wirksam (material weakness)",
+   "seite": 5,
+   "schwere": "hoch",
+   "zitat": "procedures were not effective as of December 31, 2024"
+  },
+  {
+   "beschreibung": "Goodwill-Abschreibung von 85 Mio. USD",
+   "seite": 77,
+   "schwere": "mittel",
+   "zitat": "Goodwill impairment 85,000 — 53,544"
+  },
+  {
+   "beschreibung": "Verlust aus Derivaten von 107,7 Mio. USD wird im Adjusted EBITDA herausgerechnet",
+   "seite": 77,
+   "schwere": "mittel",
+   "zitat": "Net increase in fair value of derivatives 107,658 7,361 (21,387)"
+  }
+ ],
+ "fragen_management": [
+  "Ist die material weakness inzwischen behoben, und hat der Prüfer das bestätigt?",
+  "Welche weiteren Instrumente (Warrants, Wandelanleihen) könnten künftig zu Derivate-Verlusten führen?",
+  "Wie wird sich der Goodwill aus der Pangiam-Übernahme entwickeln?"
+ ]
+}

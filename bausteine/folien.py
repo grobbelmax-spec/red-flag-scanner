@@ -344,8 +344,11 @@ def _bruecke(folie, x, y, b, h, schritte, einheit, titel):
 
 
 def _qoe_folie(praes, firma, jahr, qoe, nummer):
-    lev = f"{_zahl(qoe['leverage_weit'])}x" if qoe.get("leverage_weit") else "nicht sinnvoll (EBITDA ≤ 0)"
-    folie = _inhaltsfolie(praes, f"Quality of Earnings light: Verschuldungsgrad (weit) von {lev}",
+    if qoe.get("leverage_weit"):
+        titel = f"Quality of Earnings light: Verschuldungsgrad (weit) von {_zahl(qoe['leverage_weit'])}x"
+    else:
+        titel = "Quality of Earnings light: EBITDA auch konservativ bereinigt negativ"
+    folie = _inhaltsfolie(praes, titel,
                           "Die KI liefert Beträge mit Seite und Zitat, die Rechnung macht der Code. "
                           "Konservativ zählen nur nachvollziehbare Bereinigungen.", firma, jahr, nummer)
     einheit = qoe.get("einheit", "")

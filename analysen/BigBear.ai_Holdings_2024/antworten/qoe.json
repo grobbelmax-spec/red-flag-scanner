@@ -1,0 +1,65 @@
+{
+ "einheit": "Mio. USD",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": -260.6,
+ "ebitda_seite": 77,
+ "ebitda_zitat": "EBITDA (260,577) (38,493) (81,401)",
+ "anpassungen": [
+  {
+   "bezeichnung": "Verlust aus Derivaten (nicht zahlungswirksam)",
+   "betrag": 107.7,
+   "einschaetzung": "nachvollziehbar",
+   "kommentar": "Bewertungseffekt aus Warrants/Wandlungsrecht, kein operativer Cashflow",
+   "seite": 77,
+   "zitat": "Net increase in fair value of derivatives 107,658"
+  },
+  {
+   "bezeichnung": "Goodwill-Abschreibung",
+   "betrag": 85.0,
+   "einschaetzung": "nachvollziehbar",
+   "kommentar": "Einmalig, nicht zahlungswirksam",
+   "seite": 77,
+   "zitat": "Goodwill impairment 85,000"
+  },
+  {
+   "bezeichnung": "Verlust aus Anleiheumtausch",
+   "betrag": 31.3,
+   "einschaetzung": "nachvollziehbar",
+   "kommentar": "Finanzierungseffekt, nicht operativ",
+   "seite": 77,
+   "zitat": "Loss on extinguishment of debt 31,272"
+  },
+  {
+   "bezeichnung": "Aktienbasierte Vergütung",
+   "betrag": 21.1,
+   "einschaetzung": "fraglich",
+   "kommentar": "Wiederkehrender, echter Personalaufwand",
+   "seite": 77,
+   "zitat": "Equity-based compensation 21,127 18,671 10,865"
+  },
+  {
+   "bezeichnung": "Sonstige \"einmalige\" Posten (Strategie, Integration, Transaktion, Restrukturierung, Rechtsstreit, Lohnsteuer)",
+   "betrag": 13.1,
+   "einschaetzung": "fraglich",
+   "kommentar": "Fallen in ähnlicher Form jedes Jahr an",
+   "seite": 77,
+   "zitat": "Non-recurring strategic initiatives 6,459 3,025"
+  }
+ ],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Schulden (Nennwert, v. a. Wandelanleihen)",
+   "betrag": 200.8,
+   "art": "finanzschulden",
+   "seite": 80,
+   "zitat": "Total debt 200,818 201,229"
+  },
+  {
+   "bezeichnung": "Zahlungsmittel",
+   "betrag": 50.1,
+   "art": "liquiditaet",
+   "seite": 82,
+   "zitat": "Cash and cash equivalents at the end of the period $ 50,141 $ 32,557 $ 12,632"
+  }
+ ]
+}
