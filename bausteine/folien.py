@@ -170,8 +170,11 @@ def _titelfolie(praes, firma, jahr, modus):
 def _executive_summary(praes, firma, jahr, ergebnisse, katalog, qoe, nummer):
     farbe, urteil = gesamturteil(ergebnisse)
     rot = sum(1 for e in ergebnisse.values() if e["ampel"] == "rot")
-    folie = _inhaltsfolie(praes, f"Executive Summary: {rot} von {len(ergebnisse)} Prüfbereichen zeigen "
-                          "rote Warnsignale", None, firma, jahr, nummer)
+    if rot:
+        titel = f"Executive Summary: {rot} von {len(ergebnisse)} Prüfbereichen zeigen rote Warnsignale"
+    else:
+        titel = f"Executive Summary: Keine roten Warnsignale in {len(ergebnisse)} Prüfbereichen"
+    folie = _inhaltsfolie(praes, titel, None, firma, jahr, nummer)
     # Gesamturteil als farbiges Band
     _form(folie, MSO_SHAPE.RECTANGLE, RAND, Inches(1.85), Inches(8.0), Inches(0.7), PETROL_HELL)
     _form(folie, MSO_SHAPE.RECTANGLE, RAND, Inches(1.85), Inches(0.1), Inches(0.7), AMPEL_FARBE[farbe])

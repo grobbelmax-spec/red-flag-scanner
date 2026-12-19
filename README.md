@@ -60,6 +60,31 @@ Ergebnisse: [Foliensatz (PDF)](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.
 [PowerPoint](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pptx) ·
 [Onepager](analysen/BigBear.ai_Holdings_2024/Onepager_BigBear.ai_Holdings_2024.md)
 
+## Gegenprobe: Nemetschek SE, Geschäftsbericht 2025
+
+Gesunder MDAX-Konzern als Kontrollfall. Ein brauchbares Screening darf hier nicht anschlagen:
+
+- **0 von 5 Prüfbereichen rot, alle grün:** kein Prüferhinweis, keine Bilanzkorrekturen, kein Kunde mit wesentlichem Umsatzanteil
+- Net Debt 107,5 Mio. € (deckungsgleich mit der Unternehmensangabe), Verschuldungsgrad 0,3x
+- Einziger Beobachtungspunkt: geringer Puffer im Goodwill-Test des Segments Manage (59,7 Mio. €)
+
+Ergebnisse: [Foliensatz (PDF)](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_2025.pdf) ·
+[PowerPoint](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_2025.pptx) ·
+[Onepager](analysen/Nemetschek_SE_2025/Onepager_Nemetschek_SE_2025.md)
+
+## Zwischenstand der Validierung
+
+| Bericht | Lage | Rote Bereiche | Gesamturteil |
+|---|---|---:|---|
+| Leoni AG 2022 | Restrukturierung (StaRUG) 2023 | 3 von 5 | Hohes Risiko |
+| Gerresheimer AG 2025 | Bilanzierungskrise, BaFin-Prüfung | 4 von 5 | Hohes Risiko |
+| BigBear.ai 2024 | Restatement, hohe Verluste | 2 von 5 | Hohes Risiko |
+| Nemetschek SE 2025 | gesund | 0 von 5 | Keine wesentlichen Red Flags |
+
+Ehrliche Einordnung: In allen drei Krisenfällen standen die Probleme bereits im jeweiligen Bericht. Das zeigt, dass
+das Tool vorhandene Warnsignale zuverlässig findet und belegt, aber noch nicht, dass es Krisen *vorab* erkennt.
+Dafür wären Berichte ein bis zwei Jahre vor der Krise nötig.
+
 ## Entstehung
 
 Fachliches Konzept, Prüfkatalog und Validierung: Max Grobbel. Der Code ist mit KI-Unterstützung (Claude) entstanden.

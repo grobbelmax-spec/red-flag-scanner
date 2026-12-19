@@ -1,0 +1,5 @@
+{"einheit":"Mio. EUR","ebitda_gefunden":true,"ebitda_berichtet":371.1,"ebitda_seite":9,"ebitda_zitat":"EBITDA) stieg um 23,3 % auf 371,1 Mio",
+"anpassungen":[],
+"net_debt_posten":[
+{"bezeichnung":"Finanzschulden","betrag":359.5,"art":"finanzschulden","seite":142,"zitat":"Summe Finanzschulden 359,5 500,3"},
+{"bezeichnung":"Zahlungsmittel","betrag":252.0,"art":"liquiditaet","seite":142,"zitat":"Summe Liquidität 252,0 205,7"}]}
