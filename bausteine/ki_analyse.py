@@ -2,9 +2,11 @@
 Schritt 3: KI-Analyse mit Claude
 --------------------------------
 Pro Kategorie schicken wir die vorgefilterten Seiten an Claude und bekommen
-eine feste Struktur zurück (Ampel, Funde mit Seitenzahl und Zitat, Fragen
-an das Management). Danach prüfen wir selbst, ob jedes Zitat wirklich auf
-der angegebenen Seite steht. So fallen erfundene Belege auf.
+eine feste Struktur zurück: belegte Fakten (z. B. "Covenant gebrochen: ja,
+Seite, Zitat"), Funde mit Seitenzahl und Zitat und Fragen an das Management.
+Danach prüfen wir selbst, ob jedes Zitat wirklich auf der angegebenen Seite
+steht. Die Ampel vergibt nicht das Modell, sondern das Regelwerk in
+regeln.py aus den belegten Fakten.
 """
 
 import json
@@ -15,7 +17,9 @@ from bausteine import kosten
 
 MODELL = "claude-opus-5-5"
 
-# Die Antwortstruktur, an die sich Claude halten muss (JSON-Schema)
+# Die Antwortstruktur, an die sich Claude halten muss (JSON-Schema).
+# Für Prüfbereiche mit Regelwerk kommt "fakten" hinzu (siehe antwort_schema),
+# für eigene Prüfkataloge ohne Regelwerk vergibt das Modell die Ampel selbst.
 ANTWORT_SCHEMA = {
     "type": "object",
     "properties": {
@@ -47,9 +51,12 @@ Red-Flag-Screening auf Basis eines öffentlichen Geschäftsberichts (Outside-in,
 Regeln:
 - Stütze jede Aussage auf die mitgeschickten Seiten. Nichts ergänzen, was dort nicht steht.
 - "zitat" muss ein wörtlicher, kurzer Ausschnitt (max. 1-2 Sätze) von genau der angegebenen Seite sein.
-- Ampel: "rot" = wesentliches Risiko mit möglicher Kaufpreis- oder Vertragsrelevanz,
+- Wenn Fakten abgefragt werden: Beantworte jeden Fakt nur auf Basis der Seiten. Die Ampel berechnet
+  danach ein festes Regelwerk aus den belegten Fakten; ein Fakt ohne bestätigtes Zitat zählt nicht.
+- Sonst Ampel: "rot" = wesentliches Risiko mit möglicher Kaufpreis- oder Vertragsrelevanz,
   "gelb" = beobachten bzw. im Datenraum vertiefen, "gruen" = keine Auffälligkeiten,
   "keine_angaben" = die Seiten enthalten zu dieser Kategorie nichts Verwertbares.
+- "begruendung": 1-3 Sätze, die die wichtigsten Fakten zusammenfassen.
 - Formuliere 2-4 konkrete Fragen, die ein Käufer dem Management stellen würde.
 - Schreibe auf Deutsch, knapp und sachlich."""
 
@@ -97,13 +104,28 @@ def ki_anfrage(client, system: str, nutzer_text: str, schema: dict, zaehler: kos
     return json.loads(text)
 
 
-def anfrage_kategorie(seiten: list[str], seitennummern: list[int], kategorie: dict, firma: str) -> str:
+def antwort_schema(bereich: str) -> dict:
+    """Schema für einen Prüfbereich: mit Regelwerk ohne eigene Ampel, dafür mit Fakten."""
+    from bausteine import regeln
+    if bereich not in regeln.FAKTEN:
+        return ANTWORT_SCHEMA
+    eigenschaften = {k: v for k, v in ANTWORT_SCHEMA["properties"].items() if k != "ampel"}
+    eigenschaften["fakten"] = regeln.fakten_schema(bereich)
+    return {"type": "object", "properties": eigenschaften, "required": list(eigenschaften),
+            "additionalProperties": False}
+
+
+def anfrage_kategorie(seiten: list[str], seitennummern: list[int], kategorie: dict, firma: str,
+                      bereich: str | None = None) -> str:
     """Baut den Text, den die KI für eine Kategorie bekommt (für API und Export/Import-Modus gleich)."""
+    from bausteine import regeln
     pruefpunkte = "\n".join(f"- {p}" for p in kategorie["pruefpunkte"])
+    fakten = f"{regeln.fakten_anleitung(bereich)}\n\n" if bereich in regeln.FAKTEN else ""
     return (
         f"Unternehmen: {firma}\n"
         f"Kategorie: {kategorie['name']}\n\n"
         f"Prüfpunkte:\n{pruefpunkte}\n\n"
+        f"{fakten}"
         f"Relevante Seiten aus dem Geschäftsbericht:\n\n"
         f"{seiten_als_text(seiten, seitennummern)}"
     )
@@ -120,9 +142,17 @@ def antwort_verarbeiten(ergebnis: dict | None, seiten: list[str]) -> dict:
     return ergebnis
 
 
+def ampeln_anwenden(ergebnisse: dict, seiten: list[str], qoe: dict | None = None) -> None:
+    """Setzt für alle Prüfbereiche mit Fakten die Ampel nach dem Regelwerk (nach der QoE-Rechnung aufrufen)."""
+    from bausteine import regeln
+    for bereich, erg in ergebnisse.items():
+        if "fakten" in erg:
+            erg.update(regeln.ampel_berechnen(bereich, erg["fakten"], seiten, qoe))
+
+
 def kategorie_pruefen(client, seiten: list[str], seitennummern: list[int],
-                      kategorie: dict, firma: str, zaehler: kosten.Zaehler) -> dict:
+                      kategorie: dict, firma: str, zaehler: kosten.Zaehler, bereich: str | None = None) -> dict:
     """API-Weg: Anfrage bauen, an Claude schicken, Antwort prüfen."""
-    nutzer_text = anfrage_kategorie(seiten, seitennummern, kategorie, firma)
-    ergebnis = ki_anfrage(client, SYSTEM_PROMPT, nutzer_text, ANTWORT_SCHEMA, zaehler)
+    nutzer_text = anfrage_kategorie(seiten, seitennummern, kategorie, firma, bereich)
+    ergebnis = ki_anfrage(client, SYSTEM_PROMPT, nutzer_text, antwort_schema(bereich), zaehler)
     return antwort_verarbeiten(ergebnis, seiten)

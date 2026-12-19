@@ -212,12 +212,12 @@ def _executive_summary(praes, firma, jahr, ergebnisse, katalog, qoe, nummer):
 
 def _vorgehen(praes, firma, jahr, katalog, nummer):
     folie = _inhaltsfolie(praes, "Vorgehen: Vier Schritte vom Geschäftsbericht zur belegten Red-Flag-Liste",
-                          "Jeder Fund verweist auf Seite und wörtliches Zitat. Zahlen rechnet der Code, nicht die KI.",
+                          "Jeder Fund verweist auf Seite und wörtliches Zitat. Ampeln und Zahlen berechnet der Code, nicht die KI.",
                           firma, jahr, nummer)
     schritte = [("1  Lesen", "Geschäftsbericht seitenweise einlesen"),
                 ("2  Vorfiltern", "Pro Prüfbereich die relevantesten Seiten über Suchbegriffe finden"),
-                ("3  Bewerten", "KI bewertet die Seiten nach festem Prüfkatalog und Antwortschema"),
-                ("4  Prüfen", "Code prüft jedes Zitat wörtlich auf der genannten Seite")]
+                ("3  Fakten", "KI beantwortet feste Faktenfragen, jeweils mit Seite und Zitat"),
+                ("4  Prüfen", "Code prüft jedes Zitat und berechnet die Ampel nach festen Regeln")]
     b, x = Inches(2.95), RAND
     for titel, text in schritte:
         form = _form(folie, MSO_SHAPE.CHEVRON, x, Inches(1.95), b, Inches(0.8), PETROL)
@@ -277,7 +277,11 @@ def _uebersicht(praes, firma, jahr, ergebnisse, katalog, nummer):
 
 
 def _kategoriefolie(praes, firma, jahr, name, erg, nummer):
-    folie = _inhaltsfolie(praes, f"{name}: Ampel {AMPEL_TEXT[erg['ampel']]}", None, firma, jahr, nummer)
+    untertitel = None
+    if "ausloeser" in erg:   # Ampel aus dem Regelwerk: ausgelöste Regeln nennen
+        untertitel = "Regel: " + ("; ".join(t for _, t in erg["ausloeser"]) or "keine Regel ausgelöst")
+    folie = _inhaltsfolie(praes, f"{name}: Ampel {AMPEL_TEXT[erg['ampel']]}", _kurz(untertitel, 150) if untertitel
+                          else None, firma, jahr, nummer)
     # Einschätzung als Band oben
     _form(folie, MSO_SHAPE.RECTANGLE, RAND, Inches(1.85), Inches(8.0), Inches(0.85), PETROL_HELL)
     _form(folie, MSO_SHAPE.RECTANGLE, RAND, Inches(1.85), Inches(0.1), Inches(0.85), AMPEL_FARBE[erg["ampel"]])

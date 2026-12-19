@@ -66,8 +66,8 @@ def main():
         from bausteine import ki_analyse, qoe
         ordner = abo_modus.arbeitsordner(args.firma, args.jahr)
         anfragen = {s: (ki_analyse.SYSTEM_PROMPT,
-                        ki_analyse.anfrage_kategorie(seiten, nrn, katalog[s], args.firma),
-                        ki_analyse.ANTWORT_SCHEMA)
+                        ki_analyse.anfrage_kategorie(seiten, nrn, katalog[s], args.firma, s),
+                        ki_analyse.antwort_schema(s))
                     for s, nrn in auswahl.items() if nrn}
         if args.qoe:
             text = qoe.anfrage_qoe(seiten, args.firma)
@@ -102,7 +102,7 @@ def main():
         ergebnisse = {}
         fehlend = []
         for schluessel, seitennummern in auswahl.items():
-            antwort = abo_modus.einlesen(ordner, schluessel, ki_analyse.ANTWORT_SCHEMA)
+            antwort = abo_modus.einlesen(ordner, schluessel, ki_analyse.antwort_schema(schluessel))
             if not seitennummern:
                 antwort = {"ampel": "keine_angaben", "begruendung": "Keine passenden Seiten gefunden.",
                            "funde": [], "fragen_management": []}
@@ -118,6 +118,7 @@ def main():
             qoe_ergebnis = qoe.berechnen(daten, seiten) if daten else None
             if daten is None:
                 print("Hinweis: keine QoE-Antwort gefunden, Abschnitt wird ausgelassen.")
+        ki_analyse.ampeln_anwenden(ergebnisse, seiten, qoe_ergebnis)
     elif args.demo:
         # Schritt 3 (Demo): Stichwort-Baseline statt KI
         modus_name = "demo"
@@ -144,10 +145,12 @@ def main():
                 continue
             print(f"Analysiere: {katalog[schluessel]['name']} ...")
             ergebnisse[schluessel] = kategorie_pruefen(client, seiten, seitennummern, katalog[schluessel],
-                                                       args.firma, zaehler)
+                                                       args.firma, zaehler, schluessel)
         if args.qoe:
             print("Analysiere: Quality of Earnings light ...")
             qoe_ergebnis = qoe_analysieren(client, seiten, args.firma, zaehler)
+        from bausteine.ki_analyse import ampeln_anwenden
+        ampeln_anwenden(ergebnisse, seiten, qoe_ergebnis)
         print(f"Tatsächliche Kosten: {kosten.betrag(zaehler.kosten())} "
               f"({kosten.tausender(zaehler.eingabe)} Eingabe-, {kosten.tausender(zaehler.ausgabe)} Ausgabe-Tokens)")
 

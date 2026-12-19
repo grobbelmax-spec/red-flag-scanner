@@ -38,6 +38,10 @@ def exportieren(ordner: str, anfragen: dict) -> None:
 def _pruefen(wert, schema: dict, pfad: str, fehler: list[str]) -> None:
     """Kleiner Formatprüfer: Typen, Pflichtfelder, erlaubte Werte, keine Zusatzfelder."""
     typ = schema.get("type")
+    if isinstance(typ, list):   # z. B. ["number", "null"]: einer der Typen muss passen
+        if wert is None and "null" in typ:
+            return
+        typ = next((t for t in typ if t != "null"), None)
     passt = {"object": dict, "array": list, "string": str, "boolean": bool}.get(typ)
     if typ == "integer":
         ok = isinstance(wert, int) and not isinstance(wert, bool)

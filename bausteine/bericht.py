@@ -59,6 +59,20 @@ def onepager_schreiben(pfad: str, firma: str, jahr: str, ergebnisse: dict, katal
 
     for schluessel, erg in ergebnisse.items():
         zeilen += ["", f"## {katalog[schluessel]['name']}", ""]
+        if "ausloeser" in erg:   # Ampel aus dem Regelwerk: welche Regel hat gegriffen?
+            regeln_text = "; ".join(f"{AMPEL_SYMBOL[s]} {t}" for s, t in erg["ausloeser"]) or "keine Regel ausgelöst"
+            zeilen += [f"*Ampel nach Regelwerk:* {regeln_text}", ""]
+            for name, fakt in erg.get("fakten", {}).items():   # belegte Fakten mit Zitat zeigen
+                if fakt["wert"] not in (False, None) and fakt.get("zitat_geprueft"):
+                    wert = "ja" if fakt["wert"] is True else _zahl(fakt["wert"])
+                    anmerkung = f" ({fakt['anmerkung']})" if fakt["anmerkung"] else ""
+                    zeilen.append(f"- *{name.replace('_', ' ')}:* {wert}{anmerkung}, S. {fakt['seite']}: "
+                                  f"„{fakt['zitat']}“")
+            if any(f["wert"] not in (False, None) for f in erg.get("fakten", {}).values()):
+                zeilen.append("")
+            if erg.get("unbelegte_fakten"):
+                zeilen += [f"*Nicht gewertet, weil das Zitat nicht bestätigt wurde:* "
+                           f"{', '.join(erg['unbelegte_fakten'])} ⚠️", ""]
         if not erg["funde"]:
             zeilen.append("Keine Funde.")
         for fund in erg["funde"]:
