@@ -7,7 +7,6 @@ an eine Sammeltabelle (CSV) an, die man in Excel öffnen und vergleichen kann.
 
 import csv
 import os
-from datetime import date
 
 AMPEL_SYMBOL = {"rot": "🔴", "gelb": "🟡", "gruen": "🟢", "keine_angaben": "⚪"}
 PRUEF_HINWEIS = " ⚠️ *Zitat nicht wörtlich auf der Seite gefunden, bitte prüfen*"
@@ -50,7 +49,7 @@ def onepager_schreiben(pfad: str, firma: str, jahr: str, ergebnisse: dict, katal
     zeilen = [f"# Red-Flag-Screening: {firma} ({jahr})", ""]
     if modus == "demo":
         zeilen += ["> **DEMO ohne KI:** Ampeln beruhen nur auf Stichwort-Treffern, nicht auf einer Bewertung.", ""]
-    zeilen += [f"Erstellt am {date.today():%d.%m.%Y} · Outside-in-Screening auf Basis des Geschäftsberichts, "
+    zeilen += ["Outside-in-Screening auf Basis des Geschäftsberichts, "
                "ersetzt keine Due Diligence.", "", "## Überblick", "",
                "| Kategorie | Ampel | Kurzbegründung |", "|---|---|---|"]
     for schluessel, erg in ergebnisse.items():
