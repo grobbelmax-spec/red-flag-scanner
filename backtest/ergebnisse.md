@@ -12,6 +12,8 @@ Durchgeführt in zwei Runden mit denselben Regeln: Runde 1 mit 7 Berichten (Fall
 
 ## Ergebnis
 
+![Ampeln aller 12 Berichte](../docs/backtest-matrix.png)
+
 | Unternehmen | Branche | Bericht | Was danach passierte | Rote Bereiche | Gesamturteil | Treffer? |
 |---|---|---|---|---|---|---|
 | VARTA | Batterien | GB 2022 | 2024 Sanierung nach StaRUG | Fortbestand, Finanzierung | Hohes Risiko | ✅ erkannt |
@@ -31,9 +33,9 @@ Durchgeführt in zwei Runden mit denselben Regeln: Runde 1 mit 7 Berichten (Fall
 
 | | Wert |
 |---|---|
-| Krisenfälle mit mindestens einem roten Bereich im Vorjahresbericht | **7 von 8** |
+| Krisenfälle mit mindestens einem roten Bereich im Vorjahresbericht (= „erkannt“ oder „teilweise“ nach der vorab festgelegten Definition) | **7 von 8** |
 | davon mit Gesamturteil „Hohes Risiko“ (2+ rote Bereiche) | 2 von 8 |
-| Vergleichsunternehmen mit rotem Bereich (Fehlalarm) | **0 von 4** |
+| Vergleichsunternehmen mit rotem Bereich (strenger als die vorab festgelegte Fehlalarm-Definition „Hohes Risiko“) | **0 von 4** |
 | Stichwort-Baseline ohne Bewertung: Berichte mit rotem Bereich | 12 von 12 (trennt nicht) |
 
 **Kurz:**
