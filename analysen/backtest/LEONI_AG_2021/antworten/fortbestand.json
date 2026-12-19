@@ -1,0 +1,22 @@
+{
+ "ampel": "rot",
+ "begruendung": "Der Abschlussprüfer weist auf eine wesentliche Unsicherheit zur Fortführung hin. Laut Risikobericht besteht ein bestandsgefährdendes Finanzierungsrisiko, falls die bis Ende 2022 fälligen Kredite nicht verlängert werden.",
+ "funde": [
+  {
+   "beschreibung": "Prüfer: wesentliche Unsicherheit zur Fortführung",
+   "seite": 198,
+   "zitat": "Material Uncertainty Related to Going Concern",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Bestandsgefährdung ohne Einigung mit Kreditgebern",
+   "seite": 98,
+   "zitat": "there would be an existence-threatening financing risk",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie ist der Stand der Refinanzierungsgespräche?",
+  "Welche Alternativen gibt es, falls der Verkauf von WCS scheitert?"
+ ]
+}

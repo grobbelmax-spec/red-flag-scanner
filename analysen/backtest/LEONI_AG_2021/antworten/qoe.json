@@ -1,0 +1,17 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 295.4,
+ "ebitda_seite": 211,
+ "ebitda_zitat": "EBITDA € ‘000 295,411 (57,917)",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Net financial debt (saldiert)",
+   "betrag": 1433.9,
+   "art": "finanzschulden",
+   "seite": 179,
+   "zitat": "Net financial debt 1,433,880 1,410,575"
+  }
+ ]
+}

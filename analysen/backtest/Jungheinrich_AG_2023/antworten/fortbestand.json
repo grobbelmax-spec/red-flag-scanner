@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Management stellt fest, dass keine bestandsgefährdenden Risiken identifiziert wurden; kein Prüferhinweis.",
+ "funde": [
+  {
+   "beschreibung": "Keine bestandsgefährdenden Risiken",
+   "seite": 41,
+   "zitat": "There were no risks identified in the reporting period that could jeopardise",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch sind die ungenutzten Kreditlinien?"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Kein eingeschränktes Testat, keine Korrektur. Key Audit Matters zu Handelsgeschäften und zur Umsatzrealisierung bei Wind- und Solarprojekten (5,8 Mrd. EUR Umsatz); Vorräte von 4,3 Mrd. EUR mit Wertberichtigungen von 238,8 Mio. EUR (Regel: ermessensintensive Bewertung mit hohem Bilanzanteil = gelb).",
+ "funde": [
+  {
+   "beschreibung": "Wertberichtigungen auf Vorräte 238,8 Mio. EUR",
+   "seite": 122,
+   "zitat": "Impairments on inventories amount to €238.8 million in the financial year 2023",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie werden Projekte bis zum Verkauf bewertet und wann wird Umsatz realisiert?"
+ ]
+}

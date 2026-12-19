@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Kein Prüferhinweis; Liquidität laut Bericht jederzeit gesichert (121 Mio. EUR Finanzmittel plus 293 Mio. EUR ungenutzte Linien).",
+ "funde": [
+  {
+   "beschreibung": "Liquiditätsversorgung gesichert",
+   "seite": 40,
+   "zitat": "sehen wir die Liquiditätsversorgung jederzeit sichergestellt",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie entwickelt sich die Auslastung bei den Automobilkunden?"
+ ]
+}

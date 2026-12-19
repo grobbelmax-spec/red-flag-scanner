@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Fällige Darlehen wurden 2022 per Schuldschein langfristig refinanziert (Laufzeiten 3–7 Jahre); ungenutzte Linien 293 Mio. EUR. Net Debt rund 129 Mio. EUR bei 50 Mio. EUR EBIT; ein Konzern-EBITDA wird nicht ausgewiesen, der Verschuldungsgrad auf EBITDA-Basis liegt damit unter 2,6x.",
+ "funde": [
+  {
+   "beschreibung": "Langfristige Refinanzierung per Schuldschein",
+   "seite": 88,
+   "zitat": "Die Laufzeiten der einzelnen Tranchen dieses Schuldscheindarlehens belaufen sich auf drei, fünf und sieben Jahre",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Gibt es Covenants in den Schuldscheinen?"
+ ]
+}

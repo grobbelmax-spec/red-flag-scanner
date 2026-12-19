@@ -1,0 +1,21 @@
+{
+ "ampel": "gelb",
+ "begruendung": "Kein eingeschränktes Testat, keine Korrektur. Die Sondereffekte von 63 Mio. EUR (u. a. 35 Mio. EUR Wertminderungen) entsprechen gut 20 % des EBITDA (Regel = gelb). Eigenkapitalquote nur 6,7 %.",
+ "funde": [
+  {
+   "beschreibung": "Sondereffekte 63 Mio. EUR",
+   "seite": 62,
+   "zitat": "Exceptional items (63) (196)",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Eigenkapitalquote 6,7 %",
+   "seite": 66,
+   "zitat": "the equity ratio stood at 6.7 percent",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Sondereffekte sind 2022 erneut zu erwarten?"
+ ]
+}

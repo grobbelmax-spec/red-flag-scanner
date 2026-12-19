@@ -1,0 +1,21 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Keine Testatseinschränkung, keine Korrektur. Key Audit Matter zu Vertragsvermögenswerten mit 14,7 % der Bilanzsumme, knapp unter der 15-%-Schwelle. Der Goodwill-Test im Segment Physical Engineering hat nur wenig Puffer.",
+ "funde": [
+  {
+   "beschreibung": "Vertragsvermögenswerte 14,7 % der Bilanzsumme",
+   "seite": 122,
+   "zitat": "Der Anteil an der Bilanzsumme beläuft sich auf 14,7%",
+   "schwere": "niedrig"
+  },
+  {
+   "beschreibung": "Goodwill-Puffer gering",
+   "seite": 67,
+   "zitat": "übersteigt der Buchwert des Segments Physical Engineering den erzielbaren Wert um 2.264 TEUR",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Welche Annahmen tragen die Planung im Segment Physical Engineering?"
+ ]
+}

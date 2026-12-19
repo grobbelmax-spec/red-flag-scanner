@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Uneingeschränkter Bestätigungsvermerk, kein Hinweis auf eine wesentliche Unsicherheit oder bestandsgefährdende Risiken.",
+ "funde": [
+  {
+   "beschreibung": "Uneingeschränkter Bestätigungsvermerk",
+   "seite": 14,
+   "zitat": "sind jeweils mit dem uneingeschränkten Bestätigungsvermerk versehen worden",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie stabil ist der Zugang zu Refinanzierung bei einer Ratingherabstufung?"
+ ]
+}

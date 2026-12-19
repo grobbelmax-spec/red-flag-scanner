@@ -1,0 +1,31 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": false,
+ "ebitda_berichtet": 0,
+ "ebitda_seite": 19,
+ "ebitda_zitat": "Das EBIT des",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Langfristige Finanzschulden",
+   "betrag": 237.7,
+   "art": "finanzschulden",
+   "seite": 23,
+   "zitat": "mit 237.723 TEUR der Großteil aller Finanzschulden langfristig"
+  },
+  {
+   "bezeichnung": "Kurzfristige Finanzschulden",
+   "betrag": 12.3,
+   "art": "finanzschulden",
+   "seite": 23,
+   "zitat": "kurzfristig: 12.320 TEUR"
+  },
+  {
+   "bezeichnung": "Finanzmittelfonds",
+   "betrag": 121.4,
+   "art": "liquiditaet",
+   "seite": 25,
+   "zitat": "Finanzmittelfonds am Ende der Berichtsperiode auf 121.360 TEUR"
+  }
+ ]
+}

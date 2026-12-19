@@ -1,0 +1,28 @@
+{
+ "ampel": "rot",
+ "begruendung": "Bereinigte Nettoverschuldung 3,66 Mrd. EUR bei 587 Mio. EUR EBITDA: 6,2x (Regel: > 4,0x = rot); im Handelsgeschäft sogar 7,0x, die eigene Zielspanne wurde verfehlt. Der Zinsaufwand stieg auf 362 Mio. EUR.",
+ "funde": [
+  {
+   "beschreibung": "Adjusted Net Debt / EBITDA 6,2x",
+   "seite": 40,
+   "zitat": "Adjusted net debt / EBITDA 6.2 4.0",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Zielspanne für den Verschuldungsgrad verfehlt",
+   "seite": 40,
+   "zitat": "The above-mentioned target range was not achieved in the financial year 2023",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Zinsaufwand 362 Mio. EUR",
+   "seite": 43,
+   "zitat": "rise in interest expenses to €362.0 million",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch sind die 2024 und 2025 fälligen Finanzierungen und wie sollen sie refinanziert werden?",
+  "Welche Covenants enthalten die Bankkredite?"
+ ]
+}

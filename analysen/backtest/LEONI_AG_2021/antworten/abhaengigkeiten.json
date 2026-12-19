@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Die fünf größten Kunden stehen für rund 41 % des Umsatzes, also unter der 50-%-Schwelle; Anteile einzelner Kunden werden nicht genannt. Die starke Ausrichtung auf die Autoindustrie (84 %) ist auf den Seiten nicht ausdrücklich als wesentliches Risiko eingestuft.",
+ "funde": [
+  {
+   "beschreibung": "Fünf größte Kunden ca. 41 % des Umsatzes",
+   "seite": 51,
+   "zitat": "With sales to the five largest customers and their suppliers",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist der Umsatzanteil des größten Kunden?"
+ ]
+}

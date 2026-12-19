@@ -1,0 +1,21 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Keine Finanzierungsvereinbarung enthält Covenants. Net Debt 262 Mio. EUR bei einem EBIT von 430 Mio. EUR; Verschuldungsgrad laut Unternehmen 0,36 Jahre.",
+ "funde": [
+  {
+   "beschreibung": "Keine Financial Covenants",
+   "seite": 48,
+   "zitat": "None of the financial agreements are subject to financial covenants",
+   "schwere": "niedrig"
+  },
+  {
+   "beschreibung": "Net Debt 262 Mio. EUR nach Akquisitionen",
+   "seite": 32,
+   "zitat": "net debt amounted to €262 million",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie ist das Fälligkeitsprofil der Schuldscheine?"
+ ]
+}

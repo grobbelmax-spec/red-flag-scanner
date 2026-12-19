@@ -1,0 +1,17 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": false,
+ "ebitda_berichtet": 0,
+ "ebitda_seite": 28,
+ "ebitda_zitat": "we were able to generate EBIT of €430 million",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Net Debt laut Unternehmen (Intralogistik, saldiert)",
+   "betrag": 262.0,
+   "art": "finanzschulden",
+   "seite": 32,
+   "zitat": "net debt amounted to €262 million"
+  }
+ ]
+}

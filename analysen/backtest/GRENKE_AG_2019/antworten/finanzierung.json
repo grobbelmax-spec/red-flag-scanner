@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Finanzdienstleister (Leasing, Bank, Factoring): Net Debt/EBITDA ist hier nicht aussagekräftig und wird nicht angewandt. Keine Covenant-Verstöße oder ungesicherten Fälligkeiten im Bericht; Eigenkapitalquote 17,5 % über der eigenen Zielmarke von 16 %.",
+ "funde": [
+  {
+   "beschreibung": "Eigenkapitalquote 17,5 %",
+   "seite": 22,
+   "zitat": "lag die Eigenkapitalquote des",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie verteilen sich die Refinanzierungsquellen (Anleihen, ABCP, Einlagen)?"
+ ]
+}

@@ -1,0 +1,15 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Die Automobilindustrie ist die größte Kundenbranche, Umsatzanteile einzelner Kunden werden aber nicht genannt und keine Konzentration wird als wesentliches Risiko eingestuft.",
+ "funde": [
+  {
+   "beschreibung": "Automobilindustrie größte Kundenbranche",
+   "seite": 11,
+   "zitat": "Die Automobilindustrie als die für",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist der Umsatzanteil der drei größten OEM-Kunden?"
+ ]
+}

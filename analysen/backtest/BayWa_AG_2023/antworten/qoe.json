@@ -1,0 +1,17 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 587.3,
+ "ebitda_seite": 43,
+ "ebitda_zitat": "to €587.3 million in the financial year 2023",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Adjusted net debt (laut Unternehmen, saldiert)",
+   "betrag": 3656.7,
+   "art": "finanzschulden",
+   "seite": 40,
+   "zitat": "Adjusted net debt 3,656.7 3,430.3"
+  }
+ ]
+}

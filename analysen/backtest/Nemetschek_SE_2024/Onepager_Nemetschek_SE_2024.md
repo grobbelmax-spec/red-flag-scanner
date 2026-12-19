@@ -1,6 +1,6 @@
 # Red-Flag-Screening: Nemetschek SE (2024)
 
-Erstellt am 19.12.2026 · Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligence.
+Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligence.
 
 ## Überblick
 

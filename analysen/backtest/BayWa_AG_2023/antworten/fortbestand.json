@@ -1,0 +1,21 @@
+{
+ "ampel": "gruen",
+ "begruendung": "Management sieht ausdrücklich keine bestandsgefährdenden Risiken; kein Prüferhinweis. Das Vorsteuerergebnis ist aber wegen gestiegener Zinsen auf −37,7 Mio. EUR gefallen.",
+ "funde": [
+  {
+   "beschreibung": "Keine bestandsgefährdenden Risiken laut Management",
+   "seite": 66,
+   "zitat": "there are no risks individual risks or aggregate risks that could endanger the Group as a going concern",
+   "schwere": "niedrig"
+  },
+  {
+   "beschreibung": "EBT negativ wegen Zinsaufwand",
+   "seite": 73,
+   "zitat": "Earnings before tax (EBT) - 37.7 319.6",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie lange trägt die Liquidität bei anhaltend hohem Zinsniveau?"
+ ]
+}
