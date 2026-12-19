@@ -1,0 +1,125 @@
+"""
+Schritt 3: KI-Analyse mit Claude
+--------------------------------
+Pro Kategorie schicken wir die vorgefilterten Seiten an Claude und bekommen
+eine feste Struktur zurück (Ampel, Funde mit Seitenzahl und Zitat, Fragen
+an das Management). Danach prüfen wir selbst, ob jedes Zitat wirklich auf
+der angegebenen Seite steht. So fallen erfundene Belege auf.
+"""
+
+import json
+import re
+
+from bausteine import kosten
+
+MODELL = "claude-opus-5-5"
+
+# Die Antwortstruktur, an die sich Claude halten muss (JSON-Schema)
+ANTWORT_SCHEMA = {
+    "type": "object",
+    "properties": {
+        "ampel": {"type": "string", "enum": ["rot", "gelb", "gruen", "keine_angaben"]},
+        "begruendung": {"type": "string"},
+        "funde": {
+            "type": "array",
+            "items": {
+                "type": "object",
+                "properties": {
+                    "beschreibung": {"type": "string"},
+                    "seite": {"type": "integer"},
+                    "zitat": {"type": "string"},
+                    "schwere": {"type": "string", "enum": ["hoch", "mittel", "niedrig"]},
+                },
+                "required": ["beschreibung", "seite", "zitat", "schwere"],
+                "additionalProperties": False,
+            },
+        },
+        "fragen_management": {"type": "array", "items": {"type": "string"}},
+    },
+    "required": ["ampel", "begruendung", "funde", "fragen_management"],
+    "additionalProperties": False,
+}
+
+SYSTEM_PROMPT = """Du bist Analyst in einem Financial-Due-Diligence-Team und machst ein
+Red-Flag-Screening auf Basis eines öffentlichen Geschäftsberichts (Outside-in, ohne Datenraum).
+
+Regeln:
+- Stütze jede Aussage auf die mitgeschickten Seiten. Nichts ergänzen, was dort nicht steht.
+- "zitat" muss ein wörtlicher, kurzer Ausschnitt (max. 1-2 Sätze) von genau der angegebenen Seite sein.
+- Ampel: "rot" = wesentliches Risiko mit möglicher Kaufpreis- oder Vertragsrelevanz,
+  "gelb" = beobachten bzw. im Datenraum vertiefen, "gruen" = keine Auffälligkeiten,
+  "keine_angaben" = die Seiten enthalten zu dieser Kategorie nichts Verwertbares.
+- Formuliere 2-4 konkrete Fragen, die ein Käufer dem Management stellen würde.
+- Schreibe auf Deutsch, knapp und sachlich."""
+
+
+def seiten_als_text(seiten: list[str], seitennummern: list[int]) -> str:
+    teile = [f"=== Seite {nr} ===\n{seiten[nr - 1]}" for nr in seitennummern]
+    return "\n\n".join(teile)
+
+
+def normalisieren(text: str) -> str:
+    # Leerzeichen, Zeilenumbrüche und Silbentrennung angleichen, damit der Zitatvergleich fair ist
+    # Unsichtbare Steuerzeichen und weiche Trennstriche aus der PDF-Umwandlung entfernen
+    text = re.sub(r"[\x00-\x08\x0b-\x1f\u00ad]", "", text)
+    text = text.replace("-\n", "").lower()
+    return re.sub(r"\s+", " ", text).strip()
+
+
+def zitat_pruefen(seiten: list[str], seite: int, zitat: str) -> bool:
+    """True, wenn das Zitat wörtlich auf der angegebenen Seite steht."""
+    if not 1 <= seite <= len(seiten) or not zitat.strip():
+        return False
+    return normalisieren(zitat) in normalisieren(seiten[seite - 1])
+
+
+def ki_anfrage(client, system: str, nutzer_text: str, schema: dict, zaehler: kosten.Zaehler) -> dict | None:
+    """Schickt eine Anfrage an Claude und gibt die Antwort als Python-Dictionary zurück.
+    Gibt None zurück, falls die KI die Anfrage ablehnt."""
+    antwort = client.beta.messages.create(
+        model=MODELL,
+        max_tokens=16000,
+        system=system,
+        messages=[{"role": "user", "content": nutzer_text}],
+        output_config={"effort": "medium", "format": {"type": "json_schema", "schema": schema}},
+        # Falls Claude eine Anfrage ablehnt, springt automatisch ein anderes Modell ein
+        betas=["server-side-fallback-2026-07-01"],
+        fallbacks="default",
+    )
+    zaehler.hinzufuegen(antwort.usage.input_tokens, antwort.usage.output_tokens)
+
+    if antwort.stop_reason == "refusal":
+        return None
+    text = next(block.text for block in antwort.content if block.type == "text")
+    return json.loads(text)
+
+
+def anfrage_kategorie(seiten: list[str], seitennummern: list[int], kategorie: dict, firma: str) -> str:
+    """Baut den Text, den die KI für eine Kategorie bekommt (für API und Abo-Modus gleich)."""
+    pruefpunkte = "\n".join(f"- {p}" for p in kategorie["pruefpunkte"])
+    return (
+        f"Unternehmen: {firma}\n"
+        f"Kategorie: {kategorie['name']}\n\n"
+        f"Prüfpunkte:\n{pruefpunkte}\n\n"
+        f"Relevante Seiten aus dem Geschäftsbericht:\n\n"
+        f"{seiten_als_text(seiten, seitennummern)}"
+    )
+
+
+def antwort_verarbeiten(ergebnis: dict | None, seiten: list[str]) -> dict:
+    """Prüft die Zitate einer KI-Antwort (egal ob von der API oder aus dem Abo-Modus)."""
+    if ergebnis is None:
+        return {"ampel": "keine_angaben", "begruendung": "Die KI hat die Analyse abgelehnt.",
+                "funde": [], "fragen_management": []}
+    # Eigene Kontrolle: Steht das Zitat wirklich auf der angegebenen Seite?
+    for fund in ergebnis["funde"]:
+        fund["zitat_geprueft"] = zitat_pruefen(seiten, fund["seite"], fund["zitat"])
+    return ergebnis
+
+
+def kategorie_pruefen(client, seiten: list[str], seitennummern: list[int],
+                      kategorie: dict, firma: str, zaehler: kosten.Zaehler) -> dict:
+    """API-Weg: Anfrage bauen, an Claude schicken, Antwort prüfen."""
+    nutzer_text = anfrage_kategorie(seiten, seitennummern, kategorie, firma)
+    ergebnis = ki_anfrage(client, SYSTEM_PROMPT, nutzer_text, ANTWORT_SCHEMA, zaehler)
+    return antwort_verarbeiten(ergebnis, seiten)

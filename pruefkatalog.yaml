@@ -1,0 +1,111 @@
+# ---------------------------------------------------------------
+# Prüfkatalog: Due-Diligence-Red-Flags
+# ---------------------------------------------------------------
+# Diese Datei steuert, WAS das Tool prüft. Der Code bleibt gleich.
+# Für ein anderes Thema (z. B. KI-Strategie, Nachhaltigkeit) einfach
+# eine Kopie dieser Datei anlegen und die Kategorien anpassen.
+#
+# Pro Kategorie:
+#   name:        Anzeigename im Bericht
+#   suchbegriffe: Wörter, nach denen der Vorfilter die Seiten durchsucht
+#                 (Deutsch + Englisch, Kleinschreibung egal)
+#   pruefpunkte: Was die KI auf diesen Seiten konkret beurteilen soll
+# ---------------------------------------------------------------
+
+kategorien:
+
+  fortbestand:
+    name: "Fortbestand (Going Concern)"
+    suchbegriffe:
+      - "bestandsgefährd"
+      - "fortführung der unternehmenstätigkeit"
+      - "going concern"
+      - "wesentliche unsicherheit"
+      - "material uncertainty"
+      - "insolvenz"
+      - "liquiditätsengpass"
+    pruefpunkte:
+      - "Gibt es einen Hinweis des Abschlussprüfers auf eine wesentliche Unsicherheit zur Unternehmensfortführung?"
+      - "Nennt der Risikobericht bestandsgefährdende Risiken?"
+      - "Ist die Finanzierung der nächsten 12 bis 24 Monate gesichert?"
+
+  finanzierung:
+    name: "Finanzierung und Covenants"
+    suchbegriffe:
+      - "covenant"
+      - "finanzkennzahl"
+      - "kreditvereinbarung"
+      - "refinanzierung"
+      - "fälligkeit"
+      - "schuldschein"
+      - "anleihe"
+      - "waiver"
+      - "verschuldungsgrad"
+      - "leverage"
+    pruefpunkte:
+      - "Gibt es Kreditbedingungen (Covenants), die knapp eingehalten, gebrochen oder per Waiver ausgesetzt wurden?"
+      - "Werden in den nächsten 24 Monaten große Finanzierungen fällig, deren Refinanzierung unklar ist?"
+      - "Ist die Verschuldung (z. B. Nettoverschuldung/EBITDA) hoch oder stark gestiegen?"
+
+  abhaengigkeiten:
+    name: "Abhängigkeiten (Kunden, Lieferanten, Personen)"
+    suchbegriffe:
+      - "großkunde"
+      - "größten kunden"
+      - "wesentliche kunden"
+      - "kundenkonzentration"
+      - "major customer"
+      - "lieferant"
+      - "single source"
+      - "schlüsselpersonen"
+      - "key person"
+      - "abhängigkeit von"
+      - "abhängig von"
+      - "umsatzanteil"
+      - "anteil am umsatz"
+      - "konzentrationsrisik"
+      - "lieferkette"
+      - "lieferengp"
+      - "customer concentration"
+    pruefpunkte:
+      - "Entfällt ein großer Umsatzanteil (z. B. über 10 %) auf einzelne Kunden?"
+      - "Gibt es Abhängigkeiten von einzelnen Lieferanten oder Rohstoffen?"
+      - "Werden Risiken durch Schlüsselpersonen genannt?"
+
+  rechtliches:
+    name: "Rechtsstreitigkeiten und Eventualverbindlichkeiten"
+    suchbegriffe:
+      - "rechtsstreit"
+      - "gerichtsverfahren"
+      - "klage"
+      - "kartell"
+      - "ermittlung"
+      - "eventualverbindlichkeit"
+      - "haftungsverhältnis"
+      - "prozessrückstellung"
+      - "litigation"
+      - "contingent liabilit"
+    pruefpunkte:
+      - "Gibt es laufende Verfahren mit möglicherweise wesentlichen finanziellen Folgen?"
+      - "Wie hoch sind Rückstellungen und nicht bilanzierte Eventualverbindlichkeiten?"
+      - "Gibt es behördliche Untersuchungen (z. B. Kartellrecht, Compliance)?"
+
+  bilanzqualitaet:
+    name: "Bilanzqualität und Sondereffekte"
+    suchbegriffe:
+      - "wertminderung"
+      - "impairment"
+      - "geschäfts- oder firmenwert"
+      - "goodwill"
+      - "sondereffekt"
+      - "einmaleffekt"
+      - "bereinigt"
+      - "adjusted ebitda"
+      - "restrukturierung"
+      - "nahestehende"
+      - "related part"
+      - "abschlussprüferwechsel"
+    pruefpunkte:
+      - "Gab es hohe Wertminderungen auf Goodwill oder andere Vermögenswerte?"
+      - "Wie groß ist der Abstand zwischen berichtetem und bereinigtem Ergebnis, und welche Sondereffekte werden herausgerechnet?"
+      - "Gibt es auffällige Geschäfte mit nahestehenden Personen oder einen Wechsel des Abschlussprüfers?"

@@ -1,0 +1,120 @@
+# Red-Flag-Scanner für Geschäftsberichte
+
+**KI-gestütztes Outside-in-Screening auf Due-Diligence-Warnsignale.** Das Tool liest einen Geschäftsbericht,
+prüft ihn nach einem festen Prüfkatalog (Going Concern, Finanzierung/Covenants, Abhängigkeiten, Rechtsrisiken,
+Bilanzqualität) und erstellt einen Foliensatz im Stil eines DD-Berichts. Jeder Fund ist mit Seitenzahl und
+wörtlichem Zitat belegt, und der Code prüft automatisch, ob das Zitat wirklich auf der Seite steht.
+Dazu kommt ein „Quality of Earnings light“ (bereinigtes EBITDA, Net Debt inkl. schuldenähnlicher Posten),
+bei dem die KI nur Zahlen mit Beleg liefert und der Code rechnet.
+
+Screening vor dem Datenraum, **kein Ersatz für eine Due Diligence**.
+
+## Beispiel: Leoni AG, Geschäftsbericht 2022
+
+Leoni geriet 2023 in eine Restrukturierung nach StaRUG, die Aktionäre gingen leer aus. Der Scanner zeigt im Bericht 2022:
+
+- **3 von 5 Prüfbereichen rot:** Fortbestand, Finanzierung, Bilanzqualität
+- Erkannt: Hinweis des Abschlussprüfers auf wesentliche Unsicherheit zur Fortführung, gescheiterte Refinanzierung
+  durch den geplatzten Verkauf der Kabelsparte, 603 Mio. € Wertminderungen
+- **Net Debt (eng) 1.384,9 Mio. €**, deckungsgleich mit Leonis eigener Angabe; weit (inkl. Factoring) 1.850,9 Mio. €
+- Ehrlich: Abhängigkeiten nur gelb ohne Zahlen; ein Zitat mit falscher Seitenangabe wurde von der Zitatprüfung markiert
+
+Ergebnisse: [Foliensatz (PDF)](analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pdf) ·
+[PowerPoint](analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pptx) ·
+[Onepager](analysen/Leoni_AG_2022/Onepager_Leoni_AG_2022.md)
+
+![Executive Summary](docs/folie-summary.png)
+![Red-Flag-Übersicht](docs/folie-uebersicht.png)
+![Quality of Earnings light](docs/folie-qoe.png)
+
+## Entstehung
+
+Fachliches Konzept, Prüfkatalog und Validierung: Max Grobbel. Der Code ist mit KI-Unterstützung (Claude) entstanden.
+Die Geschäftsberichte selbst sind nicht im Repository enthalten.
+
+## So funktioniert es
+
+| Schritt | Datei | Was passiert |
+|---|---|---|
+| 1 | `bausteine/pdf_lesen.py` | Text jeder Seite aus dem PDF ziehen |
+| 2 | `bausteine/vorfilter.py` | Pro Kategorie die Seiten mit den meisten Suchbegriffen finden |
+| – | `bausteine/kosten.py` | Kosten vor dem Lauf schätzen, danach tatsächliche Kosten zählen |
+| 3 | `bausteine/ki_analyse.py` | Claude bewertet die Seiten nach dem Prüfkatalog; der Code prüft danach, ob jedes Zitat wirklich auf der Seite steht |
+| 3 (Abo) | `bausteine/abo_modus.py` | Ohne API: Anfragen als Dateien exportieren, Claude antwortet im Chat, Antworten werden geprüft und eingelesen |
+| 3a | `bausteine/qoe.py` | Quality of Earnings light: KI sucht EBITDA, Bereinigungen und Schuldenposten mit Beleg, **der Code rechnet** |
+| 3b | `bausteine/demo.py` | Ohne KI: Stichwort-Baseline (zum Ausprobieren und als Vergleichsmaßstab) |
+| 4 | `bausteine/bericht.py` | Onepager (`ergebnisse/<Firma>_<Jahr>.md`) und Sammeltabelle (`ergebnisse/uebersicht.csv`) |
+| 5 | `bausteine/auswertung.py` | Trefferquote gegen deine Prüfung von Hand und Backtest |
+
+Was geprüft wird, steht in **`pruefkatalog.yaml`**. Für ein anderes Thema eine Kopie anlegen
+und mit `--katalog` aufrufen; der Code bleibt gleich.
+
+## Einrichten (einmalig, Mac-Terminal)
+
+```bash
+cd Pfad/zu/red-flag-scanner
+python3 -m venv .venv            # eigene Python-Umgebung anlegen
+source .venv/bin/activate        # aktivieren (bei jedem neuen Terminal wiederholen)
+pip install -r requirements.txt  # benötigte Pakete installieren
+```
+
+Erst für Läufe über die API nötig (der Abo-Modus braucht das nicht): Konto in der Claude Console (getrennt von claude.ai, Abrechnung nach Verbrauch).
+Dann `ant auth login` (Anmeldung im Browser) oder einen API-Key setzen: `export ANTHROPIC_API_KEY="..."`
+
+## Benutzen
+
+Geschäftsberichte als PDF (oder bereits extrahierten Text als .txt, Seiten werden an der Kopfzeile mit Seitenzahl erkannt) in den Ordner `berichte/` legen.
+
+```bash
+# Kostenlos: Vorfilter + geschätzte Kosten
+python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --ohne-ki
+
+# Kostenlos: kompletter Durchlauf mit Stichwort-Baseline statt KI
+python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --demo
+
+# Abo-Modus (Standard für private Nutzung, keine API-Kosten)
+python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe --export
+#   -> Claude bearbeitet arbeit/Beispiel_AG_2025/anfragen/*.md und legt antworten/*.json ab
+python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe --import
+
+# Über die API (fragt vorher nach, kostet Geld; erst für die Demo am Ende)
+python3 scanner.py berichte/Beispiel_AG_2025.pdf --firma "Beispiel AG" --jahr 2025 --qoe
+
+# Auswertung: Trefferquote und Backtest (kostenlos)
+python3 auswerten.py
+```
+
+Für die Auswertung die Vorlagen aus `vorlagen/` in den Hauptordner kopieren und ausfüllen:
+- `pruefung_von_hand.csv`: deine eigene Ampel je Firma, Jahr und Kategorie
+- `backtest.csv`: welche Firmen später in Schieflage gerieten (`ja`/`nein`)
+
+Die Auswertung zeigt KI und Stichwort-Baseline nebeneinander, also ob die KI wirklich mehr bringt.
+
+`beispiele/` enthält ein fiktives Test-PDF, die Anfragen und Antworten aus dem Abo-Modus
+(`beispiele/arbeit/`) und die daraus erzeugten Onepager (mit Bewertung und als Demo ohne KI).
+
+## Abo-Modus: so läuft es im Chat
+
+1. Max gibt Claude im Projekt einen Geschäftsbericht (PDF).
+2. Claude führt `--export` aus, liest jede Anfrage-Datei und schreibt die Antwort als JSON
+   nach den Regeln und dem Format in der Anfrage. Zitate wörtlich von der genannten Seite.
+3. Claude führt `--import` aus. Das Programm prüft Format und Zitate, rechnet QoE
+   und schreibt Onepager und Tabelle. Falsches Format bricht mit einer klaren Fehlermeldung ab.
+
+## Stand / nächste Schritte
+
+- [x] PDF lesen, Vorfilter, KI-Analyse mit Zitatprüfung, Onepager + Tabelle
+- [x] Kostenschätzung und Kostenabfrage vor jedem KI-Lauf
+- [x] Demo-Modus / Stichwort-Baseline
+- [x] Quality of Earnings light (bereinigtes EBITDA, Net Debt eng/weit, Verschuldungsgrad)
+- [x] Auswertung: Abgleich mit Prüfung von Hand, Backtest
+- [x] Abo-Modus (Export/Import), mit Test-PDF komplett durchgespielt
+- [x] Erster echter Lauf: Leoni AG 2022 (`analysen/Leoni_AG_2022/`)
+- [ ] Weitere Berichte, Suchbegriffe und Prüfpunkte schärfen (Kategorie Abhängigkeiten: „abhängig“ trifft auch „Abhängigkeitsbericht“)
+- [ ] Prüfung von Hand an 5 Berichten, Backtest mit ca. 10 Firmen
+- [ ] Zum Schluss: Demo über die API
+- [ ] Optional: einfache Oberfläche (Streamlit)
+
+## Foliensatz
+
+Jeder Lauf (Demo, Abo-Modus oder API) erzeugt neben dem Onepager eine PowerPoint-Datei im Stil eines Due-Diligence-Berichts: Titel, Executive Summary, Vorgehen, Red-Flag-Übersicht, eine Folie je roter oder gelber Kategorie, Quality of Earnings (Überleitungen als Wasserfall), Empfehlung mit priorisierten Managementfragen und Anhang mit allen Belegstellen. Code: `bausteine/folien.py`. Das Gesamturteil folgt einer festen Regel (ab 2 roten Kategorien „Hohes Risiko“). Beispiel: `analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pptx`.
