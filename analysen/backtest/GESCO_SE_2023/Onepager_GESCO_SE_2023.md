@@ -14,12 +14,16 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Wie hoch ist der freie Kreditrahmen zum Stichtag?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* keine Regel ausgelöst
 
 - **[niedrig]** Covenants bei Tochtergesellschaften eingehalten (S. 258): „Aufgrund der Einhaltung der Covenants durch die Tochter“
 - **[niedrig]** Net Debt / EBITDA 0,9x bzw. 1,2x inkl. IFRS 16 (S. 183): „liegt die Net Debt“
@@ -30,6 +34,8 @@ Keine Funde.
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
@@ -37,12 +43,18 @@ Keine Funde.
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Gibt es anhängige Rechtsstreitigkeiten mit wesentlichem Streitwert?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
+- *kam ermessen prozent bilanzsumme:* 8,0 (Goodwill), S. 265: „rund 8 % der Bilanzsumme“
 
 Keine Funde.
 

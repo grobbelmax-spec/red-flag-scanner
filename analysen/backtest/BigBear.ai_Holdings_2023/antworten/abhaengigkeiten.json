@@ -1,6 +1,5 @@
 {
- "ampel": "gelb",
- "begruendung": "Drei Kunden mit jeweils über 10 % stehen zusammen für 49 % des Umsatzes, knapp unter der 50-%-Grenze für rot. Alle Verträge sind vom Kunden jederzeit kündbar.",
+ "begruendung": "Drei Kunden mit jeweils über 10 % stehen zusammen für 49 % des Umsatzes; der größte allein für 21 % (Anhang S. 124). Alle Verträge sind vom Kunden jederzeit kündbar.",
  "funde": [
   {
    "beschreibung": "Drei Kunden = 49 % des Umsatzes",
@@ -17,5 +16,31 @@
  ],
  "fragen_management": [
   "Wie verteilen sich die 49 % auf die drei Kunden und wann laufen die Verträge aus?"
- ]
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": 21,
+   "seite": 124,
+   "zitat": "Customer A $ 33,266 21 %",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": 49,
+   "seite": 12,
+   "zitat": "were derived from three customers comprising 49% of revenue",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

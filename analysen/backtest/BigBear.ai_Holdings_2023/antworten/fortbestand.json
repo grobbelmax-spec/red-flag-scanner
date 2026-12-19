@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Kein Going-Concern-Hinweis. Der Risikoteil nennt aber Insolvenz bzw. Liquidation als mögliche Folge eines Covenant-Bruchs (Regel: Bestandsgefährdung als mögliches Risiko = gelb). Liquidität 32,6 Mio. USD bei 18,3 Mio. USD operativem Mittelabfluss reicht rechnerisch länger als 12 Monate.",
  "funde": [
   {
@@ -18,5 +17,37 @@
  "fragen_management": [
   "Wann erwartet das Management einen positiven operativen Cashflow?",
   "Welche Kapitalmaßnahmen sind für die nächsten 24 Monate geplant?"
- ]
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": true,
+   "seite": 47,
+   "zitat": "we could be forced into bankruptcy or liquidation",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

@@ -1,8 +1,33 @@
 {
- "ampel": "gruen",
  "begruendung": "Keine Angaben zu Kunden oder Lieferanten mit wesentlichem Umsatzanteil; Mieterträge sind breit gestreut.",
  "funde": [],
  "fragen_management": [
   "Welcher Anteil der Projektentwicklung hängt an wenigen Forward-Sale-Käufern?"
- ]
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

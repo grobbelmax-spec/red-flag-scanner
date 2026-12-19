@@ -14,6 +14,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 - **[niedrig]** Keine bestandsgefährdenden Risiken laut Management (S. 66): „there are no risks individual risks or aggregate risks that could endanger the Group as a going concern“
 - **[mittel]** EBT negativ wegen Zinsaufwand (S. 73): „Earnings before tax (EBT) - 37.7 319.6“
 
@@ -21,6 +23,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 - Wie lange trägt die Liquidität bei anhaltend hohem Zinsniveau?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* 🔴 Verschuldungsgrad über 4,0x
+
+- *verschuldungsgrad:* 6,2 (Adjusted net debt / EBITDA), S. 40: „Adjusted net debt / EBITDA 6.2 4.0“
 
 - **[hoch]** Adjusted Net Debt / EBITDA 6,2x (S. 40): „Adjusted net debt / EBITDA 6.2 4.0“
 - **[hoch]** Zielspanne für den Verschuldungsgrad verfehlt (S. 40): „The above-mentioned target range was not achieved in the financial year 2023“
@@ -32,6 +38,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
@@ -39,12 +47,20 @@ Keine Funde.
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* 🟡 Konkret benanntes Verfahren
+
+- *verfahren benannt:* ja (Zollforderung Belgien), S. 60: „issued a formal customs demand in the low double-digit millions“
+
 - **[mittel]** Zollforderung in Belgien, Rechtsstreit (S. 60): „issued a formal customs demand in the low double-digit millions“
 
 **Fragen an das Management:**
 - Wie hoch ist die Rückstellung für die Zollforderung?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *kam ermessen prozent bilanzsumme:* 34,5 (Key Audit Matter zur Bilanzierung von Handelsware und -kontrakten (S. 215); Vorräte 4.323,5 von 12.518,7 Mio. EUR Bilanzsumme = 34,5 % (Obergrenze, der KAM betrifft den Handelsteil)), S. 36: „thereof: inventories 3,286.4 2,939.2 4,213.0 4,756.8 4,323.5“
 
 - **[mittel]** Wertberichtigungen auf Vorräte 238,8 Mio. EUR (S. 122): „Impairments on inventories amount to €238.8 million in the financial year 2023“
 

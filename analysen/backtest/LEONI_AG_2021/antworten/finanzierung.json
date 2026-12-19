@@ -1,5 +1,4 @@
 {
- "ampel": "rot",
  "begruendung": "Wesentliche Kredite (RCF II und III) laufen bis Ende 2022 aus; eine Anschlussfinanzierung ist noch nicht vereinbart (Regel: Fälligkeit ≤ 24 Monate ohne gesicherte Refinanzierung = rot). Net Debt 1.434 Mio. EUR bei 295 Mio. EUR EBITDA, also rund 4,9x.",
  "funde": [
   {
@@ -18,5 +17,49 @@
  "fragen_management": [
   "Welche Laufzeit und Konditionen werden für die Anschlussfinanzierung angestrebt?",
   "Wie hoch ist der Liquiditätspuffer bis zur Refinanzierung?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": true,
+   "seite": 98,
+   "zitat": "there will be a need to refinance by the end of 2022 at the latest",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

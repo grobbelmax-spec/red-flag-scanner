@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Konkrete, nicht bezifferte Verfahren werden genannt, u. a. ein Schiedsverfahren gegen frühere Käufer einer Tochter (Regel: Verfahren ohne Bezifferung = gelb).",
  "funde": [
   {
@@ -11,5 +10,31 @@
  ],
  "fragen_management": [
   "Welche Verfahren haben einen Streitwert über 1 Mio. EUR?"
- ]
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": true,
+   "seite": 43,
+   "zitat": "dispute with Evonik Operations GmbH (formerly Evonik Degussa GmbH) over a contractual penalty in the amount of EUR 12.0 million",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

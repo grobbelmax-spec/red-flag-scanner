@@ -1,8 +1,51 @@
 {
- "ampel": "gruen",
- "begruendung": "Keine Testatseinschränkung, keine Korrekturen. Goodwill als Key Audit Matter, aber nur 5,4 % der Bilanzsumme (unter der 15-%-Schwelle).",
+ "begruendung": "Keine Testatseinschränkung, keine Korrekturen. Der Prüfer nennt aber die Bilanzierung der Leasingverträge (Forderungen aus Finanzdienstleistungen, 23,9 % der Bilanzsumme) als Key Audit Matter; der Goodwill-Schwerpunkt ist mit 5,4 % klein.",
  "funde": [],
  "fragen_management": [
   "Wie hoch ist der Puffer im Goodwill-Test der übernommenen Storage Solutions Group?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 23.9,
+   "seite": 183,
+   "zitat": "(23.9% of total assets) are reported under the balance sheet item",
+   "anmerkung": "Key Audit Matter zur Bilanzierung von Leasingverträgen als Leasinggeber (Forderungen aus Finanzdienstleistungen)"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

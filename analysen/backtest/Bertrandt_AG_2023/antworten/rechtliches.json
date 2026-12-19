@@ -1,8 +1,33 @@
 {
- "ampel": "gruen",
  "begruendung": "Keine Untersuchungen oder wesentlichen Verfahren gegen das Unternehmen; im Bericht steht ein eigener Schadensersatzanspruch.",
  "funde": [],
  "fragen_management": [
   "Wie sicher ist der aktivierte Schadensersatzanspruch?"
- ]
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

@@ -14,6 +14,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
+*Ampel nach Regelwerk:* 🟡 Fortführung hängt an Planannahmen
+
+- *fortfuehrung an planannahmen:* ja, S. 79: „assumes a positive going-concern forecast based on the existing budget plan calculations“
+
 - **[mittel]** Positive Fortführungsprognose auf Basis der Budgetplanung (S. 79): „assumes a positive going-concern forecast based on the existing budget plan calculations“
 - **[mittel]** Liquidität 21,5 Mio. EUR muss auch Tilgungen decken (S. 69): „the cash and cash equivalents must also cover repayments in connection with the external financing“
 
@@ -22,6 +26,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 - Wie viel Liquiditätspuffer bleibt nach den Tilgungen 2023?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* 🔴 Covenant-Bruch, Waiver oder Covenant-Aussetzung
+
+- *covenant ereignis:* ja, S. 103: „the covenant as of December 31, 2021, was not complied with“
 
 - **[hoch]** Covenant zum 31.12.2021 nicht eingehalten (S. 103): „the covenant as of December 31, 2021, was not complied with“
 - **[hoch]** Covenants 2022 absehbar nicht erfüllbar (S. 104): „It was already foreseeable before the end of the year that the agreed covenants could not be fulfilled“
@@ -33,6 +41,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
@@ -40,12 +50,20 @@ Keine Funde.
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* 🟡 Konkret benanntes Verfahren
+
+- *verfahren benannt:* ja, S. 43: „dispute with Evonik Operations GmbH (formerly Evonik Degussa GmbH) over a contractual penalty in the amount of EUR 12.0 million“
+
 - **[niedrig]** Verschiedene Rechtsstreitigkeiten und Schiedsverfahren (S. 43): „is involved in various legal disputes in connection with its general operations“
 
 **Fragen an das Management:**
 - Welche Verfahren haben einen Streitwert über 1 Mio. EUR?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *kam ermessen prozent bilanzsumme:* 32,6 (Pensionen), S. 158: „EUR 62.4 million (32.6% of consolidated total assets)“
 
 - **[mittel]** Pensionen 32,6 % der Bilanzsumme, Key Audit Matter (S. 158): „EUR 62.4 million (32.6% of consolidated total assets)“
 

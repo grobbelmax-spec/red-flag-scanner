@@ -1,6 +1,5 @@
 {
- "ampel": "gelb",
- "begruendung": "Der Covenant-Bruch löste Wertminderungstests aus; u. a. 30,4 Mio. EUR Wertminderung bei Large Cells. Ob die Wertminderungen über 10 % des Eigenkapitals liegen, ist auf den Seiten nicht belegt, daher gelb.",
+ "begruendung": "Der Covenant-Bruch löste Wertminderungstests aus: 115 Mio. € bei CoinPower und 31 Mio. € bei Large Cells, zusammen rund 61 % des Eigenkapitals. Sachanlagen und immaterielle Vermögenswerte (54,9 % der Bilanzsumme) sind Prüfungsschwerpunkt.",
  "funde": [
   {
    "beschreibung": "Wertminderung Lithium-Ion Large Cells",
@@ -11,5 +10,49 @@
  ],
  "fragen_management": [
   "Wie hoch waren alle Wertminderungen 2022 zusammen?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": 61,
+   "seite": 189,
+   "zitat": "zu Wertminderungen von insgesamt 115 Mio. €",
+   "anmerkung": "115 + 31 Mio. € (Large Cells) = 146 Mio. € bei 239,5 Mio. € Eigenkapital (S. 51)"
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 54.9,
+   "seite": 188,
+   "zitat": "(insgesamt 54,9 % der Bilanzsumme bzw. 288,8 % des Eigenkapitals)",
+   "anmerkung": "Sachanlagen und immaterielle Vermögenswerte"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

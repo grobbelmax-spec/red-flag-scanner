@@ -1,5 +1,4 @@
 {
- "ampel": "rot",
  "begruendung": "Die Abschlüsse 2022, 2023 und mehrere Quartale mussten korrigiert werden, weil das Wandlungsrecht der Anleihe 2026 falsch bilanziert war. Das interne Kontrollsystem ist laut Management nicht wirksam; dazu kommen 85 Mio. USD Goodwill-Abschreibung und 107,7 Mio. USD Verlust aus Derivaten.",
  "funde": [
   {
@@ -37,5 +36,49 @@
   "Ist die material weakness inzwischen behoben, und hat der Prüfer das bestätigt?",
   "Welche weiteren Instrumente (Warrants, Wandelanleihen) könnten künftig zu Derivate-Verlusten führen?",
   "Wie wird sich der Goodwill aus der Pangiam-Übernahme entwickeln?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": true,
+   "seite": 4,
+   "zitat": "includes a restatement of the following financial statements",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": true,
+   "seite": 5,
+   "zitat": "procedures were not effective as of December 31, 2024",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

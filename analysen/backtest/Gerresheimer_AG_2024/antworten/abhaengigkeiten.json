@@ -1,8 +1,33 @@
 {
- "ampel": "gruen",
  "begruendung": "Keine Angaben zu Kunden mit wesentlichem Umsatzanteil auf den Seiten.",
  "funde": [],
  "fragen_management": [
   "Wie hoch ist der Umsatzanteil der fünf größten Pharmakunden?"
- ]
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

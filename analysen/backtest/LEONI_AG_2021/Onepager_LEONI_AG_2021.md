@@ -10,9 +10,14 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 | Finanzierung und Covenants | 🔴 | Wesentliche Kredite (RCF II und III) laufen bis Ende 2022 aus; eine Anschlussfinanzierung ist noch nicht vereinbart (Regel: Fälligkeit ≤ 24 Monate ohne gesicherte Refinanzierung = rot). Net Debt 1.434 Mio. EUR bei 295 Mio. EUR EBITDA, also rund 4,9x. |
 | Abhängigkeiten (Kunden, Lieferanten, Personen) | 🟢 | Die fünf größten Kunden stehen für rund 41 % des Umsatzes, also unter der 50-%-Schwelle; Anteile einzelner Kunden werden nicht genannt. Die starke Ausrichtung auf die Autoindustrie (84 %) ist auf den Seiten nicht ausdrücklich als wesentliches Risiko eingestuft. |
 | Rechtsstreitigkeiten und Eventualverbindlichkeiten | 🟢 | Keine behördlichen Untersuchungen oder als wesentlich eingestuften Verfahren auf den Seiten. |
-| Bilanzqualität und Sondereffekte | 🟡 | Kein eingeschränktes Testat, keine Korrektur. Die Sondereffekte von 63 Mio. EUR (u. a. 35 Mio. EUR Wertminderungen) entsprechen gut 20 % des EBITDA (Regel = gelb). Eigenkapitalquote nur 6,7 %. |
+| Bilanzqualität und Sondereffekte | 🔴 | Kein eingeschränktes Testat, keine Korrektur. Wertminderungen von 35 Mio. EUR entsprechen rund 15 % des sehr dünnen Eigenkapitals (229 Mio. EUR, Quote 6,7 %); Sondereffekte von 63 Mio. EUR liegen über 20 % des EBITDA. |
 
 ## Fortbestand (Going Concern)
+
+*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🔴 Bestandsgefährdung eingetreten oder an Bedingungen geknüpft
+
+- *pruefer hinweis unsicherheit:* ja, S. 198: „Material Uncertainty Related to Going Concern“
+- *bestandsgefaehrdung akut:* ja (falls die Kredite nicht verlängert werden), S. 98: „there would be an existence-threatening financing risk“
 
 - **[hoch]** Prüfer: wesentliche Unsicherheit zur Fortführung (S. 198): „Material Uncertainty Related to Going Concern“
 - **[hoch]** Bestandsgefährdung ohne Einigung mit Kreditgebern (S. 98): „there would be an existence-threatening financing risk“
@@ -23,6 +28,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
+*Ampel nach Regelwerk:* 🔴 Wesentliche Fälligkeit in ≤ 24 Monaten ohne gesicherte Refinanzierung; 🔴 Verschuldungsgrad über 4,0x
+
+- *faelligkeit ohne refinanzierung:* ja, S. 98: „there will be a need to refinance by the end of 2022 at the latest“
+
 - **[hoch]** Refinanzierung spätestens Ende 2022 nötig (S. 98): „there will be a need to refinance by the end of 2022 at the latest“
 - **[hoch]** Net Financial Debt 1.434 Mio. EUR (S. 179): „Net financial debt 1,433,880 1,410,575“
 
@@ -32,6 +41,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 - **[niedrig]** Fünf größte Kunden ca. 41 % des Umsatzes (S. 51): „With sales to the five largest customers and their suppliers“
 
 **Fragen an das Management:**
@@ -39,12 +50,20 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Gibt es Gewährleistungs- oder Kartellverfahren?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🔴 Wertminderungen über 10 % des Eigenkapitals; 🟡 Bereinigungen über 20 % des EBITDA; 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *wertminderung prozent eigenkapital:* 15,3 (35 Mio. EUR bei 229,4 Mio. EUR Eigenkapital (S. 119)), S. 62: „of which impairment charges (35) (63)“
+- *bereinigungen prozent ebitda:* 21,3 (63 von 295,4 Mio. EUR EBITDA), S. 62: „Exceptional items (63) (196)“
+- *kam ermessen prozent bilanzsumme:* 38,0 (Goodwill, immaterielle Vermögenswerte und Sachanlagen), S. 200: „which corresponds to a share of around 38%“
 
 - **[mittel]** Sondereffekte 63 Mio. EUR (S. 62): „Exceptional items (63) (196)“
 - **[mittel]** Eigenkapitalquote 6,7 % (S. 66): „the equity ratio stood at 6.7 percent“

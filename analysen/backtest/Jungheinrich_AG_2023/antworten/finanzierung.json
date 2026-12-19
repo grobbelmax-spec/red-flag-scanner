@@ -1,5 +1,4 @@
 {
- "ampel": "gruen",
  "begruendung": "Keine Finanzierungsvereinbarung enthält Covenants. Net Debt 262 Mio. EUR bei einem EBIT von 430 Mio. EUR; Verschuldungsgrad laut Unternehmen 0,36 Jahre.",
  "funde": [
   {
@@ -17,5 +16,49 @@
  ],
  "fragen_management": [
   "Wie ist das Fälligkeitsprofil der Schuldscheine?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

@@ -1,5 +1,4 @@
 {
- "ampel": "rot",
  "begruendung": "Die Nettofinanzschulden haben sich durch die Bormioli-Übernahme auf 2.012,9 Mio. Euro fast verdoppelt, der Verschuldungsgrad liegt bei 4,95x. Wegen der verspäteten Abschlussveröffentlichung gab es einen technischen Vertragsverstoß, die Covenants wurden bis August 2026 ausgesetzt, und ein Brückenkredit von 525 Mio. Euro läuft bis September 2027.",
  "funde": [
   {
@@ -37,5 +36,49 @@
   "Wie sieht die geplante Refinanzierungsstruktur nach dem Centor-Verkauf aus, und welche Tranchen werden zuerst zurückgeführt?",
   "Wie realistisch ist die Covenant-Grenze von 4,75x zum 30. November 2026 nach aktueller Planung?",
   "Welche Kosten und Zinsaufschläge haben die Vereinbarungen vom April 2026 verursacht?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": true,
+   "seite": 109,
+   "zitat": "des damit einhergehenden rein technischen Verstoßes gegen vertragliche Verpflichtungen wurden im April 2026 ergänzende Vereinbarungen mit den Finanzpartnern getroffen",
+   "anmerkung": "Covenants für vier Stichtage ausgesetzt"
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": true,
+   "seite": 65,
+   "zitat": "insbesondere der im 4. Quartal 2027 fällig werdenden Finanzschulden, zur Verfügung stehen",
+   "anmerkung": "Q4 2027 fällig, Refinanzierung hängt am Centor-Verkauf"
+  },
+  "verschuldungsgrad": {
+   "wert": 4.95,
+   "seite": 55,
+   "zitat": "Zum Stichtag 30. November 2025 betrug das Adjusted EBITDA-Leverage 4,95x (Vorjahr: 2,61x, angepasst)",
+   "anmerkung": "Angabe des Unternehmens; QoE konservativ 6,7x"
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": true,
+   "seite": 65,
+   "zitat": "Zudem basiert diese auf dem erfolgreichen Abschluss des Verkaufs der US-Tochter Centor, um den erwarteten Mittelzufluss im Rahmen der geplanten Restrukturierung der Finanzierung nutzen zu können",
+   "anmerkung": "Verkauf der US-Tochter Centor"
+  }
+ }
 }

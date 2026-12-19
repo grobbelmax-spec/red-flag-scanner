@@ -1,5 +1,4 @@
 {
- "ampel": "rot",
  "begruendung": "200 Mio. USD Wandelanleihe (fällig 2026) bei negativem EBITDA (−38,6 Mio. USD, bereinigt −3,2 Mio. USD). Der Verschuldungsgrad ist damit nicht darstellbar und wird wie > 4,0x gewertet. Covenants sind zum Stichtag eingehalten; der Revolver ist erst bei positivem Adjusted EBITDA verfügbar.",
  "funde": [
   {
@@ -24,5 +23,49 @@
  "fragen_management": [
   "Wie soll die Wandelanleihe 2026 refinanziert oder zurückgezahlt werden?",
   "Welche Verwässerung entsteht bei Wandlung?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

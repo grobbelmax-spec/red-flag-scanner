@@ -14,12 +14,18 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 - **[niedrig]** Uneingeschränkter Bestätigungsvermerk (S. 14): „sind jeweils mit dem uneingeschränkten Bestätigungsvermerk versehen worden“
 
 **Fragen an das Management:**
 - Wie stabil ist der Zugang zu Refinanzierung bei einer Ratingherabstufung?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
+- *finanzdienstleister:* ja, S. 45: „als Finanzdienstleistungsinstitut die bindende Grundvoraussetzung“
 
 - **[niedrig]** Eigenkapitalquote 17,5 % (S. 22): „lag die Eigenkapitalquote des“
 
@@ -28,6 +34,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 - **[niedrig]** Franchisegesellschaften werden später übernommen (S. 26): „Dabei verfügt die“
 
 **Fragen an das Management:**
@@ -35,12 +43,18 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Gab es Prüfungen der Aufsicht (BaFin, Bundesbank) im Berichtsjahr?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *kam ermessen prozent bilanzsumme:* 79,0 (5.645,9 von 7.147,5 Mio. EUR Bilanzsumme (S. 39)), S. 186: „Forderungen aus Finanzierungsleasingverträgen von EUR 5.645,9 Mio“
 
 - **[mittel]** Leasingforderungen 5,6 Mrd. EUR, Key Audit Matter (S. 186): „Forderungen aus Finanzierungsleasingverträgen von EUR 5.645,9 Mio“
 

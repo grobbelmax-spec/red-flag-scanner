@@ -1,5 +1,4 @@
 {
- "ampel": "rot",
  "begruendung": "Covenants wurden gebrochen; die Banken haben einem Waiver zugestimmt. Wegen drohender Nichteinhaltung 2023 sind die Bankschulden vollständig als kurzfristig ausgewiesen. Net Debt weit ca. 6,9x EBITDA.",
  "funde": [
   {
@@ -24,5 +23,49 @@
  "fragen_management": [
   "Wann laufen Waiver und Stillhalteabreden aus?",
   "Welcher Kapitalbedarf besteht bis 2024?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": true,
+   "seite": 115,
+   "zitat": "Die Darlehensgeber haben diesem Zweiten Waiverantrag mehrheitlich zugestimmt",
+   "anmerkung": "Waiver"
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

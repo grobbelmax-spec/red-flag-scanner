@@ -14,12 +14,18 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Wie hoch ist der Liquiditätsbedarf für Projektentwicklungen in den nächsten 24 Monaten?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* 🔴 Covenant-Bruch, Waiver oder Covenant-Aussetzung; 🔴 Verschuldungsgrad über 4,0x
+
+- *covenant ereignis:* ja, S. 38: „Nichteinhaltungen oder Verzögerungen bei Covenants innerhalb der Berichtsperiode wurden mit den Darlehensgebern geklärt“
 
 - **[hoch]** Covenant-Verstöße im Berichtsjahr, mit Banken geklärt (S. 38): „Nichteinhaltungen oder Verzögerungen bei Covenants innerhalb der Berichtsperiode wurden mit den Darlehensgebern geklärt“
 - **[mittel]** Beleihungsquote 53,4 % (S. 57): „betrug unsere Beleihungsquote (LTV-Ratio) 53,4 %“
@@ -32,6 +38,8 @@ Keine Funde.
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
@@ -39,12 +47,18 @@ Keine Funde.
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Gibt es Verfahren oder Prüfungen von Aufsichtsbehörden im Zusammenhang mit den Übernahmen?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *kam ermessen prozent bilanzsumme:* 68,1 (Anlageimmobilien zum Zeitwert), S. 63: „da sie ungefähr 68,1 % der Bilanzsumme des Konzerns ausmachen“
 
 - **[mittel]** Immobilien zum beizulegenden Zeitwert 11,4 Mrd. EUR (S. 57): „Beizulegender Zeitwert der Immobilien (einschließlich Anzahlungen) 11.430.611“
 - **[mittel]** Goodwill 1,2 Mrd. EUR, erster Impairment-Test erst 2021 (S. 38): „Die erste jährliche Prüfung auf Wertminderung soll im Jahr 2021 stattfin“

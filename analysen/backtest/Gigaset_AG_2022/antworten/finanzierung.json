@@ -1,5 +1,4 @@
 {
- "ampel": "rot",
  "begruendung": "Die Covenants wurden zum Ende 2021 und erneut 2022 nicht eingehalten; die Banken verzichteten auf ihr Kündigungsrecht und setzten die Tilgung mehrfach aus (Regel: Covenant-Bruch/Waiver = rot). Die Covenants wurden im März 2023 erneut angepasst.",
  "funde": [
   {
@@ -24,5 +23,49 @@
  "fragen_management": [
   "Welche Covenants gelten nach März 2023 und wie groß ist der Spielraum?",
   "Wie wird die Einmalzahlung der ausgesetzten Tilgungen ab Juli 2023 finanziert?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": true,
+   "seite": 103,
+   "zitat": "the covenant as of December 31, 2021, was not complied with",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

@@ -1,6 +1,5 @@
 {
- "ampel": "gruen",
- "begruendung": "Die Automobilindustrie ist die größte Kundenbranche, Umsatzanteile einzelner Kunden werden aber nicht genannt und keine Konzentration wird als wesentliches Risiko eingestuft.",
+ "begruendung": "Zwei Kunden stehen jeweils für mehr als 10 % des Umsatzes: 439,5 Mio. EUR (rund 38 %) und 180,8 Mio. EUR (rund 16 %), zusammen rund 54 %. Der Bericht selbst sieht keine Abhängigkeitsverhältnisse; nach der vorab festgelegten Regel (ein Kunde ≥ 20 %) ist das trotzdem rot.",
  "funde": [
   {
    "beschreibung": "Automobilindustrie größte Kundenbranche",
@@ -10,6 +9,33 @@
   }
  ],
  "fragen_management": [
+  "Wie abhängig ist das Geschäft vom größten Kunden (rund 38 % des Umsatzes), und wie lange laufen die Rahmenverträge?",
   "Wie hoch ist der Umsatzanteil der drei größten OEM-Kunden?"
- ]
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": 38.0,
+   "seite": 72,
+   "zitat": "Die Gesamtumsatzerlöse dieser zwei Kunden belaufen sich auf 439.494 TEUR",
+   "anmerkung": "439,5 von 1.156,8 Mio. EUR Umsatzerlösen (S. 98); der Bericht schreibt selbst: Abhängigkeitsverhältnisse bestehen nicht"
+  },
+  "top_kunden_prozent": {
+   "wert": 53.6,
+   "seite": 72,
+   "zitat": "Die Gesamtumsatzerlöse dieser zwei Kunden belaufen sich auf 439.494 TEUR",
+   "anmerkung": "(439,5 + 180,8) von 1.156,8 Mio. EUR"
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

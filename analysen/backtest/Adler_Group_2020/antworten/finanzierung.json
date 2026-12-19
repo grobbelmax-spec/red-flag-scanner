@@ -1,5 +1,4 @@
 {
- "ampel": "rot",
  "begruendung": "Im Berichtsjahr gab es Nichteinhaltungen von Covenants, die mit den Darlehensgebern geklärt wurden (Regel: Covenant-Bruch/Waiver = rot). Dazu LTV 53,4 % und Net Debt rund 6,2 Mrd. EUR bei einem Gesamt-EBITDA von 247 Mio. EUR. Der Bericht nennt ein Rating-Risiko, das Covenants auslösen könnte.",
  "funde": [
   {
@@ -25,5 +24,49 @@
   "Welche Covenants wurden im Jahr 2020 nicht eingehalten und zu welchen Bedingungen wurde das geklärt?",
   "Wie groß ist der Spielraum zu den LTV-Covenants der Anleihen?",
   "Welche Fälligkeiten stehen 2021 und 2022 an?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": true,
+   "seite": 38,
+   "zitat": "Nichteinhaltungen oder Verzögerungen bei Covenants innerhalb der Berichtsperiode wurden mit den Darlehensgebern geklärt",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

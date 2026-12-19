@@ -1,1 +1,96 @@
-{"ampel":"rot","begruendung":"Wertminderungen von 603 Mio. € inklusive vollständiger Abschreibung des Goodwills, ein Verlust, der das Grundkapital aufzehrt, und eine große Lücke zwischen berichtetem EBIT und dem gesteuerten EBIT vor Sondereffekten. Der Restrukturierungsplan setzt das Grundkapital auf 0 €.","funde":[{"beschreibung":"Wertminderungen von 603 Mio. € wegen der unsicheren Finanzierungssituation","seite":51,"zitat":"Wertminderungen in Höhe von 603 Mio. €","schwere":"hoch"},{"beschreibung":"Goodwill vollständig abgeschrieben","seite":51,"zitat":"die vollständige Wertminderung auf Geschäftsoder Firmenwerte in Höhe von 69 Mio. €","schwere":"hoch"},{"beschreibung":"Steuerungsgröße EBIT vor Sondereffekten rechnet die Wertminderungen heraus und fällt trotzdem auf 18 Mio. €","seite":51,"zitat":"Die genannten Wertminderungen werden im EBIT vor Sondereffekten bereinigt.","schwere":"mittel"},{"beschreibung":"Operatives Ergebnis vor Sondereffekten stark eingebrochen (Vorjahr 130 Mio. €)","seite":51,"zitat":"Sondereffekten auf 18 Mio. € (Vorjahr: 130 Mio. €) ab","schwere":"hoch"},{"beschreibung":"Segmentergebnis durch konzerninternen Verkauf der Dachmarken verbessert","seite":66,"zitat":"sowie aus dem internen Verkauf der Dachmarken an die Konzernmuttergesellschaft (53 Mio. €), der auf Konzernebene konsolidiert wird","schwere":"mittel"},{"beschreibung":"Verlust zehrt das Grundkapital auf","seite":187,"zitat":"in jedem Fall ein Verlust eingetreten ist, der das Grundkapital aufzehrt","schwere":"hoch"},{"beschreibung":"Restrukturierungsplan: Kapitalherabsetzung auf 0 €, bisherige Aktionäre scheiden aus","seite":98,"zitat":"beinhaltet eine Herabsetzung des Grundkapitals der LEONI AG auf 0 € und damit das Ausscheiden der bisherigen Aktionär*innen.","schwere":"hoch"}],"fragen_management":["Welche Planungsannahmen wurden für den Werthaltigkeitstest gegenüber dem Vorjahr geändert, und wie sähe die Bewertung nach erfolgreicher Refinanzierung aus?","Wie hoch wäre das EBIT vor Sondereffekten ohne die Effizienzverluste aus der Kriegsproduktion?","Welche Sondereffekte erwarten Sie für 2023 (Restrukturierung, Refinanzierungskosten)?"]}
+{
+ "begruendung": "Wertminderungen von 603 Mio. € inklusive vollständiger Abschreibung des Goodwills, ein Verlust, der das Grundkapital aufzehrt, und eine große Lücke zwischen berichtetem EBIT und dem gesteuerten EBIT vor Sondereffekten. Der Restrukturierungsplan setzt das Grundkapital auf 0 €.",
+ "funde": [
+  {
+   "beschreibung": "Wertminderungen von 603 Mio. € wegen der unsicheren Finanzierungssituation",
+   "seite": 51,
+   "zitat": "Wertminderungen in Höhe von 603 Mio. €",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Goodwill vollständig abgeschrieben",
+   "seite": 51,
+   "zitat": "die vollständige Wertminderung auf Geschäftsoder Firmenwerte in Höhe von 69 Mio. €",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Steuerungsgröße EBIT vor Sondereffekten rechnet die Wertminderungen heraus und fällt trotzdem auf 18 Mio. €",
+   "seite": 51,
+   "zitat": "Die genannten Wertminderungen werden im EBIT vor Sondereffekten bereinigt.",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Operatives Ergebnis vor Sondereffekten stark eingebrochen (Vorjahr 130 Mio. €)",
+   "seite": 51,
+   "zitat": "Sondereffekten auf 18 Mio. € (Vorjahr: 130 Mio. €) ab",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Segmentergebnis durch konzerninternen Verkauf der Dachmarken verbessert",
+   "seite": 66,
+   "zitat": "sowie aus dem internen Verkauf der Dachmarken an die Konzernmuttergesellschaft (53 Mio. €), der auf Konzernebene konsolidiert wird",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Verlust zehrt das Grundkapital auf",
+   "seite": 187,
+   "zitat": "in jedem Fall ein Verlust eingetreten ist, der das Grundkapital aufzehrt",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Restrukturierungsplan: Kapitalherabsetzung auf 0 €, bisherige Aktionäre scheiden aus",
+   "seite": 98,
+   "zitat": "beinhaltet eine Herabsetzung des Grundkapitals der LEONI AG auf 0 € und damit das Ausscheiden der bisherigen Aktionär*innen.",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche Planungsannahmen wurden für den Werthaltigkeitstest gegenüber dem Vorjahr geändert, und wie sähe die Bewertung nach erfolgreicher Refinanzierung aus?",
+  "Wie hoch wäre das EBIT vor Sondereffekten ohne die Effizienzverluste aus der Kriegsproduktion?",
+  "Welche Sondereffekte erwarten Sie für 2023 (Restrukturierung, Refinanzierungskosten)?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": 100,
+   "seite": 51,
+   "zitat": "Wertminderungen in Höhe von 603 Mio. €",
+   "anmerkung": "603 Mio. €; Eigenkapital danach negativ (S. 173), Anteil also über 100 %"
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

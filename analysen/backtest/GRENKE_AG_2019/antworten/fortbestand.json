@@ -1,5 +1,4 @@
 {
- "ampel": "gruen",
  "begruendung": "Uneingeschränkter Bestätigungsvermerk, kein Hinweis auf eine wesentliche Unsicherheit oder bestandsgefährdende Risiken.",
  "funde": [
   {
@@ -11,5 +10,37 @@
  ],
  "fragen_management": [
   "Wie stabil ist der Zugang zu Refinanzierung bei einer Ratingherabstufung?"
- ]
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Kein eingeschränktes Testat, keine Korrektur, keine Wertminderung im Jahr 2023. Aber die Bereinigungen vom EBITDA (−38,6) zum Adjusted EBITDA (−3,2 Mio. USD) sind sehr groß, u. a. 18,7 Mio. USD Aktienvergütung (Regel: Bereinigungen > 20 % = gelb). Im Vorjahr 53,5 Mio. USD Goodwill-Abschreibung.",
  "funde": [
   {
@@ -18,5 +17,49 @@
  "fragen_management": [
   "Welche Bereinigungen sind wiederkehrend?",
   "Wie hoch ist der Puffer im Goodwill-Test 2023?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

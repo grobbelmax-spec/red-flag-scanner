@@ -1,5 +1,4 @@
 {
- "ampel": "gruen",
  "begruendung": "Covenants des Konsortialkredits eingehalten, keine Anzeichen für einen Ausfall. Net Debt 294,6 Mio. EUR bei 257,7 Mio. EUR EBITDA (ca. 1,1x).",
  "funde": [
   {
@@ -11,5 +10,49 @@
  ],
  "fragen_management": [
   "Wann wird der Akquisitionskredit fällig und wie ist die Tilgung geplant?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

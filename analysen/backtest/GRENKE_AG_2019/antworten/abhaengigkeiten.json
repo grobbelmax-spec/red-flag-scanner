@@ -1,5 +1,4 @@
 {
- "ampel": "gruen",
  "begruendung": "Kleinteiliges Leasinggeschäft ohne Kunden mit wesentlichem Umsatzanteil. Das Franchisemodell (spätere Übernahme der Franchisegesellschaften) ist beschrieben, aber nicht als wesentliches Risiko eingestuft und fällt unter keine der vorab festgelegten Regeln.",
  "funde": [
   {
@@ -11,5 +10,31 @@
  ],
  "fragen_management": [
   "Wer sind die Eigentümer der Franchisegesellschaften und wie werden die Kaufpreise ermittelt?"
- ]
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

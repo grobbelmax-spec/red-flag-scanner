@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Konkretes Verfahren: Die belgischen Zollbehörden fordern einen niedrigen zweistelligen Millionenbetrag, der angefochten wird (Regel: benanntes, nicht genau beziffertes Verfahren = gelb).",
  "funde": [
   {
@@ -11,5 +10,31 @@
  ],
  "fragen_management": [
   "Wie hoch ist die Rückstellung für die Zollforderung?"
- ]
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": true,
+   "seite": 60,
+   "zitat": "issued a formal customs demand in the low double-digit millions",
+   "anmerkung": "Zollforderung Belgien"
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

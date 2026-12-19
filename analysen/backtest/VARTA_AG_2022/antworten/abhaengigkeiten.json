@@ -1,6 +1,5 @@
 {
- "ampel": "gelb",
- "begruendung": "Die größten Kunden im Segment CoinPower haben ihren Abnahmemix geändert; der Segmentumsatz fiel um 47 %. Umsatzanteile einzelner Kunden werden nicht genannt, daher nur gelb.",
+ "begruendung": "Ein Kunde steht für 125,5 Mio. € bzw. rund 16 % des Umsatzes (Segment CoinPower). Große Kunden haben ihren Abnahmemix geändert, der Segmentumsatz fiel um 47 %.",
  "funde": [
   {
    "beschreibung": "Große Kunden änderten ihren Abnahmemix",
@@ -17,5 +16,31 @@
  ],
  "fragen_management": [
   "Welcher Umsatzanteil entfällt auf die fünf größten Kunden?"
- ]
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": 15.6,
+   "seite": 118,
+   "zitat": "In 2022 betrug der Umsatz mit einem bestimmten Kunden 125,5 Mio. €",
+   "anmerkung": "125,5 von 806,9 Mio. € Umsatz"
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

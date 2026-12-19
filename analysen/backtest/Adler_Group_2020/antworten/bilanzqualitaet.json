@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Kein eingeschränktes Testat und keine Korrekturen. Aber die Bilanz besteht überwiegend aus Immobilien zum beizulegenden Zeitwert (11,4 Mrd. EUR) plus 1,2 Mrd. EUR Goodwill, dessen erste Werthaltigkeitsprüfung erst 2021 stattfindet (Regel: ermessensintensive Bewertung mit hohem Bilanzanteil = gelb).",
  "funde": [
   {
@@ -24,5 +23,49 @@
  "fragen_management": [
   "Welche Gutachter bewerten das Portfolio und wie haben sich die Bewertungsannahmen verändert?",
   "Wie ist der Goodwill auf die zahlungsmittelgenerierenden Einheiten verteilt?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 68.1,
+   "seite": 63,
+   "zitat": "da sie ungefähr 68,1 % der Bilanzsumme des Konzerns ausmachen",
+   "anmerkung": "Anlageimmobilien zum Zeitwert"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

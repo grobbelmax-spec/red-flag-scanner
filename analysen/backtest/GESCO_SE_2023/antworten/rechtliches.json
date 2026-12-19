@@ -1,8 +1,33 @@
 {
- "ampel": "gruen",
  "begruendung": "Keine behördlichen Untersuchungen oder wesentlichen Verfahren auf den Seiten. Der Vorfilter traf vor allem Bilanzierungsgrundsätze.",
  "funde": [],
  "fragen_management": [
   "Gibt es anhängige Rechtsstreitigkeiten mit wesentlichem Streitwert?"
- ]
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

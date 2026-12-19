@@ -1,8 +1,33 @@
 {
- "ampel": "gruen",
  "begruendung": "Laut Bericht keine wesentlichen behördlichen Untersuchungen oder Bußgelder.",
  "funde": [],
  "fragen_management": [
   "Gibt es laufende Kartell- oder Compliance-Verfahren?"
- ]
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

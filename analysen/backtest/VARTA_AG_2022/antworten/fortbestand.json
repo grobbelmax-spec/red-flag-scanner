@@ -1,5 +1,4 @@
 {
- "ampel": "rot",
  "begruendung": "Der Abschlussprüfer weist auf eine wesentliche Unsicherheit zur Fortführung hin. Die Fortführung hängt an einer Sanierungsvereinbarung mit den Banken und am Erreichen der Budgetziele.",
  "funde": [
   {
@@ -24,5 +23,37 @@
  "fragen_management": [
   "Welche Bedingungen enthält die Sanierungsvereinbarung?",
   "Welche Budgetziele müssen erreicht werden und wie realistisch sind sie?"
- ]
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": true,
+   "seite": 187,
+   "zitat": "Wesentliche Unsicherheit im Zusammenhang mit der Fortführung der Unternehmenstätigkeit",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": true,
+   "seite": 64,
+   "zitat": "auf den Abschluss einer Sanierungsvereinbarung mit den finanzierenden Banken",
+   "anmerkung": "Sanierungsvereinbarung"
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

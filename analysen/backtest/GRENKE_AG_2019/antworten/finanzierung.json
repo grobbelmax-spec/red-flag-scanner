@@ -1,5 +1,4 @@
 {
- "ampel": "gruen",
  "begruendung": "Finanzdienstleister (Leasing, Bank, Factoring): Net Debt/EBITDA ist hier nicht aussagekräftig und wird nicht angewandt. Keine Covenant-Verstöße oder ungesicherten Fälligkeiten im Bericht; Eigenkapitalquote 17,5 % über der eigenen Zielmarke von 16 %.",
  "funde": [
   {
@@ -11,5 +10,49 @@
  ],
  "fragen_management": [
   "Wie verteilen sich die Refinanzierungsquellen (Anleihen, ABCP, Einlagen)?"
- ]
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": true,
+   "seite": 45,
+   "zitat": "als Finanzdienstleistungsinstitut die bindende Grundvoraussetzung",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

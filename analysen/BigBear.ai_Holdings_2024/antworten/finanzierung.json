@@ -1,7 +1,77 @@
-{"ampel":"gelb","begruendung":"Die Schulden bestehen fast vollständig aus Wandelanleihen (200,8 Mio. USD), davon 182,3 Mio. USD fällig 2029. Kurzfristig wird nichts Großes fällig, aber Zinsen können in Aktien gezahlt werden und bei verfehlten Liquiditätsbedingungen steigen; eine Wandlung verwässert die Aktionäre.",
-"funde":[
-{"beschreibung":"Schulden von 200,8 Mio. USD, fast ausschließlich Wandelanleihen","seite":80,"schwere":"mittel","zitat":"2026 Convertible Notes $ 17,668 $ 200,000 2029 Convertible Notes 182,332 —"},
-{"beschreibung":"Zinssatz steigt auf bis zu 10 %, wenn Liquiditätsbedingungen verfehlt werden","seite":80,"schwere":"mittel","zitat":"the interest rate will be (i) 9.00% per annum, if interest is paid in cash and (ii) 10.00% per annum"},
-{"beschreibung":"Umtausch der Anleihen 2026 in Anleihen 2029 mit Verlust von 31,3 Mio. USD","seite":80,"schwere":"niedrig","zitat":"The Company recognized a loss on extinguishment of $31.3 million"},
-{"beschreibung":"Wandlungspreis 3,55 USD je Aktie, Verwässerungsrisiko","seite":53,"schwere":"mittel","zitat":"which represents an initial conversion price of $3.553 per share of our common stock"}],
-"fragen_management":["Wie oft wurden die Liquiditätsbedingungen der Anleihen 2029 seit Ausgabe verfehlt?","Planen Sie, Zinsen in Aktien zu zahlen, und wie viele Aktien könnten durch Wandlung insgesamt entstehen?"]}
+{
+ "begruendung": "Schulden von 200,8 Mio. USD, fast ausschließlich Wandelanleihen, bei negativem EBITDA (konservativ −36,6 Mio. USD laut QoE). Ein Verschuldungsgrad ist damit nicht darstellbar. Der Zinssatz steigt, wenn Liquiditätsbedingungen verfehlt werden.",
+ "funde": [
+  {
+   "beschreibung": "Schulden von 200,8 Mio. USD, fast ausschließlich Wandelanleihen",
+   "seite": 80,
+   "schwere": "mittel",
+   "zitat": "2026 Convertible Notes $ 17,668 $ 200,000 2029 Convertible Notes 182,332 —"
+  },
+  {
+   "beschreibung": "Zinssatz steigt auf bis zu 10 %, wenn Liquiditätsbedingungen verfehlt werden",
+   "seite": 80,
+   "schwere": "mittel",
+   "zitat": "the interest rate will be (i) 9.00% per annum, if interest is paid in cash and (ii) 10.00% per annum"
+  },
+  {
+   "beschreibung": "Umtausch der Anleihen 2026 in Anleihen 2029 mit Verlust von 31,3 Mio. USD",
+   "seite": 80,
+   "schwere": "niedrig",
+   "zitat": "The Company recognized a loss on extinguishment of $31.3 million"
+  },
+  {
+   "beschreibung": "Wandlungspreis 3,55 USD je Aktie, Verwässerungsrisiko",
+   "seite": 53,
+   "schwere": "mittel",
+   "zitat": "which represents an initial conversion price of $3.553 per share of our common stock"
+  }
+ ],
+ "fragen_management": [
+  "Wie oft wurden die Liquiditätsbedingungen der Anleihen 2029 seit Ausgabe verfehlt?",
+  "Planen Sie, Zinsen in Aktien zu zahlen, und wie viele Aktien könnten durch Wandlung insgesamt entstehen?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

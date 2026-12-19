@@ -1,6 +1,5 @@
 {
- "ampel": "gelb",
- "begruendung": "Kein eingeschränktes Testat, keine Korrektur. Die Sondereffekte von 63 Mio. EUR (u. a. 35 Mio. EUR Wertminderungen) entsprechen gut 20 % des EBITDA (Regel = gelb). Eigenkapitalquote nur 6,7 %.",
+ "begruendung": "Kein eingeschränktes Testat, keine Korrektur. Wertminderungen von 35 Mio. EUR entsprechen rund 15 % des sehr dünnen Eigenkapitals (229 Mio. EUR, Quote 6,7 %); Sondereffekte von 63 Mio. EUR liegen über 20 % des EBITDA.",
  "funde": [
   {
    "beschreibung": "Sondereffekte 63 Mio. EUR",
@@ -17,5 +16,49 @@
  ],
  "fragen_management": [
   "Welche Sondereffekte sind 2022 erneut zu erwarten?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": 15.3,
+   "seite": 62,
+   "zitat": "of which impairment charges (35) (63)",
+   "anmerkung": "35 Mio. EUR bei 229,4 Mio. EUR Eigenkapital (S. 119)"
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": 21.3,
+   "seite": 62,
+   "zitat": "Exceptional items (63) (196)",
+   "anmerkung": "63 von 295,4 Mio. EUR EBITDA"
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 38,
+   "seite": 200,
+   "zitat": "which corresponds to a share of around 38%",
+   "anmerkung": "Goodwill, immaterielle Vermögenswerte und Sachanlagen"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

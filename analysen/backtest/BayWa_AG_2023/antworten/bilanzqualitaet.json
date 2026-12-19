@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Kein eingeschränktes Testat, keine Korrektur. Key Audit Matters zu Handelsgeschäften und zur Umsatzrealisierung bei Wind- und Solarprojekten (5,8 Mrd. EUR Umsatz); Vorräte von 4,3 Mrd. EUR mit Wertberichtigungen von 238,8 Mio. EUR (Regel: ermessensintensive Bewertung mit hohem Bilanzanteil = gelb).",
  "funde": [
   {
@@ -11,5 +10,49 @@
  ],
  "fragen_management": [
   "Wie werden Projekte bis zum Verkauf bewertet und wann wird Umsatz realisiert?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 34.5,
+   "seite": 36,
+   "zitat": "thereof: inventories 3,286.4 2,939.2 4,213.0 4,756.8 4,323.5",
+   "anmerkung": "Key Audit Matter zur Bilanzierung von Handelsware und -kontrakten (S. 215); Vorräte 4.323,5 von 12.518,7 Mio. EUR Bilanzsumme = 34,5 % (Obergrenze, der KAM betrifft den Handelsteil)"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

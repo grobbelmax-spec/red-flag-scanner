@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Keine Testatseinschränkung, keine Korrekturen, keine wesentlichen Wertminderungen. Der Prüfer nennt aber den Goodwill als besonders wichtigen Prüfungssachverhalt: 1.135,2 Mio. EUR bzw. 53,1 % der Bilanzsumme (Regel: ermessensintensive Bewertung mit hohem Bilanzanteil = gelb).",
  "funde": [
   {
@@ -11,5 +10,49 @@
  ],
  "fragen_management": [
   "Wie hoch ist der Puffer im Goodwill-Test nach der Akquisition von GoCanvas?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 53.1,
+   "seite": 212,
+   "zitat": "(53,1 % der Bilanzsumme bzw. 120,2 % des Eigenkapitals)",
+   "anmerkung": "Goodwill"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

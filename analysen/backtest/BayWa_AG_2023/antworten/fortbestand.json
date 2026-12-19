@@ -1,5 +1,4 @@
 {
- "ampel": "gruen",
  "begruendung": "Management sieht ausdrücklich keine bestandsgefährdenden Risiken; kein Prüferhinweis. Das Vorsteuerergebnis ist aber wegen gestiegener Zinsen auf −37,7 Mio. EUR gefallen.",
  "funde": [
   {
@@ -17,5 +16,37 @@
  ],
  "fragen_management": [
   "Wie lange trägt die Liquidität bei anhaltend hohem Zinsniveau?"
- ]
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

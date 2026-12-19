@@ -1,1 +1,97 @@
-{"ampel":"rot","begruendung":"Die geplante Refinanzierung ist am gescheiterten Verkauf der Kabelsparte zerbrochen. Wesentliche Kreditlinien laufen nur noch über kurzfristige Brückenverlängerungen bis 31. August 2023, die kurzfristigen Finanzschulden haben sich auf 1,16 Mrd. € verdoppelt, und das Eigenkapital ist negativ.","funde":[{"beschreibung":"Gescheiterter Verkauf der Business Group Automotive Cable Solutions verhinderte die bereits vereinbarte Prolongation aller Kreditverträge","seite":55,"zitat":"Infolge der Nichterfüllung des Kaufvertrags durch den Käufer konnte die bereits vertraglich fixierte und vollständig dokumentierte Prolongation der Kreditverträge nicht umgesetzt werden.","schwere":"hoch"},{"beschreibung":"Kreditlinien nur kurzfristig über eine Brückenvereinbarung verlängert","seite":55,"zitat":"deren Laufzeit jeweils bis ursprünglich Mitte 2023 verlängert wurde (zuletzt prolongiert bis 31. August 2023)","schwere":"hoch"},{"beschreibung":"Kurzfristige Finanzschulden durch Umgliederung des RCF I auf 1.159 Mio. € gestiegen (Vorjahr 580 Mio. €)","seite":160,"zitat":"Der Anstieg der kurzfristigen Finanzschulden resultierte im Wesentlichen aus der Umgliederung von ursprünglich langfristigen Finanzschulden in Höhe von 593.587 T€ (RCF I).","schwere":"hoch"},{"beschreibung":"Betriebsmittelkredit RCF III voll ausgeschöpft, zu 90 % staatlich verbürgt","seite":160,"zitat":"Zum 31. Dezember 2022 wurde der bestehende Betriebsmittelkredit RCF III mit ursprünglicher Laufzeit bis Ende 2022 in Höhe von 324 Mio. € und somit in voller Höhe in Anspruch genommen.","schwere":"mittel"},{"beschreibung":"Negatives Eigenkapital infolge hoher Wertminderungen, Gearing rechnerisch negativ","seite":173,"zitat":"Am Ende des Geschäftsjahres 2022 betrug der Verschuldungsgrad durch das negativ ausgewiesene Eigenkapital infolge hoher Wertminderungen rechnerisch -366 Prozent","schwere":"hoch"},{"beschreibung":"Covenants in Brücken- und Lock-up-Vereinbarung mit Kündigungsrisiko (u. a. Mindestliquidität)","seite":99,"zitat":"das Risiko, dass in den Vereinbarungen enthaltene Verhaltenspflichten nicht eingehalten werden und dadurch Strafzahlungen entstehen oder die Verträge vor Laufzeitende gekündigt werden","schwere":"mittel"},{"beschreibung":"Restrukturierungsplan mit Schuldenschnitt, Kapitalherabsetzung und Kapitalerhöhung","seite":173,"zitat":"ein Restrukturierungsplan aufgestellt, der unter anderem durch einen Schuldenschnitt, eine Kapitalherabsetzung und eine anschließende Kapitalerhöhung die Refinanzierung des Konzerns sichern soll","schwere":"hoch"}],"fragen_management":["Wie hoch ist der Schuldenschnitt genau, und welche Finanzierungsstruktur gilt nach Umsetzung des Plans?","Wie viel Spielraum besteht aktuell zur vereinbarten Mindestliquidität?","Was passiert mit der Bund-Länder-Bürgschaft für den RCF III im Restrukturierungsplan?","Welche Ansprüche verfolgt LEONI gegen den Käufer der BG AM, und sind diese im Plan berücksichtigt?"]}
+{
+ "begruendung": "Die geplante Refinanzierung ist am gescheiterten Verkauf der Kabelsparte zerbrochen. Wesentliche Kreditlinien laufen nur noch über kurzfristige Brückenverlängerungen bis 31. August 2023, die kurzfristigen Finanzschulden haben sich auf 1,16 Mrd. € verdoppelt, und das Eigenkapital ist negativ.",
+ "funde": [
+  {
+   "beschreibung": "Gescheiterter Verkauf der Business Group Automotive Cable Solutions verhinderte die bereits vereinbarte Prolongation aller Kreditverträge",
+   "seite": 55,
+   "zitat": "Infolge der Nichterfüllung des Kaufvertrags durch den Käufer konnte die bereits vertraglich fixierte und vollständig dokumentierte Prolongation der Kreditverträge nicht umgesetzt werden.",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Kreditlinien nur kurzfristig über eine Brückenvereinbarung verlängert",
+   "seite": 55,
+   "zitat": "deren Laufzeit jeweils bis ursprünglich Mitte 2023 verlängert wurde (zuletzt prolongiert bis 31. August 2023)",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Kurzfristige Finanzschulden durch Umgliederung des RCF I auf 1.159 Mio. € gestiegen (Vorjahr 580 Mio. €)",
+   "seite": 160,
+   "zitat": "Der Anstieg der kurzfristigen Finanzschulden resultierte im Wesentlichen aus der Umgliederung von ursprünglich langfristigen Finanzschulden in Höhe von 593.587 T€ (RCF I).",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Betriebsmittelkredit RCF III voll ausgeschöpft, zu 90 % staatlich verbürgt",
+   "seite": 160,
+   "zitat": "Zum 31. Dezember 2022 wurde der bestehende Betriebsmittelkredit RCF III mit ursprünglicher Laufzeit bis Ende 2022 in Höhe von 324 Mio. € und somit in voller Höhe in Anspruch genommen.",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Negatives Eigenkapital infolge hoher Wertminderungen, Gearing rechnerisch negativ",
+   "seite": 173,
+   "zitat": "Am Ende des Geschäftsjahres 2022 betrug der Verschuldungsgrad durch das negativ ausgewiesene Eigenkapital infolge hoher Wertminderungen rechnerisch -366 Prozent",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Covenants in Brücken- und Lock-up-Vereinbarung mit Kündigungsrisiko (u. a. Mindestliquidität)",
+   "seite": 99,
+   "zitat": "das Risiko, dass in den Vereinbarungen enthaltene Verhaltenspflichten nicht eingehalten werden und dadurch Strafzahlungen entstehen oder die Verträge vor Laufzeitende gekündigt werden",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Restrukturierungsplan mit Schuldenschnitt, Kapitalherabsetzung und Kapitalerhöhung",
+   "seite": 173,
+   "zitat": "ein Restrukturierungsplan aufgestellt, der unter anderem durch einen Schuldenschnitt, eine Kapitalherabsetzung und eine anschließende Kapitalerhöhung die Refinanzierung des Konzerns sichern soll",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist der Schuldenschnitt genau, und welche Finanzierungsstruktur gilt nach Umsetzung des Plans?",
+  "Wie viel Spielraum besteht aktuell zur vereinbarten Mindestliquidität?",
+  "Was passiert mit der Bund-Länder-Bürgschaft für den RCF III im Restrukturierungsplan?",
+  "Welche Ansprüche verfolgt LEONI gegen den Käufer der BG AM, und sind diese im Plan berücksichtigt?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": true,
+   "seite": 55,
+   "zitat": "deren Laufzeit jeweils bis ursprünglich Mitte 2023 verlängert wurde (zuletzt prolongiert bis 31. August 2023)",
+   "anmerkung": "Kreditlinien nur per Brücke bis 31.08.2023"
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": true,
+   "seite": 173,
+   "zitat": "ein Restrukturierungsplan aufgestellt, der unter anderem durch einen Schuldenschnitt, eine Kapitalherabsetzung und eine anschließende Kapitalerhöhung die Refinanzierung des Konzerns sichern soll",
+   "anmerkung": "Restrukturierungsplan mit Kapitalerhöhung"
+  }
+ }
+}

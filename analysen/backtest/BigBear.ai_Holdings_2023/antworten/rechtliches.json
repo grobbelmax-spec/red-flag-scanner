@@ -1,8 +1,33 @@
 {
- "ampel": "gruen",
  "begruendung": "Nur übliche Verfahren aus dem gewöhnlichen Geschäftsbetrieb; keine konkrete Untersuchung oder als wesentlich eingestuftes Verfahren.",
  "funde": [],
  "fragen_management": [
   "Laufen derzeit Audits von Regierungsauftraggebern?"
- ]
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

@@ -1,6 +1,59 @@
-{"ampel":"gelb","begruendung":"Es gibt keinen Going-Concern-Hinweis, das Management hält die Liquidität für die nächsten 12 Monate für ausreichend. Gleichzeitig stehen ein Nettoverlust von 295,5 Mio. USD und ein operativer Mittelabfluss von 38,1 Mio. USD einer Liquidität von nur 50,1 Mio. USD gegenüber.",
-"funde":[
-{"beschreibung":"Management hält Liquidität für die nächsten 12 Monate für ausreichend","seite":79,"schwere":"niedrig","zitat":"we believe that our cash from operating activities generated from continuing operations during the year will be adequate for the next 12 months to meet our anticipated uses of cash flow"},
-{"beschreibung":"Verfügbare Liquidität nur 50,1 Mio. USD, keine freien Kreditlinien","seite":79,"schwere":"mittel","zitat":"Available borrowings from our existing credit facilities — — Total available liquidity $ 50,141 $ 32,557"},
-{"beschreibung":"Operativer Mittelabfluss von 38,1 Mio. USD im Jahr 2024","seite":82,"schwere":"mittel","zitat":"For the year ended December 31, 2024, net cash used in operating activities was $38.1 million"}],
-"fragen_management":["Wie viele Monate reicht die Liquidität bei aktuellem Mittelabfluss ohne neue Kapitalmaßnahmen?","Welche Kapitalmaßnahmen sind für 2025 geplant, und wie stark verwässern sie die Aktionäre?"]}
+{
+ "begruendung": "Kein Going-Concern-Hinweis; das Management hält die Liquidität für die nächsten 12 Monate für ausreichend. Die Liquidität von 50,1 Mio. USD reicht beim operativen Mittelabfluss von 38,1 Mio. USD rechnerisch länger als 12 Monate. Trotzdem hoher Nettoverlust von 295,5 Mio. USD.",
+ "funde": [
+  {
+   "beschreibung": "Management hält Liquidität für die nächsten 12 Monate für ausreichend",
+   "seite": 79,
+   "schwere": "niedrig",
+   "zitat": "we believe that our cash from operating activities generated from continuing operations during the year will be adequate for the next 12 months to meet our anticipated uses of cash flow"
+  },
+  {
+   "beschreibung": "Verfügbare Liquidität nur 50,1 Mio. USD, keine freien Kreditlinien",
+   "seite": 79,
+   "schwere": "mittel",
+   "zitat": "Available borrowings from our existing credit facilities — — Total available liquidity $ 50,141 $ 32,557"
+  },
+  {
+   "beschreibung": "Operativer Mittelabfluss von 38,1 Mio. USD im Jahr 2024",
+   "seite": 82,
+   "schwere": "mittel",
+   "zitat": "For the year ended December 31, 2024, net cash used in operating activities was $38.1 million"
+  }
+ ],
+ "fragen_management": [
+  "Wie viele Monate reicht die Liquidität bei aktuellem Mittelabfluss ohne neue Kapitalmaßnahmen?",
+  "Welche Kapitalmaßnahmen sind für 2025 geplant, und wie stark verwässern sie die Aktionäre?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

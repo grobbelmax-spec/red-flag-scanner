@@ -1,5 +1,64 @@
-{"ampel":"gruen","begruendung":"Die Nettofinanzschulden sind von 294,6 auf 107,5 Mio. Euro gesunken, bei einem EBITDA von 371,1 Mio. Euro. Covenants bestehen, es gibt laut Unternehmen keine Indikation für eine Verletzung.",
-"funde":[
-{"beschreibung":"Covenants im Konsortialkredit, keine Indikation einer Verletzung","seite":142,"schwere":"niedrig","zitat":"Es gibt keine Indikation, dass diese nicht eingehalten wurden oder werden können"},
-{"beschreibung":"Revolvierender Kredit von 500 Mio. Euro nur mit 59,4 Mio. Euro gezogen","seite":142,"schwere":"niedrig","zitat":"Die revolvierenden Konsortialkredite mit einem Volumen von 500 Mio. EUR wurden mit 59,4 Mio. EUR (Vorjahr: 201,0 Mio. EUR) in Anspruch genommen"}],
-"fragen_management":["Welche Covenants gelten konkret, und wie groß ist der Abstand zu den Grenzwerten?"]}
+{
+ "begruendung": "Die Nettofinanzschulden sind von 294,6 auf 107,5 Mio. Euro gesunken, bei einem EBITDA von 371,1 Mio. Euro. Covenants bestehen, es gibt laut Unternehmen keine Indikation für eine Verletzung.",
+ "funde": [
+  {
+   "beschreibung": "Covenants im Konsortialkredit, keine Indikation einer Verletzung",
+   "seite": 142,
+   "schwere": "niedrig",
+   "zitat": "Es gibt keine Indikation, dass diese nicht eingehalten wurden oder werden können"
+  },
+  {
+   "beschreibung": "Revolvierender Kredit von 500 Mio. Euro nur mit 59,4 Mio. Euro gezogen",
+   "seite": 142,
+   "schwere": "niedrig",
+   "zitat": "Die revolvierenden Konsortialkredite mit einem Volumen von 500 Mio. EUR wurden mit 59,4 Mio. EUR (Vorjahr: 201,0 Mio. EUR) in Anspruch genommen"
+  }
+ ],
+ "fragen_management": [
+  "Welche Covenants gelten konkret, und wie groß ist der Abstand zu den Grenzwerten?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

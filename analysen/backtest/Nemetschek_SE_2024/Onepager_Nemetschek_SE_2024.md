@@ -14,12 +14,16 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 - **[niedrig]** Keine bestandsgefährdenden Risiken (S. 143): „weder einzeln noch in ihrer Gesamtheit einen bestandsgefährdenden Charakter“
 
 **Fragen an das Management:**
 - Wie hoch ist der ungenutzte Kreditrahmen?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* keine Regel ausgelöst
 
 - **[niedrig]** Covenants eingehalten (S. 126): „wurden zum 31. Dezember 2024 eingehalten“
 
@@ -28,6 +32,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
@@ -35,12 +41,18 @@ Keine Funde.
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Gibt es anhängige Rechtsstreitigkeiten mit wesentlichem Streitwert?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *kam ermessen prozent bilanzsumme:* 53,1 (Goodwill), S. 212: „(53,1 % der Bilanzsumme bzw. 120,2 % des Eigenkapitals)“
 
 - **[mittel]** Goodwill 53,1 % der Bilanzsumme, Key Audit Matter (S. 212): „(53,1 % der Bilanzsumme bzw. 120,2 % des Eigenkapitals)“
 

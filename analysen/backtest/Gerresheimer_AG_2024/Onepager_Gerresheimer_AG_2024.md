@@ -14,12 +14,18 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Wie hoch ist der freie Kreditrahmen nach Zahlung des Kaufpreises für Bormioli Pharma?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* 🔴 Wesentliche Fälligkeit in ≤ 24 Monaten ohne gesicherte Refinanzierung
+
+- *faelligkeit ohne refinanzierung:* ja (Brückenkredit), S. 40: „The bridge loan must be repaid by September 3, 2026 at the latest“
 
 - **[hoch]** Brückenkredit bis spätestens September 2026 zurückzuzahlen (S. 40): „The bridge loan must be repaid by September 3, 2026 at the latest“
 - **[mittel]** Verschuldungsgrad 2025 bis 4,0x erwartet (S. 40): „we expect adjusted EBITDA leverage of up to a maximum of 4.0x in the short term“
@@ -32,6 +38,8 @@ Keine Funde.
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
@@ -39,12 +47,18 @@ Keine Funde.
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Gibt es anhängige Produkthaftungsverfahren?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *kam ermessen prozent bilanzsumme:* 17,8 (Goodwill), S. 88: „goodwill amounted to EUR 676.4 million and, at 17.8% of total assets“
 
 - **[mittel]** Goodwill 17,8 % der Bilanzsumme, Key Audit Matter (S. 88): „goodwill amounted to EUR 676.4 million and, at 17.8% of total assets“
 - **[niedrig]** Sonderaufwendungen 27,7 Mio. EUR (S. 11): „Exceptional income and expenses including restructuring 27.7 9.2 18.5“

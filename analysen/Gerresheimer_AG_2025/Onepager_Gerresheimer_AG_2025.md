@@ -8,11 +8,16 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 |---|---|---|
 | Fortbestand (Going Concern) | 🔴 | Der Abschlussprüfer (KPMG) weist auf eine wesentliche Unsicherheit zur Unternehmensfortführung hin. Die Fortführung hängt am rechtzeitigen Verkauf der US-Tochter Centor, dessen Erlös für die Refinanzierung der im 4. Quartal 2027 fälligen Finanzschulden eingeplant ist. |
 | Finanzierung und Covenants | 🔴 | Die Nettofinanzschulden haben sich durch die Bormioli-Übernahme auf 2.012,9 Mio. Euro fast verdoppelt, der Verschuldungsgrad liegt bei 4,95x. Wegen der verspäteten Abschlussveröffentlichung gab es einen technischen Vertragsverstoß, die Covenants wurden bis August 2026 ausgesetzt, und ein Brückenkredit von 525 Mio. Euro läuft bis September 2027. |
-| Abhängigkeiten (Kunden, Lieferanten, Personen) | 🟡 | Auf den ausgewählten Seiten gibt es keine Angaben zu Umsatzanteilen einzelner Kunden. Erkennbar sind eine hohe Abhängigkeit von Energie- und Rohstoffpreisen als energieintensiver Glashersteller und der Einsatz von Reverse Factoring. |
+| Abhängigkeiten (Kunden, Lieferanten, Personen) | 🟢 | Keine Kunden mit wesentlichem Umsatzanteil (laut Bericht kein Kunde über 10 %). Genannt werden Risiken aus Energie- und Rohstoffpreisen sowie der Versorgungssicherheit, aber keine Konzentration als wesentliches Risiko. |
 | Rechtsstreitigkeiten und Eventualverbindlichkeiten | 🔴 | Die BaFin prüft wegen konkreter Anhaltspunkte für Verstöße gegen Rechnungslegungsvorschriften und hat die Prüfung im Februar 2026 auf weitere Themen und den Halbjahresbericht 2025 ausgeweitet. Ein Sonderausschuss prüft außerdem mögliche Ansprüche gegen ehemalige Vorstandsmitglieder; der Ausgang ist offen. |
 | Bilanzqualität und Sondereffekte | 🔴 | Umsätze aus Bill-and-Hold-Vereinbarungen wurden systematisch zu früh erfasst und mussten nach IAS 8 rückwirkend korrigiert werden. Der Prüfer nennt die Außerkraftsetzung interner Kontrollen als besonders wichtigen Prüfungssachverhalt, dazu kommen hohe Wertminderungen und ein nachträglich geänderter Konzernabschluss. |
 
 ## Fortbestand (Going Concern)
+
+*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🔴 Bestandsgefährdung eingetreten oder an Bedingungen geknüpft
+
+- *pruefer hinweis unsicherheit:* ja, S. 125: „zeigen diese Ereignisse und Gegebenheiten, dass eine wesentliche Unsicherheit besteht, die bedeutsame Zweifel an der Fähigkeit der Gerresheimer AG als Muttergesellschaft und der Fähigkeit des Gerresheimer Konzerns zur Fortführung der Unternehmenstätigkeit aufwerfen kann“
+- *bestandsgefaehrdung akut:* ja (Fortführung hängt am Centor-Verkauf), S. 65: „Zudem basiert diese auf dem erfolgreichen Abschluss des Verkaufs der US-Tochter Centor, um den erwarteten Mittelzufluss im Rahmen der geplanten Restrukturierung der Finanzierung nutzen zu können“
 
 - **[hoch]** Bestätigungsvermerk mit Abschnitt zur wesentlichen Unsicherheit bei der Unternehmensfortführung (bestandsgefährdendes Risiko nach § 322 HGB) (S. 125): „zeigen diese Ereignisse und Gegebenheiten, dass eine wesentliche Unsicherheit besteht, die bedeutsame Zweifel an der Fähigkeit der Gerresheimer AG als Muttergesellschaft und der Fähigkeit des Gerresheimer Konzerns zur Fortführung der Unternehmenstätigkeit aufwerfen kann“
 - **[hoch]** Vorstand nennt selbst eine wesentliche Unsicherheit im Sinne eines bestandsgefährdenden Risikos (S. 53): „Insgesamt besteht damit eine wesentliche Unsicherheit im Sinne eines bestandsgefährdenden Risikos“
@@ -27,6 +32,13 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
+*Ampel nach Regelwerk:* 🔴 Covenant-Bruch, Waiver oder Covenant-Aussetzung; 🔴 Wesentliche Fälligkeit in ≤ 24 Monaten ohne gesicherte Refinanzierung; 🔴 Verschuldungsgrad über 4,0x; 🟡 Finanzierung hängt an Kapitalmaßnahmen oder Verkäufen
+
+- *covenant ereignis:* ja (Covenants für vier Stichtage ausgesetzt), S. 109: „des damit einhergehenden rein technischen Verstoßes gegen vertragliche Verpflichtungen wurden im April 2026 ergänzende Vereinbarungen mit den Finanzpartnern getroffen“
+- *faelligkeit ohne refinanzierung:* ja (Q4 2027 fällig, Refinanzierung hängt am Centor-Verkauf), S. 65: „insbesondere der im 4. Quartal 2027 fällig werdenden Finanzschulden, zur Verfügung stehen“
+- *verschuldungsgrad:* 5,0 (Angabe des Unternehmens; QoE konservativ 6,7x), S. 55: „Zum Stichtag 30. November 2025 betrug das Adjusted EBITDA-Leverage 4,95x (Vorjahr: 2,61x, angepasst)“
+- *abhaengig von kapitalmassnahmen:* ja (Verkauf der US-Tochter Centor), S. 65: „Zudem basiert diese auf dem erfolgreichen Abschluss des Verkaufs der US-Tochter Centor, um den erwarteten Mittelzufluss im Rahmen der geplanten Restrukturierung der Finanzierung nutzen zu können“
+
 - **[hoch]** Adjusted EBITDA-Leverage fast verdoppelt auf 4,95x (S. 55): „Zum Stichtag 30. November 2025 betrug das Adjusted EBITDA-Leverage 4,95x (Vorjahr: 2,61x, angepasst)“
 - **[hoch]** Technischer Verstoß gegen Kreditverträge, Covenants für vier Stichtage ausgesetzt (S. 109): „des damit einhergehenden rein technischen Verstoßes gegen vertragliche Verpflichtungen wurden im April 2026 ergänzende Vereinbarungen mit den Finanzpartnern getroffen“
 - **[mittel]** Neue Auflagen der Banken: Covenant-Grenze 4,75x und Mindestliquidität von 100 Mio. Euro (S. 109): „Zu diesen Bedingungen zählt u. a. ein Liquiditäts-Covenant, demnach eine Minimum-Liquidität von 100.000 Tsd. Euro vorzuhalten ist“
@@ -40,6 +52,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 - **[mittel]** Energieintensive Produktion: Risiko aus Rohstoff- und Energiepreisen (S. 50): „Der Konflikt im Nahen Osten erhöhte die Volatilität der globalen Energiemärkte und führte zu stark steigenden Rohstoff- und Energiekosten“
 - **[mittel]** Versorgungssicherheit bei Rohstoffen und Energie durch geopolitische Konflikte beeinflusst (S. 47): „Die Sicherheit der Versorgung mit Rohstoffen, Energie und Dienstleistungen wird durch die anhaltenden geopolitischen Konflikte und Handelsstreitigkeiten“
 - **[niedrig]** Reverse Factoring zur Optimierung des Net Working Capital (S. 78): „Bei Gerresheimer werden Programme zur Lieferkettenfinanzierung (auch als Reverse Factoring oder Supply Chain Financing bezeichnet) genutzt“
@@ -50,6 +64,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 - Wie hoch sind die ausstehenden Verbindlichkeiten aus Reverse Factoring zum Stichtag?
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
+
+*Ampel nach Regelwerk:* 🔴 Laufende behördliche Untersuchung
+
+- *behoerdliche untersuchung:* ja (BaFin), S. 126: „aufgrund von konkreten Anhaltspunkten, dass die Gerresheimer AG gegen Rechnungslegungsvorschriften verstoßen hat“
 
 - **[hoch]** BaFin-Prüfung wegen konkreter Anhaltspunkte für Verstöße gegen Rechnungslegungsvorschriften (S. 126): „aufgrund von konkreten Anhaltspunkten, dass die Gerresheimer AG gegen Rechnungslegungsvorschriften verstoßen hat“
 - **[hoch]** BaFin weitet Prüfung aus: Leasing, Nutzungsdauern, mögliche unterlassene Wertminderung, Halbjahresbericht 2025 (S. 121): „Gegenstand der Erweiterung sind insbesondere mögliche Fehler bei der Bilanzierung von Leasingverbindlichkeiten“
@@ -62,6 +80,11 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 - Welche Ansprüche gegen ehemalige Vorstandsmitglieder werden geprüft, und besteht D&O-Deckung?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🔴 Korrektur früherer Abschlüsse; 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *korrektur frueherer abschluesse:* ja (IAS 8), S. 66: „Die Erfassung von Umsatzerlösen aus dem Verkauf von Produkten im Rahmen von Bill-and-Hold-Vereinbarungen entsprach nicht den Kriterien nach IFRS, infolgedessen wurden Umsatzerlöse systematisch zu früh erfasst“
+- *kam ermessen prozent bilanzsumme:* 19,4 (Geschäftswerte), S. 128: „stellen mit 19,4 % der Bilanzsumme einen erheblichen Anteil“
 
 - **[hoch]** Systematisch zu früh erfasste Umsätze aus Bill-and-Hold-Vereinbarungen, Vorjahr rückwirkend korrigiert (S. 66): „Die Erfassung von Umsatzerlösen aus dem Verkauf von Produkten im Rahmen von Bill-and-Hold-Vereinbarungen entsprach nicht den Kriterien nach IFRS, infolgedessen wurden Umsatzerlöse systematisch zu früh erfasst“
 - **[hoch]** Prüfer: Außerkraftsetzung interner Kontrollen als besonders wichtiger Prüfungssachverhalt (S. 126): „Die Außerkraftsetzung von internen Kontrollen des Gerresheimer Konzerns“

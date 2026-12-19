@@ -1,5 +1,46 @@
-{"ampel":"gruen","begruendung":"Laut Risikobericht gibt es keinen einzelnen Kunden mit wesentlichem Umsatzanteil, und 92,2 % der Umsätze sind wiederkehrend. Als Risiko genannt wird Wettbewerb und technische Disruption, auch durch KI-Anbieter.",
-"funde":[
-{"beschreibung":"Kein Kunde mit wesentlichem Umsatzanteil","seite":157,"schwere":"niedrig","zitat":"Innerhalb der aktuellen Kundenstruktur gibt es derzeit keinen einzelnen Kunden mit wesentlichen Umsatzanteilen"},
-{"beschreibung":"Risiko durch technische Disruption, u. a. durch KI-basierte Angebote","seite":157,"schwere":"niedrig","zitat":"bleibt das Risiko eines intensiven Wettbewerbs und technischer Disruption – einschließlich durch neue KI-basierte Angebote – bestehen"}],
-"fragen_management":["Wie stark sind Kundenbindung und Preissetzung durch neue KI-Wettbewerber unter Druck?"]}
+{
+ "begruendung": "Laut Risikobericht gibt es keinen einzelnen Kunden mit wesentlichem Umsatzanteil, und 92,2 % der Umsätze sind wiederkehrend. Als Risiko genannt wird Wettbewerb und technische Disruption, auch durch KI-Anbieter.",
+ "funde": [
+  {
+   "beschreibung": "Kein Kunde mit wesentlichem Umsatzanteil",
+   "seite": 157,
+   "schwere": "niedrig",
+   "zitat": "Innerhalb der aktuellen Kundenstruktur gibt es derzeit keinen einzelnen Kunden mit wesentlichen Umsatzanteilen"
+  },
+  {
+   "beschreibung": "Risiko durch technische Disruption, u. a. durch KI-basierte Angebote",
+   "seite": 157,
+   "schwere": "niedrig",
+   "zitat": "bleibt das Risiko eines intensiven Wettbewerbs und technischer Disruption – einschließlich durch neue KI-basierte Angebote – bestehen"
+  }
+ ],
+ "fragen_management": [
+  "Wie stark sind Kundenbindung und Preissetzung durch neue KI-Wettbewerber unter Druck?"
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Kein eingeschränktes Testat, keine Korrektur. Key Audit Matter zu den Wertberichtigungen auf Leasingforderungen von 5,6 Mrd. EUR, dem mit Abstand größten Bilanzposten (Regel: ermessensintensive Bewertung mit hohem Bilanzanteil = gelb).",
  "funde": [
   {
@@ -11,5 +10,49 @@
  ],
  "fragen_management": [
   "Wie wurden die Schätzparameter für zahlungsgestörte Forderungen zuletzt angepasst?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 79.0,
+   "seite": 186,
+   "zitat": "Forderungen aus Finanzierungsleasingverträgen von EUR 5.645,9 Mio",
+   "anmerkung": "5.645,9 von 7.147,5 Mio. EUR Bilanzsumme (S. 39)"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

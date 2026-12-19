@@ -9,10 +9,15 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 | Fortbestand (Going Concern) | 🔴 | Der Abschlussprüfer weist auf eine wesentliche Unsicherheit zur Unternehmensfortführung hin, der Vorstand selbst nennt bestandsgefährdende Finanzierungs- und Liquiditätsrisiken, und das Unternehmen befindet sich in einem StaRUG-Restrukturierungsverfahren. |
 | Finanzierung und Covenants | 🔴 | Die geplante Refinanzierung ist am gescheiterten Verkauf der Kabelsparte zerbrochen. Wesentliche Kreditlinien laufen nur noch über kurzfristige Brückenverlängerungen bis 31. August 2023, die kurzfristigen Finanzschulden haben sich auf 1,16 Mrd. € verdoppelt, und das Eigenkapital ist negativ. |
 | Abhängigkeiten (Kunden, Lieferanten, Personen) | 🟡 | Auf den ausgewählten Seiten keine Zahlen zur Kundenkonzentration; genannt werden das allgemeine Risiko des Verlusts von Großkunden, Kostensteigerungen, die nicht an Kunden weitergegeben werden können, und Abhängigkeiten bei Kupfer. Neu ist ein Abhängigkeitsbericht gegenüber einem Großaktionär. |
-| Rechtsstreitigkeiten und Eventualverbindlichkeiten | 🟡 | Mehrere offene Verfahren mit unklarem Ausgang: Ermittlungen des Bundeskartellamts in frühem Stadium, Schiedsklage gegen den Käufer der Kabelsparte, eine Klage in Frankreich über ursprünglich 12 Mio. €. Keine Angabe zu einer wesentlichen bezifferten Belastung, daher gelb statt rot. |
+| Rechtsstreitigkeiten und Eventualverbindlichkeiten | 🔴 | Das Bundeskartellamt ermittelt (Durchsuchungen auch bei LEONI). Dazu offene Verfahren: Schiedsklage gegen den Käufer der Kabelsparte und eine Klage in Frankreich über ursprünglich 12 Mio. €. |
 | Bilanzqualität und Sondereffekte | 🔴 | Wertminderungen von 603 Mio. € inklusive vollständiger Abschreibung des Goodwills, ein Verlust, der das Grundkapital aufzehrt, und eine große Lücke zwischen berichtetem EBIT und dem gesteuerten EBIT vor Sondereffekten. Der Restrukturierungsplan setzt das Grundkapital auf 0 €. |
 
 ## Fortbestand (Going Concern)
+
+*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🔴 Bestandsgefährdung eingetreten oder an Bedingungen geknüpft
+
+- *pruefer hinweis unsicherheit:* ja, S. 191: „zeigen diese Ereignisse und Gegebenheiten, dass wesentliche Unsicherheiten bestehen, die bedeutsame Zweifel an der Fähigkeit des Unternehmens zur Fortführung der Unternehmenstätigkeit aufwerfen können“
+- *bestandsgefaehrdung akut:* ja, S. 102: „Wie oben beschrieben bestehen bestandsgefährdende Liquiditäts- und Finanzierungsrisiken.“
 
 - **[hoch]** Bestätigungsvermerk mit Hinweis auf wesentliche Unsicherheit zur Unternehmensfortführung (S. 191): „zeigen diese Ereignisse und Gegebenheiten, dass wesentliche Unsicherheiten bestehen, die bedeutsame Zweifel an der Fähigkeit des Unternehmens zur Fortführung der Unternehmenstätigkeit aufwerfen können“
 - **[hoch]** Vorstand bestätigt bestandsgefährdende Liquiditäts- und Finanzierungsrisiken (S. 102): „Wie oben beschrieben bestehen bestandsgefährdende Liquiditäts- und Finanzierungsrisiken.“
@@ -26,6 +31,11 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 - Welche Annahmen des Sanierungsgutachtens (IDW S 6) sind am kritischsten?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* 🔴 Wesentliche Fälligkeit in ≤ 24 Monaten ohne gesicherte Refinanzierung; 🔴 Verschuldungsgrad über 4,0x; 🟡 Finanzierung hängt an Kapitalmaßnahmen oder Verkäufen
+
+- *faelligkeit ohne refinanzierung:* ja (Kreditlinien nur per Brücke bis 31.08.2023), S. 55: „deren Laufzeit jeweils bis ursprünglich Mitte 2023 verlängert wurde (zuletzt prolongiert bis 31. August 2023)“
+- *abhaengig von kapitalmassnahmen:* ja (Restrukturierungsplan mit Kapitalerhöhung), S. 173: „ein Restrukturierungsplan aufgestellt, der unter anderem durch einen Schuldenschnitt, eine Kapitalherabsetzung und eine anschließende Kapitalerhöhung die Refinanzierung des Konzerns sichern soll“
 
 - **[hoch]** Gescheiterter Verkauf der Business Group Automotive Cable Solutions verhinderte die bereits vereinbarte Prolongation aller Kreditverträge (S. 55): „Infolge der Nichterfüllung des Kaufvertrags durch den Käufer konnte die bereits vertraglich fixierte und vollständig dokumentierte Prolongation der Kreditverträge nicht umgesetzt werden.“
 - **[hoch]** Kreditlinien nur kurzfristig über eine Brückenvereinbarung verlängert (S. 55): „deren Laufzeit jeweils bis ursprünglich Mitte 2023 verlängert wurde (zuletzt prolongiert bis 31. August 2023)“
@@ -43,6 +53,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* 🟡 Konzentration ausdrücklich als wesentliches Risiko benannt
+
+- *konzentration wesentliches risiko:* ja (Verlust von Großkunden im Risikobericht), S. 96: „Der Verlust eines oder mehrerer von uns belieferter Großkunden kann übergangsweise zu Gewinn-/Deckungsbeitragsausfällen und zusätzlichen Kapazitätsanpassungskosten führen.“
+
 - **[mittel]** Verlust von Großkunden als Risiko genannt, ohne Angabe von Umsatzanteilen (S. 96): „Der Verlust eines oder mehrerer von uns belieferter Großkunden kann übergangsweise zu Gewinn-/Deckungsbeitragsausfällen und zusätzlichen Kapazitätsanpassungskosten führen.“
 - **[mittel]** Kostensteigerungen können möglicherweise nicht an die Automobilkunden weitergegeben werden (Verhandlungsmacht der OEMs) (S. 95): „Gleichwohl besteht in diesem Zusammenhang das Risiko, dass Kostensteigerungen nicht im selben Maße an die Kunden weitergegeben werden können.“
 - **[niedrig]** Abhängigkeit von Kupferversorgung (S. 95): „Eine Verknappung der Kupferbestände kann zu Lieferengpässen und höheren Kupferpreisen führen.“
@@ -54,6 +68,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 - Welche Geschäfte mit dem Großaktionär bzw. dessen Unternehmen gibt es?
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
+
+*Ampel nach Regelwerk:* 🔴 Laufende behördliche Untersuchung
+
+- *behoerdliche untersuchung:* ja (Bundeskartellamt), S. 100: „Im Januar 2022 haben im Zuge von Ermittlungen des Bundeskartellamts (BKartA) gegen verschiedene Kabelhersteller und weitere branchennahe Gesellschaften auch an Standorten der LEONI-Gruppe Durchsuchungen stattgefunden.“
 
 - **[mittel]** Durchsuchungen im Rahmen von Ermittlungen des Bundeskartellamts wegen möglicher Absprachen bei Metallzuschlägen (S. 100): „Im Januar 2022 haben im Zuge von Ermittlungen des Bundeskartellamts (BKartA) gegen verschiedene Kabelhersteller und weitere branchennahe Gesellschaften auch an Standorten der LEONI-Gruppe Durchsuchungen stattgefunden.“
 - **[mittel]** Ausgang des Kartellverfahrens offen (S. 100): „Da sich das BKartA-Verfahren in einem sehr frühen Stadium befindet, kann derzeit noch keine Aussage über dessen Ausgang getroffen werden.“
@@ -67,6 +85,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 - Bestehen Kundenansprüche im Zusammenhang mit den Metallzuschlägen?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🔴 Wertminderungen über 10 % des Eigenkapitals; 🟡 Bereinigungen über 20 % des EBITDA
+
+- *wertminderung prozent eigenkapital:* 100,0 (603 Mio. €; Eigenkapital danach negativ (S. 173), Anteil also über 100 %), S. 51: „Wertminderungen in Höhe von 603 Mio. €“
 
 - **[hoch]** Wertminderungen von 603 Mio. € wegen der unsicheren Finanzierungssituation (S. 51): „Wertminderungen in Höhe von 603 Mio. €“
 - **[hoch]** Goodwill vollständig abgeschrieben (S. 51): „die vollständige Wertminderung auf Geschäftsoder Firmenwerte in Höhe von 69 Mio. €“

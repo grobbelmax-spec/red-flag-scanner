@@ -1,7 +1,60 @@
-{"ampel":"rot","begruendung":"Die BaFin prüft wegen konkreter Anhaltspunkte für Verstöße gegen Rechnungslegungsvorschriften und hat die Prüfung im Februar 2026 auf weitere Themen und den Halbjahresbericht 2025 ausgeweitet. Ein Sonderausschuss prüft außerdem mögliche Ansprüche gegen ehemalige Vorstandsmitglieder; der Ausgang ist offen.",
-"funde":[
-{"beschreibung":"BaFin-Prüfung wegen konkreter Anhaltspunkte für Verstöße gegen Rechnungslegungsvorschriften","seite":126,"schwere":"hoch","zitat":"aufgrund von konkreten Anhaltspunkten, dass die Gerresheimer AG gegen Rechnungslegungsvorschriften verstoßen hat"},
-{"beschreibung":"BaFin weitet Prüfung aus: Leasing, Nutzungsdauern, mögliche unterlassene Wertminderung, Halbjahresbericht 2025","seite":121,"schwere":"hoch","zitat":"Gegenstand der Erweiterung sind insbesondere mögliche Fehler bei der Bilanzierung von Leasingverbindlichkeiten"},
-{"beschreibung":"Bill-and-Hold-Volumen von 28 Mio. Euro im Fokus der BaFin","seite":46,"schwere":"mittel","zitat":"Bill-and-Hold-Vereinbarungen im Volumen von insgesamt 28 Mio. Euro abgeschlossen wurden"},
-{"beschreibung":"Investigation Committee prüft mögliche Ansprüche gegen ehemalige Vorstandsmitglieder","seite":36,"schwere":"mittel","zitat":"Schließlich ist der Ausschuss zuständig für die Prüfung möglicher Ansprüche gegen ehemalige Vorstandsmitglieder"}],
-"fragen_management":["Wann ist mit einem Abschluss der BaFin-Verfahren zu rechnen, und droht eine Fehlerfeststellung mit Veröffentlichung?","Gibt es Hinweise auf Schadensersatzklagen von Aktionären oder Ansprüche von Banken?","Welche Ansprüche gegen ehemalige Vorstandsmitglieder werden geprüft, und besteht D&O-Deckung?"]}
+{
+ "begruendung": "Die BaFin prüft wegen konkreter Anhaltspunkte für Verstöße gegen Rechnungslegungsvorschriften und hat die Prüfung im Februar 2026 auf weitere Themen und den Halbjahresbericht 2025 ausgeweitet. Ein Sonderausschuss prüft außerdem mögliche Ansprüche gegen ehemalige Vorstandsmitglieder; der Ausgang ist offen.",
+ "funde": [
+  {
+   "beschreibung": "BaFin-Prüfung wegen konkreter Anhaltspunkte für Verstöße gegen Rechnungslegungsvorschriften",
+   "seite": 126,
+   "schwere": "hoch",
+   "zitat": "aufgrund von konkreten Anhaltspunkten, dass die Gerresheimer AG gegen Rechnungslegungsvorschriften verstoßen hat"
+  },
+  {
+   "beschreibung": "BaFin weitet Prüfung aus: Leasing, Nutzungsdauern, mögliche unterlassene Wertminderung, Halbjahresbericht 2025",
+   "seite": 121,
+   "schwere": "hoch",
+   "zitat": "Gegenstand der Erweiterung sind insbesondere mögliche Fehler bei der Bilanzierung von Leasingverbindlichkeiten"
+  },
+  {
+   "beschreibung": "Bill-and-Hold-Volumen von 28 Mio. Euro im Fokus der BaFin",
+   "seite": 46,
+   "schwere": "mittel",
+   "zitat": "Bill-and-Hold-Vereinbarungen im Volumen von insgesamt 28 Mio. Euro abgeschlossen wurden"
+  },
+  {
+   "beschreibung": "Investigation Committee prüft mögliche Ansprüche gegen ehemalige Vorstandsmitglieder",
+   "seite": 36,
+   "schwere": "mittel",
+   "zitat": "Schließlich ist der Ausschuss zuständig für die Prüfung möglicher Ansprüche gegen ehemalige Vorstandsmitglieder"
+  }
+ ],
+ "fragen_management": [
+  "Wann ist mit einem Abschluss der BaFin-Verfahren zu rechnen, und droht eine Fehlerfeststellung mit Veröffentlichung?",
+  "Gibt es Hinweise auf Schadensersatzklagen von Aktionären oder Ansprüche von Banken?",
+  "Welche Ansprüche gegen ehemalige Vorstandsmitglieder werden geprüft, und besteht D&O-Deckung?"
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": true,
+   "seite": 126,
+   "zitat": "aufgrund von konkreten Anhaltspunkten, dass die Gerresheimer AG gegen Rechnungslegungsvorschriften verstoßen hat",
+   "anmerkung": "BaFin"
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

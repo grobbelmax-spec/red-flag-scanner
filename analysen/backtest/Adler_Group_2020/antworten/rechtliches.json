@@ -1,8 +1,33 @@
 {
- "ampel": "gruen",
  "begruendung": "Auf den Seiten keine behördlichen Untersuchungen oder als wesentlich eingestuften Verfahren.",
  "funde": [],
  "fragen_management": [
   "Gibt es Verfahren oder Prüfungen von Aufsichtsbehörden im Zusammenhang mit den Übernahmen?"
- ]
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

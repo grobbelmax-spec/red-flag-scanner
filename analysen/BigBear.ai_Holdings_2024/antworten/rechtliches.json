@@ -1,4 +1,40 @@
-{"ampel":"gruen","begruendung":"Laut Item 3 gibt es nur gewöhnliche Rechtsstreitigkeiten ohne erwartete wesentliche Auswirkung. Im Adjusted EBITDA werden allerdings Kosten für nicht wiederkehrende Rechtsstreitigkeiten von 1,1 Mio. USD herausgerechnet.",
-"funde":[
-{"beschreibung":"Keine wesentlichen Auswirkungen aus laufenden Verfahren erwartet","seite":67,"schwere":"niedrig","zitat":"The outcome of these matters, individually and in the aggregate, is not expected to have a material impact on our consolidated balance sheets, statements of operations or cash flows"}],
-"fragen_management":["Gibt es nach der Bilanzkorrektur Klagen von Aktionären oder Anfragen der SEC?"]}
+{
+ "begruendung": "Laut Item 3 gibt es nur gewöhnliche Rechtsstreitigkeiten ohne erwartete wesentliche Auswirkung. Im Adjusted EBITDA werden allerdings Kosten für nicht wiederkehrende Rechtsstreitigkeiten von 1,1 Mio. USD herausgerechnet.",
+ "funde": [
+  {
+   "beschreibung": "Keine wesentlichen Auswirkungen aus laufenden Verfahren erwartet",
+   "seite": 67,
+   "schwere": "niedrig",
+   "zitat": "The outcome of these matters, individually and in the aggregate, is not expected to have a material impact on our consolidated balance sheets, statements of operations or cash flows"
+  }
+ ],
+ "fragen_management": [
+  "Gibt es nach der Bilanzkorrektur Klagen von Aktionären oder Anfragen der SEC?"
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

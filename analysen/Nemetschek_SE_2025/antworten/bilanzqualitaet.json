@@ -1,4 +1,58 @@
-{"ampel":"gruen","begruendung":"Keine Bilanzkorrekturen, keine Goodwill-Abschreibung. Einziger Beobachtungspunkt: Im Segment Manage ist der Puffer im Werthaltigkeitstest mit 59,7 Mio. Euro vergleichsweise gering.",
-"funde":[
-{"beschreibung":"Geringerer Puffer im Goodwill-Test für das Segment Manage (59,7 Mio. Euro)","seite":208,"schwere":"niedrig","zitat":"Im Segment Manage würde ein Anstieg des Diskontierungszinses nach Steuern von rund 3,4 % oder ein Rückgang des Terminal Value Cash Flow von rund 49,8 % den Headroom in Höhe von 59,7 Mio. EUR eliminieren"}],
-"fragen_management":["Wie entwickelt sich das Segment Manage gegenüber der Planung im Goodwill-Test?"]}
+{
+ "begruendung": "Keine Bilanzkorrekturen, keine Goodwill-Abschreibung. Der Goodwill macht aber 50,3 % der Bilanzsumme aus und ist Prüfungsschwerpunkt; im Segment Manage ist der Puffer im Werthaltigkeitstest mit 59,7 Mio. Euro gering.",
+ "funde": [
+  {
+   "beschreibung": "Geringerer Puffer im Goodwill-Test für das Segment Manage (59,7 Mio. Euro)",
+   "seite": 208,
+   "schwere": "niedrig",
+   "zitat": "Im Segment Manage würde ein Anstieg des Diskontierungszinses nach Steuern von rund 3,4 % oder ein Rückgang des Terminal Value Cash Flow von rund 49,8 % den Headroom in Höhe von 59,7 Mio. EUR eliminieren"
+  }
+ ],
+ "fragen_management": [
+  "Wie entwickelt sich das Segment Manage gegenüber der Planung im Goodwill-Test?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 50.3,
+   "seite": 238,
+   "zitat": "(50,3 % der Bilanzsumme bzw. 110,3 % des Eigenkapitals)",
+   "anmerkung": "Geschäfts- oder Firmenwerte"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

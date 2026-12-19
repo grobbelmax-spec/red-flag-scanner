@@ -1,8 +1,39 @@
 {
- "ampel": "gruen",
  "begruendung": "Kein Hinweis auf eine wesentliche Unsicherheit zur Fortführung. Der Bestätigungsvermerk enthält nur die Standardformulierung zur Prüferpflicht.",
  "funde": [],
  "fragen_management": [
   "Wie hoch ist der freie Kreditrahmen zum Stichtag?"
- ]
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

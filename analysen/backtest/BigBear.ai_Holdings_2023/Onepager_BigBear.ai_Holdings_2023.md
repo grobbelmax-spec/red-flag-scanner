@@ -8,11 +8,15 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 |---|---|---|
 | Fortbestand (Going Concern) | 🟡 | Kein Going-Concern-Hinweis. Der Risikoteil nennt aber Insolvenz bzw. Liquidation als mögliche Folge eines Covenant-Bruchs (Regel: Bestandsgefährdung als mögliches Risiko = gelb). Liquidität 32,6 Mio. USD bei 18,3 Mio. USD operativem Mittelabfluss reicht rechnerisch länger als 12 Monate. |
 | Finanzierung und Covenants | 🔴 | 200 Mio. USD Wandelanleihe (fällig 2026) bei negativem EBITDA (−38,6 Mio. USD, bereinigt −3,2 Mio. USD). Der Verschuldungsgrad ist damit nicht darstellbar und wird wie > 4,0x gewertet. Covenants sind zum Stichtag eingehalten; der Revolver ist erst bei positivem Adjusted EBITDA verfügbar. |
-| Abhängigkeiten (Kunden, Lieferanten, Personen) | 🟡 | Drei Kunden mit jeweils über 10 % stehen zusammen für 49 % des Umsatzes, knapp unter der 50-%-Grenze für rot. Alle Verträge sind vom Kunden jederzeit kündbar. |
+| Abhängigkeiten (Kunden, Lieferanten, Personen) | 🔴 | Drei Kunden mit jeweils über 10 % stehen zusammen für 49 % des Umsatzes; der größte allein für 21 % (Anhang S. 124). Alle Verträge sind vom Kunden jederzeit kündbar. |
 | Rechtsstreitigkeiten und Eventualverbindlichkeiten | 🟢 | Nur übliche Verfahren aus dem gewöhnlichen Geschäftsbetrieb; keine konkrete Untersuchung oder als wesentlich eingestuftes Verfahren. |
 | Bilanzqualität und Sondereffekte | 🟡 | Kein eingeschränktes Testat, keine Korrektur, keine Wertminderung im Jahr 2023. Aber die Bereinigungen vom EBITDA (−38,6) zum Adjusted EBITDA (−3,2 Mio. USD) sind sehr groß, u. a. 18,7 Mio. USD Aktienvergütung (Regel: Bereinigungen > 20 % = gelb). Im Vorjahr 53,5 Mio. USD Goodwill-Abschreibung. |
 
 ## Fortbestand (Going Concern)
+
+*Ampel nach Regelwerk:* 🟡 Bestandsgefährdung als mögliches Risiko genannt
+
+- *bestandsgefaehrdung moeglich:* ja, S. 47: „we could be forced into bankruptcy or liquidation“
 
 - **[mittel]** Insolvenz/Liquidation als mögliche Folge genannt (S. 47): „we could be forced into bankruptcy or liquidation“
 - **[mittel]** Operativer Mittelabfluss 18,3 Mio. USD (S. 79): „Net cash used in operating activities (18,307) (48,918) (19,782)“
@@ -22,6 +26,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 - Welche Kapitalmaßnahmen sind für die nächsten 24 Monate geplant?
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* 🔴 Negatives EBITDA bei Nettoverschuldung (wie > 4,0x gewertet)
 
 - **[hoch]** Gesamtverschuldung 201 Mio. USD, fast nur Wandelanleihe (S. 78): „Total debt 201,229 202,059“
 - **[mittel]** Revolver erst bei positivem Adjusted EBITDA nutzbar (S. 46): „the Company must report Adjusted EBITDA of at least one dollar“
@@ -33,6 +39,11 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* 🔴 Ein Kunde ≥ 20 % des Umsatzes
+
+- *groesster kunde prozent:* 21,0, S. 124: „Customer A $ 33,266 21 %“
+- *top kunden prozent:* 49,0, S. 12: „were derived from three customers comprising 49% of revenue“
+
 - **[mittel]** Drei Kunden = 49 % des Umsatzes (S. 12): „were derived from three customers comprising 49% of revenue“
 - **[mittel]** Kündigung aus Zweckmäßigkeit möglich (S. 12): „includes termination for convenience provisions“
 
@@ -41,12 +52,16 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Laufen derzeit Audits von Regierungsauftraggebern?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🟡 Bereinigungen über 20 % des EBITDA
 
 - **[mittel]** Aktienvergütung 18,7 Mio. USD herausgerechnet (S. 75): „Equity-based compensation 18,671“
 - **[mittel]** Goodwill-Abschreibung im Vorjahr (S. 82): „non-tax-deductible goodwill impairment charge of $35,252 and $18,292“

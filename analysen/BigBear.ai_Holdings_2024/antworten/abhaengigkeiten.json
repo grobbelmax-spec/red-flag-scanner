@@ -1,5 +1,47 @@
-{"ampel":"rot","begruendung":"Vier Kunden stehen jeweils für über 10 % des Umsatzes, zusammen 52 %. Ein großer Teil des Geschäfts hängt an Verträgen mit der US-Regierung, die BigBear.ai auch für Kostenüberschreitungen haftbar machen kann.",
-"funde":[
-{"beschreibung":"Vier Kunden mit je über 10 % Umsatzanteil (13 %, 16 %, 12 %, 11 %), zusammen 52 %","seite":138,"schwere":"hoch","zitat":"Customer A $ 21,284 13 % Customer B 25,681 16 % Customer C 18,731 12 % Customer D — — % Customer E 16,840 11 % All others 75,700 48 %"},
-{"beschreibung":"US-Regierungsverträge können hohe Verluste aus Kostenüberschreitungen verursachen","seite":13,"schwere":"mittel","zitat":"U.S. government contracts can expose us to potentially large losses"}],
-"fragen_management":["Wer sind die vier Großkunden, und wann laufen deren Verträge aus?","Wie hoch ist der Anteil der Umsätze mit US-Behörden, und wie ist der Auftragsbestand abgesichert?"]}
+{
+ "begruendung": "Vier Kunden stehen jeweils für über 10 % des Umsatzes, zusammen 52 %. Ein großer Teil des Geschäfts hängt an Verträgen mit der US-Regierung, die BigBear.ai auch für Kostenüberschreitungen haftbar machen kann.",
+ "funde": [
+  {
+   "beschreibung": "Vier Kunden mit je über 10 % Umsatzanteil (13 %, 16 %, 12 %, 11 %), zusammen 52 %",
+   "seite": 138,
+   "schwere": "hoch",
+   "zitat": "Customer A $ 21,284 13 % Customer B 25,681 16 % Customer C 18,731 12 % Customer D — — % Customer E 16,840 11 % All others 75,700 48 %"
+  },
+  {
+   "beschreibung": "US-Regierungsverträge können hohe Verluste aus Kostenüberschreitungen verursachen",
+   "seite": 13,
+   "schwere": "mittel",
+   "zitat": "U.S. government contracts can expose us to potentially large losses"
+  }
+ ],
+ "fragen_management": [
+  "Wer sind die vier Großkunden, und wann laufen deren Verträge aus?",
+  "Wie hoch ist der Anteil der Umsätze mit US-Behörden, und wie ist der Auftragsbestand abgesichert?"
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": 16,
+   "seite": 138,
+   "zitat": "Customer A $ 21,284 13 % Customer B 25,681 16 % Customer C 18,731 12 % Customer D — — % Customer E 16,840 11 % All others 75,700 48 %",
+   "anmerkung": "Customer B"
+  },
+  "top_kunden_prozent": {
+   "wert": 52,
+   "seite": 138,
+   "zitat": "Customer A $ 21,284 13 % Customer B 25,681 16 % Customer C 18,731 12 % Customer D — — % Customer E 16,840 11 % All others 75,700 48 %",
+   "anmerkung": "13 + 16 + 12 + 11 % der vier Kunden über 10 %"
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

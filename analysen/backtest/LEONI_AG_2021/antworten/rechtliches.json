@@ -1,8 +1,33 @@
 {
- "ampel": "gruen",
  "begruendung": "Keine behördlichen Untersuchungen oder als wesentlich eingestuften Verfahren auf den Seiten.",
  "funde": [],
  "fragen_management": [
   "Gibt es Gewährleistungs- oder Kartellverfahren?"
- ]
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }

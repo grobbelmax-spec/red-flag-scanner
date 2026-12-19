@@ -10,13 +10,17 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 | Finanzierung und Covenants | 🟢 | Die Nettofinanzschulden sind von 294,6 auf 107,5 Mio. Euro gesunken, bei einem EBITDA von 371,1 Mio. Euro. Covenants bestehen, es gibt laut Unternehmen keine Indikation für eine Verletzung. |
 | Abhängigkeiten (Kunden, Lieferanten, Personen) | 🟢 | Laut Risikobericht gibt es keinen einzelnen Kunden mit wesentlichem Umsatzanteil, und 92,2 % der Umsätze sind wiederkehrend. Als Risiko genannt wird Wettbewerb und technische Disruption, auch durch KI-Anbieter. |
 | Rechtsstreitigkeiten und Eventualverbindlichkeiten | 🟢 | Auf den ausgewählten Seiten finden sich keine konkreten Rechtsstreitigkeiten, Ermittlungen oder Eventualverbindlichkeiten mit Bedeutung. Der Vorfilter hat hier vor allem allgemeine Seiten (z. B. Nachhaltigkeit) getroffen. |
-| Bilanzqualität und Sondereffekte | 🟢 | Keine Bilanzkorrekturen, keine Goodwill-Abschreibung. Einziger Beobachtungspunkt: Im Segment Manage ist der Puffer im Werthaltigkeitstest mit 59,7 Mio. Euro vergleichsweise gering. |
+| Bilanzqualität und Sondereffekte | 🟡 | Keine Bilanzkorrekturen, keine Goodwill-Abschreibung. Der Goodwill macht aber 50,3 % der Bilanzsumme aus und ist Prüfungsschwerpunkt; im Segment Manage ist der Puffer im Werthaltigkeitstest mit 59,7 Mio. Euro gering. |
 
 ## Fortbestand (Going Concern)
+
+*Ampel nach Regelwerk:* keine Regel ausgelöst
 
 - **[niedrig]** Vorstand: keine bestandsgefährdenden Risiken (S. 167): „Die identifizierten Risiken haben weder einzeln noch in ihrer Gesamtheit einen bestandsgefährdenden Charakter“
 
 ## Finanzierung und Covenants
+
+*Ampel nach Regelwerk:* keine Regel ausgelöst
 
 - **[niedrig]** Covenants im Konsortialkredit, keine Indikation einer Verletzung (S. 142): „Es gibt keine Indikation, dass diese nicht eingehalten wurden oder werden können“
 - **[niedrig]** Revolvierender Kredit von 500 Mio. Euro nur mit 59,4 Mio. Euro gezogen (S. 142): „Die revolvierenden Konsortialkredite mit einem Volumen von 500 Mio. EUR wurden mit 59,4 Mio. EUR (Vorjahr: 201,0 Mio. EUR) in Anspruch genommen“
@@ -26,6 +30,8 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Abhängigkeiten (Kunden, Lieferanten, Personen)
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 - **[niedrig]** Kein Kunde mit wesentlichem Umsatzanteil (S. 157): „Innerhalb der aktuellen Kundenstruktur gibt es derzeit keinen einzelnen Kunden mit wesentlichen Umsatzanteilen“
 - **[niedrig]** Risiko durch technische Disruption, u. a. durch KI-basierte Angebote (S. 157): „bleibt das Risiko eines intensiven Wettbewerbs und technischer Disruption – einschließlich durch neue KI-basierte Angebote – bestehen“
 
@@ -34,12 +40,18 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Rechtsstreitigkeiten und Eventualverbindlichkeiten
 
+*Ampel nach Regelwerk:* keine Regel ausgelöst
+
 Keine Funde.
 
 **Fragen an das Management:**
 - Gibt es anhängige Rechtsstreitigkeiten mit einem Streitwert über 5 Mio. Euro?
 
 ## Bilanzqualität und Sondereffekte
+
+*Ampel nach Regelwerk:* 🟡 Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme
+
+- *kam ermessen prozent bilanzsumme:* 50,3 (Geschäfts- oder Firmenwerte), S. 238: „(50,3 % der Bilanzsumme bzw. 110,3 % des Eigenkapitals)“
 
 - **[niedrig]** Geringerer Puffer im Goodwill-Test für das Segment Manage (59,7 Mio. Euro) (S. 208): „Im Segment Manage würde ein Anstieg des Diskontierungszinses nach Steuern von rund 3,4 % oder ein Rückgang des Terminal Value Cash Flow von rund 49,8 % den Headroom in Höhe von 59,7 Mio. EUR eliminieren“
 

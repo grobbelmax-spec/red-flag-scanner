@@ -1,5 +1,4 @@
 {
- "ampel": "gelb",
  "begruendung": "Kein eingeschränktes Testat, keine Korrektur, nur 0,4 Mio. EUR Wertminderung. Der Prüfer nennt aber die Pensionsrückstellungen (62,4 Mio. EUR, 32,6 % der Bilanzsumme) als Key Audit Matter (Regel: ermessensintensive Bewertung mit hohem Bilanzanteil = gelb). Die Eigenkapitalquote liegt bei 12,9 %.",
  "funde": [
   {
@@ -11,5 +10,49 @@
  ],
  "fragen_management": [
   "Wie stark reagiert das Eigenkapital auf eine Zinssenkung um 1 Prozentpunkt?"
- ]
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 32.6,
+   "seite": 158,
+   "zitat": "EUR 62.4 million (32.6% of consolidated total assets)",
+   "anmerkung": "Pensionen"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
 }
