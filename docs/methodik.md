@@ -18,19 +18,21 @@ Geschäftsbericht (PDF)
 Vorfilter                vorfilter.py: je Kategorie die Seiten mit den meisten Suchbegriffen
    │                     (ein Bericht hat 150–350 Seiten, bewertet werden je Kategorie bis zu 8)
    ▼
-Bewertung                ki_analyse.py: Sprachmodell bewertet die Seiten nach dem Prüfkatalog
-   │                     und liefert JSON in festem Schema (Ampel, Begründung, Funde mit Seite + Zitat)
+Fakten                   ki_analyse.py: Sprachmodell beantwortet feste Faktenfragen je Bereich
+   │                     und liefert JSON in festem Schema (Fakten, Funde, Begründung, je mit Seite + Zitat)
    ▼
 Zitatprüfung             Code prüft jedes Zitat wörtlich gegen die genannte Seite
    ▼
 Quality of Earnings      qoe.py: Modell liefert nur belegte Zahlen, der Code rechnet
+   ▼
+Regelwerk                regeln.py: Code berechnet aus belegten Fakten (und QoE) die Ampel je Bereich
    ▼
 Ausgabe                  bericht.py / folien.py: Onepager, Foliensatz, Sammeltabelle
 ```
 
 ## 3. Prüfkatalog
 
-Der Katalog ([`pruefkatalog.yaml`](../pruefkatalog.yaml)) legt für fünf Bereiche fest, wonach gesucht und wie bewertet wird:
+Der Katalog ([`pruefkatalog.yaml`](../pruefkatalog.yaml)) legt für fünf Bereiche fest, wonach gesucht wird; die Faktenfragen und Regeln je Bereich stehen in Abschnitt 5:
 
 | Bereich | Typische Warnsignale |
 |---|---|
@@ -52,7 +54,33 @@ Sprachmodelle können plausibel klingende, aber falsche Belege erzeugen. Deshalb
 - Nicht bestätigte Zitate werden im Onepager und auf den Folien sichtbar markiert, nicht stillschweigend übernommen.
 - Antworten, die nicht exakt dem Schema entsprechen (z. B. unbekannte Ampelwerte oder Zusatzfelder), werden abgelehnt.
 
-## 5. Quality of Earnings light
+## 5. Regelwerk: Fakten vom Modell, Ampel vom Code
+
+Das Sprachmodell vergibt keine Ampeln. Es beantwortet je Bereich eine feste Liste von Faktenfragen, jeweils mit
+Wert, Seite und wörtlichem Zitat, z. B. `covenant_ereignis: ja (S. 67, „…“)` oder `groesster_kunde_prozent: 38,0`.
+Der Code ([`bausteine/regeln.py`](../bausteine/regeln.py)) prüft jedes Zitat und wendet dann feste Regeln an:
+
+| Bereich | Rot, wenn … | Gelb, wenn … |
+|---|---|---|
+| Fortbestand | Prüfer oder Management nennen wesentliche Unsicherheit; Bestandsgefährdung eingetreten oder an Bedingungen geknüpft | Bestandsgefährdung als mögliches Risiko; Fortführung hängt an Planannahmen; Liquidität < 12 Monate |
+| Finanzierung | Covenant-Bruch, Waiver oder Aussetzung; wesentliche Fälligkeit ≤ 24 Monate ohne gesicherte Refinanzierung; Verschuldungsgrad > 4,0x; negatives EBITDA bei Nettoverschuldung | Verschuldungsgrad 3,0–4,0x; knapper Covenant-Spielraum; Finanzierung hängt an Kapitalmaßnahmen oder Verkäufen |
+| Abhängigkeiten | ein Kunde ≥ 20 % des Umsatzes; größte Kunden zusammen ≥ 50 %; Wegfall eines Hauptkunden | ein Kunde 10–20 %; Konzentration ausdrücklich als wesentliches Risiko benannt |
+| Rechtliches | laufende behördliche Untersuchung; Verfahren laut Bericht wesentlich | konkret benanntes Verfahren; Vorwürfe Dritter |
+| Bilanzqualität | eingeschränktes Testat; Korrektur früherer Abschlüsse; wesentliche Kontrollschwäche; Wertminderungen > 10 % des Eigenkapitals | Bereinigungen > 20 % des EBITDA; Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme; ungewöhnliche Umsatzrealisierung |
+
+Ergänzend:
+- **Ein Fakt ohne bestätigtes Zitat zählt nicht** und wird im Onepager als „nicht gewertet“ markiert.
+- Liegt eine QoE-Rechnung vor, hat ihr Verschuldungsgrad (Net Debt weit / konservatives EBITDA) Vorrang vor der
+  Angabe im Bericht. Auch der Anteil der Bereinigungen am EBITDA wird, wenn nicht direkt genannt, aus der QoE berechnet.
+- Bei **Finanzdienstleistern** (Banken, Leasing) gelten die Verschuldungsregeln nicht.
+- Onepager und Folien zeigen je Bereich, **welche Regel** die Ampel ausgelöst hat.
+
+Der Vorteil gegenüber einer Ampel aus dem Ermessen des Modells: Jede Ampel ist nachvollziehbar und reproduzierbar,
+dieselben Fakten führen immer zur selben Bewertung, und jede Frage wird bei jedem Bericht beantwortet. Bei der
+Umstellung hat genau das Fakten zutage gebracht, die vorher übersehen wurden (siehe
+[backtest/ergebnisse.md](../backtest/ergebnisse.md#neubewertung-mit-regelwerk-im-code)).
+
+## 6. Quality of Earnings light
 
 Das Modell sucht das berichtete EBITDA, die Bereinigungen des Managements und alle Schuldenposten, jeweils mit
 Seite und Zitat, und ordnet jede Bereinigung als *nachvollziehbar* oder *fraglich* ein. Gerechnet wird im Code:
@@ -68,21 +96,21 @@ Seite und Zitat, und ordnet jede Bereinigung als *nachvollziehbar* oder *fraglic
 So wird sichtbar, wie stark das Bild des Managements von einer vorsichtigen Sicht abweicht
 (Beispiel Gerresheimer 2025: 4,95x laut Unternehmen, 6,7x konservativ).
 
-## 6. Gesamturteil
+## 7. Gesamturteil
 
 Eine feste Regel statt Ermessen: ab zwei roten Bereichen **Hohes Risiko**, bei genau einem **Erhöhtes Risiko**,
 sonst kein Hinweis auf hohes Risiko. Gelbe Bereiche allein lösen kein Urteil aus.
 
-## 7. Betriebsarten
+## 8. Betriebsarten
 
 | Modus | Aufruf | Zweck |
 |---|---|---|
-| API | ohne Zusatz | Bewertung direkt über die Claude API; vor dem Lauf werden die Kosten geschätzt und bestätigt |
+| API | ohne Zusatz | Faktenabfrage direkt über die Claude API; vor dem Lauf werden die Kosten geschätzt und bestätigt |
 | Export/Import | `--export`, danach `--import` | Ohne API-Zugang: Anfragen werden als Dateien exportiert, in einer Chat-Oberfläche beantwortet und wieder eingelesen. Ab dem Import läuft alles identisch zum API-Weg, inklusive Schema- und Zitatprüfung |
 | Stichwort-Baseline | `--demo` | Ohne Sprachmodell: Ampeln nur aus Stichwort-Treffern. Dient als Vergleichsmaßstab |
 | Nur Vorfilter | `--ohne-ki` | Zeigt die ausgewählten Seiten und die geschätzten Kosten |
 
-## 8. Validierung
+## 9. Validierung
 
 - **Berichte mitten in der Krise** (Leoni 2022, Gerresheimer 2025, BigBear.ai 2024) und ein gesunder
   Vergleich (Nemetschek 2025): prüft, ob vorhandene Warnsignale vollständig und belegt gefunden werden.
@@ -90,7 +118,7 @@ sonst kein Hinweis auf hohes Risiko. Gelbe Bereiche allein lösen kein Urteil au
   mit vorab festgelegten Regeln. Details: [backtest/ergebnisse.md](../backtest/ergebnisse.md).
 - **Net Debt** stimmte in den abgeglichenen Fällen (Leoni 2022, Gerresheimer 2025, Nemetschek 2025, Jungheinrich 2023) mit der Angabe des Unternehmens überein.
 
-## 9. Grenzen
+## 10. Grenzen
 
 - Outside-in-Screening ersetzt keine Due Diligence. Der Bericht zeigt nur, was das Unternehmen selbst offenlegt.
 - Bilanzmanipulation, die im Bericht nicht angelegt ist, kann der Scanner nicht erkennen (siehe Adler, GRENKE im Backtest).

@@ -72,12 +72,12 @@ BayWa AG;2023;ki;rechtliches;gelb;1;0
 Bertrandt AG;2023;ki;fortbestand;gruen;1;0
 Bertrandt AG;2023;ki;finanzierung;gruen;1;0
 Bertrandt AG;2023;ki;bilanzqualitaet;gruen;2;0
-Bertrandt AG;2023;ki;abhaengigkeiten;gruen;1;0
+Bertrandt AG;2023;ki;abhaengigkeiten;rot;1;0
 Bertrandt AG;2023;ki;rechtliches;gruen;0;0
 BigBear.ai Holdings;2023;ki;fortbestand;gelb;2;0
 BigBear.ai Holdings;2023;ki;finanzierung;rot;3;1
 BigBear.ai Holdings;2023;ki;bilanzqualitaet;gelb;2;0
-BigBear.ai Holdings;2023;ki;abhaengigkeiten;gelb;2;0
+BigBear.ai Holdings;2023;ki;abhaengigkeiten;rot;2;0
 BigBear.ai Holdings;2023;ki;rechtliches;gruen;0;0
 GESCO SE;2023;ki;fortbestand;gruen;0;0
 GESCO SE;2023;ki;finanzierung;gruen;2;0
@@ -101,12 +101,12 @@ Gigaset AG;2022;ki;abhaengigkeiten;gruen;0;0
 Gigaset AG;2022;ki;rechtliches;gelb;1;0
 Jungheinrich AG;2023;ki;fortbestand;gruen;1;0
 Jungheinrich AG;2023;ki;finanzierung;gruen;2;0
-Jungheinrich AG;2023;ki;bilanzqualitaet;gruen;0;0
+Jungheinrich AG;2023;ki;bilanzqualitaet;gelb;0;0
 Jungheinrich AG;2023;ki;abhaengigkeiten;gruen;0;0
 Jungheinrich AG;2023;ki;rechtliches;gruen;0;0
 LEONI AG;2021;ki;fortbestand;rot;2;2
 LEONI AG;2021;ki;finanzierung;rot;2;2
-LEONI AG;2021;ki;bilanzqualitaet;gelb;2;0
+LEONI AG;2021;ki;bilanzqualitaet;rot;2;0
 LEONI AG;2021;ki;abhaengigkeiten;gruen;1;0
 LEONI AG;2021;ki;rechtliches;gruen;0;0
 Nemetschek SE;2024;ki;fortbestand;gruen;1;0
@@ -116,6 +116,6 @@ Nemetschek SE;2024;ki;abhaengigkeiten;gruen;0;0
 Nemetschek SE;2024;ki;rechtliches;gruen;0;0
 VARTA AG;2022;ki;fortbestand;rot;3;3
 VARTA AG;2022;ki;finanzierung;rot;3;3
-VARTA AG;2022;ki;bilanzqualitaet;gelb;1;0
+VARTA AG;2022;ki;bilanzqualitaet;rot;1;0
 VARTA AG;2022;ki;abhaengigkeiten;gelb;2;0
 VARTA AG;2022;ki;rechtliches;gruen;0;0
