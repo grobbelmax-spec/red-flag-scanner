@@ -3,3 +3,6 @@ __pycache__/
 berichte/
 ergebnisse/
 arbeit/
+
+# Anfragen enthalten ganze Seiten aus Geschäftsberichten, nicht veröffentlichen
+analysen/*/anfragen/
