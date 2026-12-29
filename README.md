@@ -49,11 +49,14 @@ Je Unternehmen einen Foliensatz (PowerPoint und PDF) und einen Onepager:
 Executive Summary, Red-Flag-Übersicht, eine Folie je auffälligem Bereich, Quality of Earnings mit Überleitung,
 priorisierte Fragen an das Management und ein Anhang mit allen Belegstellen.
 
-| Executive Summary | Red-Flag-Übersicht | Quality of Earnings |
-|---|---|---|
-| ![Executive Summary](docs/folie-summary.png) | ![Red-Flag-Übersicht](docs/folie-uebersicht.png) | ![Quality of Earnings light](docs/folie-qoe.png) |
+Aufbau nach dem Top-down-Prinzip: Jeder Folientitel ist die Kernaussage, darunter folgen Begründung,
+ausgelöste Regeln und Belege. Alle Folien nutzen dasselbe Raster.
 
-*Beispiel: Leoni AG, Geschäftsbericht 2022.*
+| Executive Summary | Vertiefung je Bereich | Empfehlung |
+|---|---|---|
+| ![Executive Summary](docs/vapiano-summary.png) | ![Vertiefung Finanzierung](docs/vapiano-finanzierung.png) | ![Empfehlung](docs/vapiano-empfehlung.png) |
+
+*Beispiel: Vapiano SE, Geschäftsbericht 2018 (Insolvenz 2020), [ganzer Foliensatz als PDF](analysen/backtest/Vapiano_SE_2018/Folien_Vapiano_SE_2018.pdf).*
 
 ## Fallstudien: Berichte mitten in der Krise
 

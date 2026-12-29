@@ -75,6 +75,8 @@ th{color:var(--ink3);font-weight:600;font-size:13px}
 .example img{width:100%;border:1px solid var(--line);border-radius:8px;display:block}
 .example ul{margin:0;padding-left:18px;color:var(--ink2)}
 .example li{margin-bottom:8px}
+.example .thumbs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:10px}
+.example .note{font-size:13px;color:var(--ink2);margin:14px 0 16px}
 .limits{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .limit{background:var(--panel);border-radius:12px;padding:18px}
 .limit h4{margin:0 0 6px;font-size:15px}
@@ -117,7 +119,7 @@ html[lang="en"] [data-l="en"]{display:revert}
  </div>
  <div class="cta">
   <a class="btn primary" href="https://github.com/grobbelmax-spec/red-flag-scanner"><span data-l="de">Code auf GitHub</span><span data-l="en">Code on GitHub</span></a>
-  <a class="btn ghost" href="https://github.com/grobbelmax-spec/red-flag-scanner/blob/main/analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pdf"><span data-l="de">Beispiel-Foliensatz (Leoni)</span><span data-l="en">Sample slide deck (Leoni)</span></a>
+  <a class="btn ghost" href="https://github.com/grobbelmax-spec/red-flag-scanner/blob/main/analysen/backtest/Vapiano_SE_2018/Folien_Vapiano_SE_2018.pdf"><span data-l="de">Beispiel-Foliensatz (Vapiano)</span><span data-l="en">Sample slide deck (Vapiano)</span></a>
   <a class="btn ghost" href="https://github.com/grobbelmax-spec/red-flag-scanner/blob/main/backtest/ergebnisse.md"><span data-l="de">Alle Ergebnisse</span><span data-l="en">Full results</span></a>
  </div>
 </div>
@@ -150,16 +152,24 @@ html[lang="en"] [data-l="en"]{display:revert}
 </div></section>
 
 <section><div class="wrap example">
- <a href="https://github.com/grobbelmax-spec/red-flag-scanner/blob/main/analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pdf"><img src="folie-summary.png" alt="Executive-Summary-Folie des Scanners zur Leoni AG, Geschäftsbericht 2022"></a>
  <div>
-  <h2><span data-l="de">Beispiel: Leoni AG, Bericht 2022</span><span data-l="en">Example: Leoni AG, 2022 report</span></h2>
-  <p class="sub"><span data-l="de">Ein Jahr vor der Sanierung nach StaRUG zeigt der Scanner 4 von 5 Bereichen rot:</span><span data-l="en">One year before its court-supervised restructuring, the scanner flags 4 of 5 areas red:</span></p>
+  <a href="https://github.com/grobbelmax-spec/red-flag-scanner/blob/main/analysen/backtest/Vapiano_SE_2018/Folien_Vapiano_SE_2018.pdf"><img src="vapiano-summary.png" alt="Executive-Summary-Folie des Scanners zur Vapiano SE, Geschäftsbericht 2018"></a>
+  <div class="thumbs">
+   <a href="https://github.com/grobbelmax-spec/red-flag-scanner/blob/main/analysen/backtest/Vapiano_SE_2018/Folien_Vapiano_SE_2018.pdf"><img src="vapiano-finanzierung.png" alt="Vertiefungsfolie Finanzierung und Covenants, Vapiano SE"></a>
+   <a href="https://github.com/grobbelmax-spec/red-flag-scanner/blob/main/analysen/backtest/Vapiano_SE_2018/Folien_Vapiano_SE_2018.pdf"><img src="vapiano-empfehlung.png" alt="Folie Empfehlung und priorisierte Fragen an das Management, Vapiano SE"></a>
+  </div>
+ </div>
+ <div>
+  <h2><span data-l="de">Beispiel: Vapiano SE, Bericht 2018</span><span data-l="en">Example: Vapiano SE, 2018 report</span></h2>
+  <p class="sub"><span data-l="de">Im Geschäftsbericht 2018, etwa ein Jahr vor der Insolvenz 2020, kommt der Scanner auf „Hohes Risiko“: Fortbestand und Finanzierung rot, Bilanzqualität gelb.</span><span data-l="en">In the 2018 annual report, about a year before the 2020 insolvency, the scanner rates "high risk": going concern and financing red, accounting quality amber.</span></p>
   <ul>
-   <li><span data-l="de">Prüferhinweis zur Unternehmensfortführung</span><span data-l="en">Auditor's going-concern emphasis</span></li>
-   <li><span data-l="de">Geplatzter Verkauf als Baustein der Refinanzierung</span><span data-l="en">Failed divestment that was part of the refinancing</span></li>
-   <li><span data-l="de">603 Mio. € Wertminderungen</span><span data-l="en">€603m impairments</span></li>
-   <li><span data-l="de">Untersuchung des Bundeskartellamts</span><span data-l="en">Investigation by the German competition authority</span></li>
+   <li><span data-l="de">Der Jahresverlust von 101,0 Mio. € zehrt rund 77 % des Eigenkapitals auf</span><span data-l="en">The €101.0m loss wipes out about 77% of equity</span></li>
+   <li><span data-l="de">Financial Covenants gebrochen, die Kreditlinie von 66 Mio. € steht deshalb als kurzfristig in der Bilanz</span><span data-l="en">Financial covenants breached, so the €66m credit line is shown as current</span></li>
+   <li><span data-l="de">Berichtetes EBITDA negativ (−5,4 Mio. €) bei 173,7 Mio. € Nettoverschuldung</span><span data-l="en">Reported EBITDA negative (−€5.4m) against €173.7m net debt</span></li>
+   <li><span data-l="de">Das bereinigte EBITDA von 29,0 Mio. € entsteht erst durch 34,4 Mio. € Bereinigungen</span><span data-l="en">Adjusted EBITDA of €29.0m only after €34.4m of adjustments</span></li>
   </ul>
+  <p class="note"><span data-l="de">Jeder Punkt ist im Foliensatz mit Seite und wörtlichem Zitat belegt. Bewertet mit dem Regelwerk, das vor dieser Testrunde feststand.</span><span data-l="en">Each point is backed in the deck by page and verbatim quote. Rated with the rule set fixed before this test round.</span></p>
+  <a class="btn ghost" href="https://github.com/grobbelmax-spec/red-flag-scanner/blob/main/analysen/backtest/Vapiano_SE_2018/Folien_Vapiano_SE_2018.pdf"><span data-l="de">Ganzen Foliensatz ansehen (PDF, 10 Folien)</span><span data-l="en">View the full deck (PDF, 10 slides)</span></a>
  </div>
 </div></section>
 
