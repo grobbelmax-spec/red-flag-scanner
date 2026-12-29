@@ -1,0 +1,56 @@
+{
+ "begruendung": "HGB-Abschluss ohne bereinigte Kennzahlen; der Bestätigungsvermerk enthält keine Besonderheiten. Der Gewinn ist stark gesunken (EBIT 30,4 nach 65,2 Mio. €), was aber operativ (Baukonjunktur) erklärt wird.",
+ "funde": [
+  {
+   "beschreibung": "EBIT mehr als halbiert",
+   "seite": 18,
+   "zitat": "Ergebnis vor Zinsen und Steuern (EBIT) 30.383 65.198",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

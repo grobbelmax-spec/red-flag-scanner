@@ -1,0 +1,64 @@
+{
+ "begruendung": "Die Übernahme von DESTACO wurde mit einer Brückenfinanzierung bezahlt, die durch einen Schuldschein abgelöst wurde. Der Nettoverschuldungsgrad stieg auf 2,8x bereinigtes EBITDA (Vorjahr 0,3x) und liegt damit unter der Schwelle von 3,0x.",
+ "funde": [
+  {
+   "beschreibung": "Nettoverschuldungsgrad auf 2,8x gestiegen",
+   "seite": 53,
+   "zitat": "Bereinigtes EBITDA 241,2 215,3 12,0 % Nettoverschuldungsgrad 2,8 x 0,3 x",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Brückenfinanzierung durch Schuldschein abgelöst",
+   "seite": 10,
+   "zitat": "die Brückenfinanzierung für die DESTACO-Übernahme in Höhe von 250 Mio. € durch einen Schuldschein mit attraktiven Konditionen abgelöst",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie schnell soll der Verschuldungsgrad nach der DESTACO-Übernahme wieder sinken?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": 2.8,
+   "seite": 53,
+   "zitat": "Bereinigtes EBITDA 241,2 215,3 12,0 % Nettoverschuldungsgrad 2,8 x 0,3 x",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

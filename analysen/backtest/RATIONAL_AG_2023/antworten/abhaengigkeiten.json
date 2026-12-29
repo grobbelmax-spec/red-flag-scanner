@@ -1,0 +1,38 @@
+{
+ "begruendung": "Breit diversifiziert über Regionen (DACH/EMEA rund 54 %, Nordamerika rund 26 %, Asien rund 17 %); keine Kundenkonzentration genannt.",
+ "funde": [
+  {
+   "beschreibung": "Regionale Verteilung des Umsatzes",
+   "seite": 11,
+   "zitat": "We generated a total of around 54% of our sales revenues in the DACH and EMEA segments",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

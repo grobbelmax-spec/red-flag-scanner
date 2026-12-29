@@ -1,0 +1,64 @@
+{
+ "begruendung": "Die Bankverbindlichkeiten stiegen auf 191,9 Mio. € (Investitionen), der Verschuldungsgrad auf 2,67x und liegt damit unter 3,0x. Die Covenants des Konsortialkredits wurden eingehalten.",
+ "funde": [
+  {
+   "beschreibung": "Verschuldungsgrad auf 2,67x gestiegen",
+   "seite": 18,
+   "zitat": "Nettoverschuldungsgrad 2,67 1,32",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Covenants eingehalten",
+   "seite": 19,
+   "zitat": "Im Geschäftsjahr 2023 sind diese Covenants sämtlich eingehalten worden",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch sind die Covenant-Schwellen im Konsortialkredit?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": 2.67,
+   "seite": 18,
+   "zitat": "Nettoverschuldungsgrad 2,67 1,32",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

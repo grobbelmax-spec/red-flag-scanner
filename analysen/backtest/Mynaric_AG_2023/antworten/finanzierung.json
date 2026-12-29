@@ -1,0 +1,64 @@
+{
+ "begruendung": "Neue besicherte Darlehensfazilität über 75 Mio. US-$ (2023). Bei einem Betriebsverlust von 79,2 Mio. € und Abschreibungen von 11,6 Mio. € ist das EBITDA deutlich negativ, während Darlehen von 59,5 Mio. € nur 24,0 Mio. € Zahlungsmittel gegenüberstehen.",
+ "funde": [
+  {
+   "beschreibung": "Betriebsverlust von 79,2 Mio. €",
+   "seite": 16,
+   "zitat": "Das Betriebsergebnis in Form eines Betriebsverlust stieg auf T€ 79.163",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Langfristige Darlehen von 59,5 Mio. € neu aufgenommen",
+   "seite": 19,
+   "zitat": "Langfristige Darlehensverbindlichkeiten stiegen auf T€ 59.496 (31. Dezember 2022: 0 €)",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Covenants und Sicherheiten enthält die Kreditvereinbarung?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": true,
+   "seite": 16,
+   "zitat": "Das Betriebsergebnis in Form eines Betriebsverlust stieg auf T€ 79.163",
+   "anmerkung": "Betriebsverlust 79,2 Mio. € + Abschreibungen 11,6 Mio. € (S. 16) ergibt EBITDA ≈ −67,5 Mio. €; Darlehen 59,5 Mio. € > Zahlungsmittel 24,0 Mio. €"
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

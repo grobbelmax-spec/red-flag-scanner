@@ -1,0 +1,38 @@
+{
+ "begruendung": "Kein Kunde über 10 % des Umsatzes.",
+ "funde": [
+  {
+   "beschreibung": "Kein Kunde über 10 % des Umsatzes",
+   "seite": 244,
+   "zitat": "no single customer generated more than 10 per cent of the revenue",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

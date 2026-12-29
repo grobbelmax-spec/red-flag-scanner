@@ -1,0 +1,71 @@
+{
+ "begruendung": "Die Finanzierung wurde 2018 mit Schuldschein und Konsortialkredit neu aufgestellt (Laufzeit bis 7 Jahre). Die Nettoverschuldungsquote stieg aber auf 3,8x EBITDA (Vorjahr 2,3x). Die Kreditlinien hängen an Covenants.",
+ "funde": [
+  {
+   "beschreibung": "Nettoverschuldung auf 3,8x EBITDA gestiegen",
+   "seite": 36,
+   "zitat": "Die Nettoverschuldungsquote (Netto-Bankverbindlichkeiten/EBITDA) stieg auf 3,8 (Vj. 2,3)",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Kreditlinien hängen an Covenants",
+   "seite": 46,
+   "zitat": "Die Verfügbarkeit dieser Kreditlinien steht jedoch unter bestimmten Voraussetzungen, unter anderem der Einhaltung marktüblicher Finanzkennzahlrelationen",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Liquiditätsbedarf über der Eigenfinanzierungskraft",
+   "seite": 46,
+   "zitat": "hat sich der Liquiditätsbedarf deutlich erhöht und lag über den Eigeninanzierungsmöglichkeiten der Gruppe",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch sind die Covenant-Schwellen im Vergleich zu 3,8x?",
+  "Wie entwickelt sich der Free Cashflow ohne weitere Zukäufe?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": 3.8,
+   "seite": 36,
+   "zitat": "Die Nettoverschuldungsquote (Netto-Bankverbindlichkeiten/EBITDA) stieg auf 3,8 (Vj. 2,3)",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

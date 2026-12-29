@@ -1,0 +1,40 @@
+{
+ "begruendung": "Rückstellungen für Rechtsstreitigkeiten und Schiedsverfahren stiegen um 17,4 Mio. €, ein konkretes wesentliches Verfahren wird nicht benannt.",
+ "funde": [
+  {
+   "beschreibung": "Rückstellungen für Rechtsstreitigkeiten und Schiedsverfahren gestiegen",
+   "seite": 29,
+   "zitat": "The further increase in the amount of EUR 17.4 m relates to litigation and arbitration proceedings",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Verfahren stehen hinter dem Anstieg der Rückstellungen?"
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

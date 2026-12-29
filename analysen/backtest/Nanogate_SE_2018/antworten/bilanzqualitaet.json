@@ -1,0 +1,58 @@
+{
+ "begruendung": "Der Bestätigungsvermerk ist uneingeschränkt; der Bericht weist kein bereinigtes EBITDA aus. Die Bilanzsumme wuchs durch Zukäufe auf 338,4 Mio. €, die Eigenkapitalquote sank auf 33,2 %.",
+ "funde": [
+  {
+   "beschreibung": "Eigenkapitalquote auf 33,2 % gesunken",
+   "seite": 36,
+   "zitat": "Die Eigenkapitalquote belief sich zum Bilanzstichtag mit 33,2 Prozent (Vj. 39,9 Prozent)",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch waren die Transaktions- und Integrationskosten im EBITDA?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

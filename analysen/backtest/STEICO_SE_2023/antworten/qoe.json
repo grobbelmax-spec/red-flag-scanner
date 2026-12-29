@@ -1,0 +1,17 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": false,
+ "ebitda_berichtet": 0,
+ "ebitda_seite": 0,
+ "ebitda_zitat": "",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Verbindlichkeiten gegenüber Kreditinstituten",
+   "betrag": 191.9,
+   "art": "finanzschulden",
+   "seite": 19,
+   "zitat": "Die Verbindlichkeiten gegenüber Kreditinstituten stiegen auf 191,9 Mio. €"
+  }
+ ]
+}

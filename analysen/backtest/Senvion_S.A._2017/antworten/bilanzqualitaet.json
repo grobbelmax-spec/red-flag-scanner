@@ -1,0 +1,71 @@
+{
+ "begruendung": "Das Unternehmen steuert über ein bereinigtes EBITDA; Reorganisationsaufwand von 54,1 Mio. € entspricht rund 36 % des bereinigten EBITDA. Dazu kommen gestiegene Gewährleistungsrückstellungen wegen technischer Probleme. Das Eigenkapital sank auf 230,1 Mio. € (Quote 12,7 %).",
+ "funde": [
+  {
+   "beschreibung": "Reorganisationsaufwand von 54,1 Mio. € herausgerechnet",
+   "seite": 29,
+   "zitat": "Reorganization expenses –54.1 0.0",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Höhere Gewährleistungsrückstellungen wegen technischer Probleme",
+   "seite": 29,
+   "zitat": "a rise of specific warranty provisions regarding technical issues within the electrical system on the 3.XM WTG series",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Eigenkapitalquote auf 12,7 % gesunken",
+   "seite": 30,
+   "zitat": "Shareholder equity 230,094 333,751 Total assets 1,808,085 2,101,139 Equity ratio in % 12.7 15.9",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch sind die erwarteten Kosten der Nachbesserungen an der 3.XM-Serie?",
+  "Fallen Reorganisationskosten auch 2018 an?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": 35.7,
+   "seite": 29,
+   "zitat": "Reorganization expenses –54.1 0.0",
+   "anmerkung": "54,1 / 151,6 Mio. € bereinigtes EBITDA"
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 9.6,
+   "seite": 82,
+   "zitat": "Net book values of capitalized development costs of EUR 174 m",
+   "anmerkung": "174 / 1.808,1 Mio. € Bilanzsumme (S. 43)"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

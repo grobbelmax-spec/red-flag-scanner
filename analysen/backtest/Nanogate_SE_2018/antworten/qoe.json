@@ -1,0 +1,24 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 24.2,
+ "ebitda_seite": 54,
+ "ebitda_zitat": "EBITDA 24.170 21.547",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Finanzverbindlichkeiten gegenüber Kreditinstituten",
+   "betrag": 129.8,
+   "art": "finanzschulden",
+   "seite": 36,
+   "zitat": "In Summe beliefen sich die Finanzverbindlichkeiten des Konzerns gegenüber Kreditinstituten zum Abschlussstichtag auf 129,8 Mio. Euro"
+  },
+  {
+   "bezeichnung": "Liquide Mittel",
+   "betrag": 38.2,
+   "art": "liquiditaet",
+   "seite": 36,
+   "zitat": "liquide Mittel in Höhe von 38,2 Mio. Euro"
+  }
+ ]
+}

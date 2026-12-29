@@ -1,0 +1,24 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": false,
+ "ebitda_berichtet": 0,
+ "ebitda_seite": 0,
+ "ebitda_zitat": "",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Langfristige Darlehensverbindlichkeiten",
+   "betrag": 59.5,
+   "art": "finanzschulden",
+   "seite": 19,
+   "zitat": "Langfristige Darlehensverbindlichkeiten stiegen auf T€ 59.496"
+  },
+  {
+   "bezeichnung": "Zahlungsmittel",
+   "betrag": 24.0,
+   "art": "liquiditaet",
+   "seite": 18,
+   "zitat": "auf T€ 23.958 zum 31. Dezember 2023"
+  }
+ ]
+}

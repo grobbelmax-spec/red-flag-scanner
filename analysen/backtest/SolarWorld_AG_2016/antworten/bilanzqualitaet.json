@@ -1,0 +1,58 @@
+{
+ "begruendung": "Außerplanmäßige Wertminderungen von 24,7 Mio. € entsprechen rund 20 % des auf 121,8 Mio. € gesunkenen Eigenkapitals. Der Bestätigungsvermerk ist uneingeschränkt.",
+ "funde": [
+  {
+   "beschreibung": "Wertminderungen von 24,7 Mio. € auf Sachanlagen und immaterielle Vermögenswerte",
+   "seite": 135,
+   "zitat": "eine außerplanmäßige Wertminderung in Höhe von 24,7 Mio. €",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Annahmen zu Modulpreisen liegen dem Werthaltigkeitstest zugrunde?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": 20.3,
+   "seite": 135,
+   "zitat": "eine außerplanmäßige Wertminderung in Höhe von 24,7 Mio. €",
+   "anmerkung": "24,7 / 121,8 Mio. € Eigenkapital (S. 12)"
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

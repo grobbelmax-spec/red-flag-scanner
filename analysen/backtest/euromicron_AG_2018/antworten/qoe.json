@@ -1,0 +1,40 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 1.9,
+ "ebitda_seite": 42,
+ "ebitda_zitat": "Ergebnis vor Zinsen, Steuern und Abschreibungen (EBITDA) 1,9 9,5",
+ "anpassungen": [
+  {
+   "bezeichnung": "Sonderkosten (Rechts- und Beratungskosten, Personalmaßnahmen)",
+   "betrag": 4.6,
+   "einschaetzung": "fraglich",
+   "kommentar": "Sonderkosten fallen auch im Vorjahr an (4,0 Mio. €), sind also wiederkehrend.",
+   "seite": 42,
+   "zitat": "Sonderkosten (EBITDA-wirksam) – 4,6 – 4,0"
+  }
+ ],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Verbindlichkeiten gegenüber Kreditinstituten",
+   "betrag": 97.6,
+   "art": "finanzschulden",
+   "seite": 126,
+   "zitat": "Verbindlichkeiten gegenüber Kreditinstituten 97.639 90.549"
+  },
+  {
+   "bezeichnung": "Verbindlichkeiten aus Finanzierungsleasing",
+   "betrag": 1.2,
+   "art": "finanzschulden",
+   "seite": 126,
+   "zitat": "Verbindlichkeiten aus Finanzierungsleasing 1.153 1.664"
+  },
+  {
+   "bezeichnung": "Zahlungsmittel",
+   "betrag": 6.6,
+   "art": "liquiditaet",
+   "seite": 126,
+   "zitat": "äquivalente 6.553 4.954"
+  }
+ ]
+}

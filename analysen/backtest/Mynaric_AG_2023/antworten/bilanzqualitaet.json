@@ -1,0 +1,58 @@
+{
+ "begruendung": "Wertminderungen auf die AIR-Technologie und Vorräte; bei negativem Eigenkapital ist eine Quote zum Eigenkapital nicht sinnvoll. Kein bereinigtes EBITDA.",
+ "funde": [
+  {
+   "beschreibung": "Wertminderung der AIR-Technologie",
+   "seite": 18,
+   "zitat": "in Höhe von T€ 3.308",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie werthaltig sind die aktivierten Entwicklungskosten für CONDOR?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

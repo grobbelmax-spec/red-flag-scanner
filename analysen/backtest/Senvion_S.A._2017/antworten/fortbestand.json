@@ -1,0 +1,46 @@
+{
+ "begruendung": "Kein Hinweis des Abschlussprüfers oder des Managements auf eine Gefährdung der Fortführung. Die Liquidität liegt bei 235,2 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Liquidität weiterhin hoch, alle Zahlungsverpflichtungen erfüllt",
+   "seite": 30,
+   "zitat": "In the 2017 financial year, the Group was able to meet all payment obligations at all times",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie entwickelt sich die Liquidität bei weiter sinkenden Anzahlungen von Kunden?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

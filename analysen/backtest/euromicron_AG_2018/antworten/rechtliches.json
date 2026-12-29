@@ -1,0 +1,46 @@
+{
+ "begruendung": "Mehrere konkrete Verfahren werden genannt: Klage gegen ein früheres Vorstandsmitglied (Tantiemen nach DPR-Fehlerfeststellung), Klage gegen eine Bank und ein Steuerstreit über rund 5,8 Mio. € Kapitalertragsteuer.",
+ "funde": [
+  {
+   "beschreibung": "Steuerstreit über Kapitalertragsteuer (ca. 5,8 Mio. €)",
+   "seite": 69,
+   "zitat": "fordert Anrechnungsbeträge in Höhe von insgesamt ca. EUR 5,8 Mio. (zzgl. Zinsen) zurück",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Klage gegen früheres Vorstandsmitglied wegen Tantiemen",
+   "seite": 69,
+   "zitat": "Die euromicron AG nimmt mit Klage vor dem Landgericht Frankfurt am Main ein ehemaliges Vorstandsmitglied",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist das Risiko aus dem Kapitalertragsteuer-Verfahren inklusive Zinsen?"
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": true,
+   "seite": 69,
+   "zitat": "Die euromicron AG nimmt mit Klage vor dem Landgericht Frankfurt am Main ein ehemaliges Vorstandsmitglied",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

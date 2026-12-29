@@ -1,0 +1,40 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 151.6,
+ "ebitda_seite": 25,
+ "ebitda_zitat": "Adjusted EBITDA 151.6",
+ "anpassungen": [
+  {
+   "bezeichnung": "Reorganisationsaufwand",
+   "betrag": -54.1,
+   "einschaetzung": "nachvollziehbar",
+   "kommentar": "Das Unternehmen berichtet nur ein bereinigtes EBITDA; der Reorganisationsaufwand ist zahlungswirksam und wird konservativ abgezogen.",
+   "seite": 29,
+   "zitat": "Reorganization expenses –54.1 0.0"
+  }
+ ],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Anleihe (High Yield)",
+   "betrag": 392.5,
+   "art": "finanzschulden",
+   "seite": 29,
+   "zitat": "including the high-yield bond (EUR 392.5 m; previous period: EUR 392.9 m)"
+  },
+  {
+   "bezeichnung": "Kurzfristige Bankverbindlichkeiten",
+   "betrag": 4.6,
+   "art": "finanzschulden",
+   "seite": 43,
+   "zitat": "Short-term loans and current portion of long-term loans 8.2 4,555 7,566"
+  },
+  {
+   "bezeichnung": "Liquide Mittel",
+   "betrag": 235.2,
+   "art": "liquiditaet",
+   "seite": 30,
+   "zitat": "At EUR 235.2 m (previous period: EUR 441.1 m)"
+  }
+ ]
+}

@@ -1,0 +1,56 @@
+{
+ "begruendung": "Finanzschulden sehr gering (kurzfristig 35 Mio. €, langfristig 28 Mio. €) bei 175 Mio. € Zahlungsmitteln; Free Cashflow vor Akquisitionen 465 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Kurzfristige Finanzschulden deutlich reduziert",
+   "seite": 53,
+   "zitat": "significant reduction in the Group’s current financial liabilities by € 126 million to now only € 35 million",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

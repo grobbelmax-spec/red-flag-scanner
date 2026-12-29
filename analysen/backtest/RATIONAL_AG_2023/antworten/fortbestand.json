@@ -1,0 +1,44 @@
+{
+ "begruendung": "Der Vorstand sieht keine bestandsgefährdenden Risiken; der Bestätigungsvermerk enthält keinen Hinweis zur Fortführung.",
+ "funde": [
+  {
+   "beschreibung": "Keine bestandsgefährdenden Risiken",
+   "seite": 26,
+   "zitat": "This exercise did not identify any risks, either individually or in combination, that could represent a threat to the continued existence of the business as a going concern",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

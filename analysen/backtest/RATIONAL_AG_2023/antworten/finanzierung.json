@@ -1,0 +1,62 @@
+{
+ "begruendung": "Keine Bankschulden mehr (letzte Kredite 2023 getilgt), 402,7 Mio. € liquide Mittel und Einlagen, Kreditlinien ohne Covenants.",
+ "funde": [
+  {
+   "beschreibung": "Letzte Bankkredite 2023 getilgt",
+   "seite": 32,
+   "zitat": "the last outstanding bank loans were repaid in fiscal year 2023",
+   "schwere": "niedrig"
+  },
+  {
+   "beschreibung": "Kreditlinien ohne Covenants",
+   "seite": 69,
+   "zitat": "The existing credit lines are not subject to any covenants",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

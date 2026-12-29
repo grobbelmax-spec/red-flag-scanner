@@ -1,0 +1,31 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": false,
+ "ebitda_berichtet": 0,
+ "ebitda_seite": 0,
+ "ebitda_zitat": "",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Kurzfristige Finanzverbindlichkeiten",
+   "betrag": 35,
+   "art": "finanzschulden",
+   "seite": 53,
+   "zitat": "current financial liabilities by € 126 million to now only € 35 million"
+  },
+  {
+   "bezeichnung": "Langfristige Finanzverbindlichkeiten",
+   "betrag": 28,
+   "art": "finanzschulden",
+   "seite": 53,
+   "zitat": "non-current financial liabilities increased by € 10 million to € 28 million"
+  },
+  {
+   "bezeichnung": "Zahlungsmittel",
+   "betrag": 175,
+   "art": "liquiditaet",
+   "seite": 53,
+   "zitat": "were up year-on-year by € 56 million or 47 % to € 175 million"
+  }
+ ]
+}

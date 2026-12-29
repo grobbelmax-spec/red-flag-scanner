@@ -1,0 +1,38 @@
+{
+ "begruendung": "Laut Bericht keine laufenden Prozesse mit möglichen negativen Folgen.",
+ "funde": [
+  {
+   "beschreibung": "Keine laufenden Prozesse",
+   "seite": 26,
+   "zitat": "Jedoch bestanden im Geschäftsjahr 2023 keine laufenden Prozesse",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

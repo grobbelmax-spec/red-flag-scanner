@@ -1,0 +1,24 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": -25.8,
+ "ebitda_seite": 12,
+ "ebitda_zitat": "EBITDA 40.815 -25.778 -66.593",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Finanzschulden",
+   "betrag": 390.5,
+   "art": "finanzschulden",
+   "seite": 51,
+   "zitat": "Unsere Finanzschulden konnten wir im Verlauf des Jahres um insgesamt 15,3 Mio. € auf 390,5"
+  },
+  {
+   "bezeichnung": "Flüssige Mittel",
+   "betrag": 88.1,
+   "art": "liquiditaet",
+   "seite": 12,
+   "zitat": "Flüssige Mittel 188.642 88.072"
+  }
+ ]
+}

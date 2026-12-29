@@ -1,0 +1,38 @@
+{
+ "begruendung": "Keine konkreten Verfahren benannt; ein Austauschprogramm für ein Bauteil älterer Gasgeräte wird beschrieben.",
+ "funde": [
+  {
+   "beschreibung": "Austauschprogramm für ältere Gasgeräte",
+   "seite": 29,
+   "zitat": "were tracked among a small proportion of gas-operated combi-steamers from older product lines that are no longer distributed",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

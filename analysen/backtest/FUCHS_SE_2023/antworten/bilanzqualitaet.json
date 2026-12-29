@@ -1,0 +1,56 @@
+{
+ "begruendung": "Einziger Key Audit Matter ist die Werthaltigkeit der Firmenwerte (249 Mio. €, 10,3 % der Bilanzsumme). Kein bereinigtes Ergebnis.",
+ "funde": [
+  {
+   "beschreibung": "Firmenwert 10,3 % der Bilanzsumme",
+   "seite": 204,
+   "zitat": "goodwill amounting in total to € 249 Mio (10.3 % of total assets or 13.8 % of equity)",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 10.3,
+   "seite": 204,
+   "zitat": "goodwill amounting in total to € 249 Mio (10.3 % of total assets or 13.8 % of equity)",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

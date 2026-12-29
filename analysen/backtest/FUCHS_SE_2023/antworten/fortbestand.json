@@ -1,0 +1,44 @@
+{
+ "begruendung": "Der Vorstand sieht keine bestandsgefährdenden Risiken; Eigenkapitalquote 74 %.",
+ "funde": [
+  {
+   "beschreibung": "Keine bestandsgefährdenden Risiken erkennbar",
+   "seite": 72,
+   "zitat": "The Executive Board cannot currently discern any risks jeopardizing the company as a going concern",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

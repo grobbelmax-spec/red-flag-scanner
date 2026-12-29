@@ -16,7 +16,7 @@ Gedacht für die frühe Phase eines Deals, **vor** dem Datenraum. Es ersetzt kei
 > (going concern, covenants, concentration, litigation, accounting quality). Every finding is backed by a page
 > reference and a verbatim quote that the code verifies. The model only extracts evidenced facts; the traffic-light
 > rating is computed by deterministic rules in code. In an ex-ante backtest with pre-registered rules, the prior-year
-> report showed at least one red flag in 7 of 8 later crisis cases (3 rated "high risk"); none of 4 healthy
+> report showed at least one red flag in 10 of 13 later crisis cases (6 rated "high risk"); none of 9 healthy
 > controls was rated "high risk", one showed a single red area (customer concentration).
 
 ## Ergebnis auf einen Blick
@@ -25,16 +25,17 @@ Gedacht für die frühe Phase eines Deals, **vor** dem Datenraum. Es ersetzt kei
 
 | | |
 |---|---|
-| Spätere Krisenfälle mit rotem Bereich **im Bericht des Vorjahres** | **7 von 8** |
-| davon Gesamturteil „Hohes Risiko“ (2+ rote Bereiche) | 3 von 8 |
-| Gesunde Vergleichsunternehmen mit „Hohes Risiko“ | **0 von 4** |
-| Gesunde Vergleichsunternehmen mit einem roten Bereich | 1 von 4 (Kundenkonzentration) |
-| Reine Stichwortsuche ohne Bewertung (Vergleichsmaßstab) | 12 von 12 rot, trennt nicht |
+| Spätere Krisenfälle mit rotem Bereich **im Bericht des Vorjahres** | **10 von 13** |
+| davon Gesamturteil „Hohes Risiko“ (2+ rote Bereiche) | 6 von 13 |
+| Gesunde Vergleichsunternehmen mit „Hohes Risiko“ | **0 von 9** |
+| Gesunde Vergleichsunternehmen mit einem roten Bereich | 1 von 9 (Kundenkonzentration) |
+| Reine Stichwortsuche ohne Bewertung (Vergleichsmaßstab) | 22 von 22 rot, trennt nicht |
 | Belegzitate, die der Code auf der genannten Seite bestätigt hat | alle (Abweichungen werden markiert) |
 
 Das Frühsignal kam bei allen Treffern aus der **Finanzierung**: Covenant-Brüche, Waiver, kurzfristige Fälligkeiten ohne
 Anschlussfinanzierung, Verschuldungsgrad über 4x. Spätere **Bilanzierungsskandale** (Adler, GRENKE) waren im
-Vorjahresbericht dagegen nicht erkennbar. Methode, Auslegungen und Grenzen:
+Vorjahresbericht dagegen nicht erkennbar, ebenso wenig Krisen, die sich erst nach dem Bericht operativ
+aufbauten (Nanogate, Senvion: nur gelbe Signale). Methode, Auslegungen und Grenzen:
 [backtest/ergebnisse.md](backtest/ergebnisse.md).
 
 ## Was der Scanner liefert
@@ -58,7 +59,7 @@ priorisierte Fragen an das Management und ein Anhang mit allen Belegstellen.
 | **BigBear.ai 2024** (KI/Software, 10-K, englisch) | Restatement, hohe Verluste | 3 von 5 | Korrektur früherer Abschlüsse, Schwächen im Kontrollsystem, 4 Kunden mit 52 % des Umsatzes, Schulden bei negativem EBITDA; Adjusted EBITDA exakt nachgerechnet (−2,4 Mio. USD), konservativ −36,6 Mio. USD | [Folien](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pdf) · [Onepager](analysen/BigBear.ai_Holdings_2024/Onepager_BigBear.ai_Holdings_2024.md) |
 | **Nemetschek SE 2025** (Software, MDAX) | gesund (Gegenprobe) | 0 von 5 | Keine roten Bereiche; Net Debt 107,5 Mio. € wie ausgewiesen, Verschuldungsgrad 0,3x | [Folien](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_2025.pdf) · [Onepager](analysen/Nemetschek_SE_2025/Onepager_Nemetschek_SE_2025.md) |
 
-Die 12 Backtest-Analysen mit Folien, Onepagern und allen Bewertungen liegen unter [analysen/backtest/](analysen/backtest/).
+Die 22 Backtest-Analysen mit Folien, Onepagern und allen Bewertungen liegen unter [analysen/backtest/](analysen/backtest/).
 
 ## Methodik in Kürze
 
@@ -138,14 +139,14 @@ pytest
 ## Grenzen
 
 - Outside-in-Screening: Der Scanner sieht nur, was das Unternehmen selbst veröffentlicht.
-- Kleine Validierungsstichprobe (12 Berichte im Backtest); ein Plausibilitätstest, kein statistischer Beweis.
+- Kleine Validierungsstichprobe (22 Berichte im Backtest); ein Plausibilitätstest, kein statistischer Beweis.
 - Das Sprachmodell, das die Fakten herauszieht, kannte die Backtest-Fälle. Regeln im Code, Platzhalter statt
   Firmennamen und die Zitatprüfung verringern den Rückschaufehler, schließen ihn aber nicht aus.
 - Für Finanzdienstleister passen die Finanzierungskennzahlen nur eingeschränkt.
 
 ## Weiterentwicklung
 
-- Unabhängige Bewertung des Backtests (zweite Person oder Modell ohne Vorwissen) und mehr Vergleichsunternehmen
+- Unabhängige Bewertung des Backtests (zweite Person oder Modell ohne Vorwissen) und noch mehr Vergleichsunternehmen
 - Zusätzlicher Prüfbereich für Governance-Signale (Related Parties, Prüferwechsel, Leerverkäufer-Berichte)
 - Vergleich über mehrere Jahre desselben Unternehmens (Trend statt Momentaufnahme)
 - Einfache Weboberfläche zum Hochladen eines Berichts

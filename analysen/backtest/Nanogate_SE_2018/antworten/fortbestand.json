@@ -1,0 +1,46 @@
+{
+ "begruendung": "Kein Hinweis auf eine Gefährdung der Fortführung. Der Bestätigungsvermerk ist uneingeschränkt; zum Stichtag gab es 38,2 Mio. € liquide Mittel und 35,8 Mio. € freie Kreditlinien.",
+ "funde": [
+  {
+   "beschreibung": "Liquide Mittel und freie Kreditlinien",
+   "seite": 36,
+   "zitat": "Zum Bilanzstichtag verfügten wir konzernweit über liquide Mittel in Höhe von 38,2 Mio. Euro sowie ungenutzte Kreditlinien in Höhe von 35,8 Mio. Euro",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie stark belasten die Anlaufkosten der Großprojekte 2019 die Liquidität?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

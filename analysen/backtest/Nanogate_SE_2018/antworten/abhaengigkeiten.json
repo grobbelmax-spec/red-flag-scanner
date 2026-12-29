@@ -1,0 +1,46 @@
+{
+ "begruendung": "Die zehn größten Kunden stehen für rund 38 % des Umsatzes, der größte für rund 12 %. Der Bericht betont die Abhängigkeit von der Automobilbranche.",
+ "funde": [
+  {
+   "beschreibung": "Größter Kunde rund 12 % des Umsatzes",
+   "seite": 44,
+   "zitat": "Kein Kunde trägt mehr als rund zwölf Prozent zum Konzernumsatz bei",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Top-10-Kunden rund 38 % des Umsatzes",
+   "seite": 44,
+   "zitat": "erzielte Nanogate mit den zehn größten Kunden rund 38 Prozent (Vj. 49 Prozent) des Konzernumsatzes",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wer sind die größten Kunden und wie lange laufen die Serienaufträge?"
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": 12,
+   "seite": 44,
+   "zitat": "Kein Kunde trägt mehr als rund zwölf Prozent zum Konzernumsatz bei",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": 38,
+   "seite": 44,
+   "zitat": "erzielte Nanogate mit den zehn größten Kunden rund 38 Prozent (Vj. 49 Prozent) des Konzernumsatzes",
+   "anmerkung": "Top-10"
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

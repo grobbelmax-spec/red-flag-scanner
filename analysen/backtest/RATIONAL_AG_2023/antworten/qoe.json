@@ -1,0 +1,17 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 310,
+ "ebitda_seite": 111,
+ "ebitda_zitat": "EBITDA m EUR 310 268",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Liquide Mittel und kurzfristige Einlagen",
+   "betrag": 402.7,
+   "art": "liquiditaet",
+   "seite": 19,
+   "zitat": "At 402.7 million euros, the balance of cash, cash equivalents and deposits"
+  }
+ ]
+}

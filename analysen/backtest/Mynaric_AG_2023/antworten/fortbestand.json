@@ -1,0 +1,59 @@
+{
+ "begruendung": "Der Abschlussprüfer weist auf eine wesentliche Unsicherheit zur Fortführung hin. Das Eigenkapital ist mit −49,3 Mio. € negativ, der Konzernverlust lag bei 93,5 Mio. €, liquide Mittel bei Freigabe nur 13,4 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Prüfer: wesentliche Unsicherheit zur Fortführung",
+   "seite": 130,
+   "zitat": "Wesentliche Unsicherheit im Zusammenhang mit der Fortführung der Unternehmenstätigkeit",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Negatives Eigenkapital und hoher Verlust",
+   "seite": 130,
+   "zitat": "einen Konzernverlust in Höhe von EUR 93,5 Mio ausweist, während sich das Nettoumlaufvermögen des Konzerns zum 31. Dezember 2023 auf minus EUR 19,4 Mio und das Eigenkapital auf minus EUR 49,3 Mio belaufen",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Fortführung hängt an neuen Ausschreibungen und Vorauszahlungen",
+   "seite": 74,
+   "zitat": "ist der Konzern davon abhängig, weitere große öffentliche Projektausschreibungen zu gewinnen und entsprechende Vorauszahlungen aus den gewonnenen Ausschreibungen zu erhalten",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie lange reicht die Liquidität ohne neue Vorauszahlungen?",
+  "Welche Finanzierungsoptionen gibt es, falls der Produktionshochlauf sich weiter verzögert?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": true,
+   "seite": 130,
+   "zitat": "Wesentliche Unsicherheit im Zusammenhang mit der Fortführung der Unternehmenstätigkeit",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": true,
+   "seite": 74,
+   "zitat": "ist der Konzern davon abhängig, weitere große öffentliche Projektausschreibungen zu gewinnen und entsprechende Vorauszahlungen aus den gewonnenen Ausschreibungen zu erhalten",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

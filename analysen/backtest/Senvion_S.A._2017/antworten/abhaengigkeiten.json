@@ -1,0 +1,33 @@
+{
+ "begruendung": "Der Bericht nennt keine Umsatzanteile einzelner Kunden und keine ausdrückliche Konzentration als wesentliches Risiko.",
+ "funde": [],
+ "fragen_management": [
+  "Welchen Umsatzanteil haben die größten Kunden und Märkte (z. B. UK)?"
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

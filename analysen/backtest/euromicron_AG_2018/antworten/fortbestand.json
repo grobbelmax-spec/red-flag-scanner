@@ -1,0 +1,47 @@
+{
+ "begruendung": "Der Vorstand begründet den Fortbestand mit mehreren Optionen zur Tilgung von 25 Mio. € im Januar 2020 (Kapitalmarkt, Verkäufe, Refinanzierung, Verlängerung). Der Fortbestand hängt damit ausdrücklich an diesen Maßnahmen. Der Prüfer nennt keine wesentliche Unsicherheit.",
+ "funde": [
+  {
+   "beschreibung": "Fortbestand an Optionen zur Tilgung geknüpft",
+   "seite": 69,
+   "zitat": "Zusammengefasst sieht der Vorstand auf­ grund dieser verschiedenen und als realistisch einzuschätzenden Optionen den Fortbestand der Gesellschaft mit hoher Wahrscheinlichkeit als gegeben an",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche der Optionen zur Tilgung ist bereits vertraglich gesichert?",
+  "Wie sieht der Liquiditätsplan bis Januar 2020 aus?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": true,
+   "seite": 69,
+   "zitat": "Zusammengefasst sieht der Vorstand auf­ grund dieser verschiedenen und als realistisch einzuschätzenden Optionen den Fortbestand der Gesellschaft mit hoher Wahrscheinlichkeit als gegeben an",
+   "anmerkung": "Fortbestand wird an Optionen wie Kapitalmarkt, Verkäufe und Refinanzierung geknüpft"
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

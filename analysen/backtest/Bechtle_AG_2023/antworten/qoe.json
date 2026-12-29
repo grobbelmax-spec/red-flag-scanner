@@ -1,0 +1,31 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": 508.9,
+ "ebitda_seite": 3,
+ "ebitda_zitat": "EBITDA €k 111,126 126,337 127,826 143,628 508,917",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Langfristige Finanzverbindlichkeiten (inkl. Wandelanleihe)",
+   "betrag": 524.1,
+   "art": "finanzschulden",
+   "seite": 109,
+   "zitat": "underwent a surge from €261.9 million to €524.1 million"
+  },
+  {
+   "bezeichnung": "Kurzfristige Finanzverbindlichkeiten",
+   "betrag": 16.4,
+   "art": "finanzschulden",
+   "seite": 109,
+   "zitat": "from €111.4 million to €16.4 million"
+  },
+  {
+   "bezeichnung": "Liquidität inkl. Festgeldern und Wertpapieren",
+   "betrag": 465.8,
+   "art": "liquiditaet",
+   "seite": 109,
+   "zitat": "at a very comfortable level of €465.8 million"
+  }
+ ]
+}

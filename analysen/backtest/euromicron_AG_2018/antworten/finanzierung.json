@@ -1,0 +1,71 @@
+{
+ "begruendung": "Eine vertraglich fixierte Tilgung von 25 Mio. € ist zum 31. Januar 2020 fällig; wie sie bezahlt wird, prüft der Vorstand noch (Kapitalmarkt, Verkäufe, Refinanzierung). Die Nettofinanzverschuldung von 92,2 Mio. € steht einem EBITDA von 1,9 Mio. € gegenüber. Die Covenants wurden 2018 eingehalten.",
+ "funde": [
+  {
+   "beschreibung": "Tilgung von 25 Mio. € im Januar 2020, Finanzierung offen",
+   "seite": 126,
+   "zitat": "Zur Tilgung der EUR 25,0 Mio. stehen der Gesellschaft verschiedene Optionen zur Verfü­ gung, deren Validierung der Vorstand bereits 2018 angestoßen hat",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Nettofinanzverschuldung 92,2 Mio. € bei EBITDA 1,9 Mio. €",
+   "seite": 55,
+   "zitat": "beläuft sich zum Stichtag 31. Dezember 2018 auf EUR 92,2 Mio. (i. Vj. EUR 87,3 Mio.)",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Covenants im Berichtsjahr eingehalten",
+   "seite": 126,
+   "zitat": "Im Berichtsjahr wurden die vereinbarten Finanzkennzahlen eingehal­ ten",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie viel Spielraum bleibt bei den quartalsweise getesteten Covenants?",
+  "Welche Assets sollen verkauft werden und zu welchem Preis?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": true,
+   "seite": 126,
+   "zitat": "Zur Tilgung der EUR 25,0 Mio. stehen der Gesellschaft verschiedene Optionen zur Verfü­ gung, deren Validierung der Vorstand bereits 2018 angestoßen hat",
+   "anmerkung": "Tilgung am 31.01.2020, also innerhalb von 24 Monaten; Optionen erst in Prüfung"
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": true,
+   "seite": 126,
+   "zitat": "Dazu gehören zum einen Maßnahmen zur Beschaffung von Liqui­ dität am Kapitalmarkt, zum anderen werden Desinvestmentmaßnahmen zum Verkauf nicht­ strategischer Assets geprüft",
+   "anmerkung": ""
+  }
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "begruendung": "Eigenkapitalquote 76,4 %, kein bereinigtes EBITDA. Key Audit Matters zu Gewährleistungsrückstellungen (22,9 Mio. €) und aktivierten Entwicklungskosten, beide klein im Verhältnis zur Bilanzsumme von 966,8 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Gewährleistungsrückstellungen als Key Audit Matter",
+   "seite": 78,
+   "zitat": "mEUR 22.9 in non-current and current provisions for warranties",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 2.4,
+   "seite": 78,
+   "zitat": "mEUR 22.9 in non-current and current provisions for warranties",
+   "anmerkung": "22,9 / 966,8 Mio. € Bilanzsumme (S. 6)"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

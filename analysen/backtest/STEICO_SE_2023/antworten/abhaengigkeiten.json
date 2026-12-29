@@ -1,0 +1,38 @@
+{
+ "begruendung": "Breite Kundenstruktur: größter Kunde 5,4 %, die zehn größten zusammen 20,7 % des Umsatzes.",
+ "funde": [
+  {
+   "beschreibung": "Größter Kunde 5,4 % des Umsatzes",
+   "seite": 11,
+   "zitat": "mit dem größten Kunden 5,4 % des Konzernumsatzes generiert",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": 5.4,
+   "seite": 11,
+   "zitat": "mit dem größten Kunden 5,4 % des Konzernumsatzes generiert",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": 20.7,
+   "seite": 11,
+   "zitat": "Auf die zehn größten Kunden entfallen insgesamt 20,7 % des Konzernumsatzes",
+   "anmerkung": "Top-10"
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

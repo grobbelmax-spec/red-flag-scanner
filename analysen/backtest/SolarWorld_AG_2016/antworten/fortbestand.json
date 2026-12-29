@@ -1,0 +1,53 @@
+{
+ "begruendung": "Der Abschlussprüfer weist im Bestätigungsvermerk ausdrücklich auf bestandsgefährdende Risiken hin: Der Fortbestand hängt davon ab, dass die eingeleiteten Maßnahmen wirken (nach dem damals geltenden Prüfungsstandard die Form des Fortführungshinweises).",
+ "funde": [
+  {
+   "beschreibung": "Prüfer weist im Bestätigungsvermerk auf bestandsgefährdende Risiken hin",
+   "seite": 166,
+   "zitat": "Ohne diese Beurteilung einzuschränken, weisen wir auf die Ausführungen im Konzernlagebericht hin",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Fortbestand hängt am Erfolg der eingeleiteten Maßnahmen",
+   "seite": 166,
+   "zitat": "dass es bestandsgefährdende Folgen haben könnte, sollten sich die von den gesetzlichen Vertretern erwarteten positiven Auswirkungen der eingeleiteten strategischen und operativen Maßnahmen nicht einstellen",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie lange reicht die Liquidität, wenn die Preisentwicklung im Modulmarkt anhält?",
+  "Welche Maßnahmen sichern den Fortbestand, falls die Planannahmen nicht eintreten?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": true,
+   "seite": 166,
+   "zitat": "Ohne diese Beurteilung einzuschränken, weisen wir auf die Ausführungen im Konzernlagebericht hin",
+   "anmerkung": "Hinweis auf bestandsgefährdende Risiken im Bestätigungsvermerk (Form vor ISA 570 n. F.)"
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": true,
+   "seite": 70,
+   "zitat": "Dies könnte bis hin zur Bestandsgefährdung führen",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": true,
+   "seite": 166,
+   "zitat": "dass es bestandsgefährdende Folgen haben könnte, sollten sich die von den gesetzlichen Vertretern erwarteten positiven Auswirkungen der eingeleiteten strategischen und operativen Maßnahmen nicht einstellen",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

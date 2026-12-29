@@ -1,0 +1,65 @@
+{
+ "begruendung": "Die vereinbarten Covenants wurden 2016 verfehlt; die Gläubiger verzichten nur gegen Einhaltung einer Mindestliquidität auf ihr Kündigungsrecht. Das EBITDA ist mit −25,8 Mio. € negativ bei einer Nettoverschuldung von 302,4 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Covenants 2016 verfehlt, Gläubiger verzichten nur unter Auflage einer Mindestliquidität",
+   "seite": 70,
+   "zitat": "die vereinbarten Unternehmenskennzahlen (Covenants) nicht erreichen",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Negatives EBITDA bei steigender Nettoverschuldung",
+   "seite": 12,
+   "zitat": "Nettoverschuldung** 217.207 302.403",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist der Abstand zur vereinbarten Mindestliquidität?",
+  "Wie wird die Finanzierung nach Laufzeitende der Kreditverträge gesichert?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": true,
+   "seite": 70,
+   "zitat": "die vereinbarten Unternehmenskennzahlen (Covenants) nicht erreichen",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": true,
+   "seite": 12,
+   "zitat": "EBITDA 40.815 -25.778 -66.593",
+   "anmerkung": "EBITDA 2016 −25,8 Mio. €, Nettoverschuldung 302,4 Mio. € (S. 12)"
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "begruendung": "Kein Hinweis auf eine Gefährdung der Fortführung; Liquidität einschließlich Festgeldern 465,8 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Sehr komfortable Liquidität",
+   "seite": 109,
+   "zitat": "liquidity including time deposits and securities is at a very comfortable level of €465.8 million",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

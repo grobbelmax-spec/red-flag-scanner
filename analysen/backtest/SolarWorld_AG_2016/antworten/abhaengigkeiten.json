@@ -1,0 +1,40 @@
+{
+ "begruendung": "Keine Kundenkonzentration: Kein Kunde steht für mehr als 10 % des Umsatzes.",
+ "funde": [
+  {
+   "beschreibung": "Kein Kunde über 10 % des Umsatzes",
+   "seite": 67,
+   "zitat": "keiner unserer Kunden für mehr als 10 Prozent unseres Umsatzes verantwortlich ist",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie abhängig ist die Siliziumversorgung von einzelnen Lieferverträgen?"
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

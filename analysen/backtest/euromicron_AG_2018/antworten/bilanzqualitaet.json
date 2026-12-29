@@ -1,0 +1,64 @@
+{
+ "begruendung": "Firmenwerte von 110,6 Mio. € entsprechen 45,4 % der Bilanzsumme und 167 % des Eigenkapitals (besonders wichtiger Prüfungssachverhalt). Sonderkosten von 4,6 Mio. € werden aus dem operativen EBITDA herausgerechnet, das ausgewiesene EBITDA liegt bei 1,9 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Firmenwerte 45,4 % der Bilanzsumme, 167 % des Eigenkapitals",
+   "seite": 160,
+   "zitat": "mit einem Betrag von insgesamt € 110,6 Mio. (45,4 % der Bilanzsumme bzw. 167,1 % des Eigenkapitals)",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Sonderkosten von 4,6 Mio. € bereinigt",
+   "seite": 42,
+   "zitat": "Sonderkosten (EBITDA-wirksam) – 4,6 – 4,0",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Annahmen trägt der Werthaltigkeitstest der Firmenwerte (Planmargen)?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": 242.1,
+   "seite": 42,
+   "zitat": "Sonderkosten (EBITDA-wirksam) – 4,6 – 4,0",
+   "anmerkung": "4,6 / 1,9 Mio. € ausgewiesenes EBITDA"
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 45.4,
+   "seite": 160,
+   "zitat": "mit einem Betrag von insgesamt € 110,6 Mio. (45,4 % der Bilanzsumme bzw. 167,1 % des Eigenkapitals)",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

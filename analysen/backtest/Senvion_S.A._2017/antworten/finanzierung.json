@@ -1,0 +1,65 @@
+{
+ "begruendung": "Die Finanzierung wurde 2017 mit einer Anleihe über 400 Mio. € bis 2022 neu aufgestellt. Kein Covenant-Ereignis, keine kurzfristigen Fälligkeiten; der Verschuldungsgrad ist moderat.",
+ "funde": [
+  {
+   "beschreibung": "Refinanzierung über eine Anleihe mit Fälligkeit 2022",
+   "seite": 36,
+   "zitat": "EUR 400.0 m 3.875% senior secured notes due in 2022",
+   "schwere": "niedrig"
+  },
+  {
+   "beschreibung": "Liquidität halbiert",
+   "seite": 30,
+   "zitat": "At EUR 235.2 m (previous period: EUR 441.1 m), cash and cash equivalents remain at a high level",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie stark hängt die Liquidität von Kundenanzahlungen ab?",
+  "Wie viel Spielraum besteht bei den Incurrence-Covenants der Anleihe?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

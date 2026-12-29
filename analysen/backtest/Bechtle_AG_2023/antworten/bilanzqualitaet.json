@@ -1,0 +1,64 @@
+{
+ "begruendung": "Firmenwerte von 732,3 Mio. € (19,3 % der Bilanzsumme von 3.803,2 Mio. €) sind ein Key Audit Matter mit Ermessen. Kein bereinigtes EBITDA, Eigenkapitalquote 45,8 %.",
+ "funde": [
+  {
+   "beschreibung": "Firmenwert als Key Audit Matter",
+   "seite": 271,
+   "zitat": "1. Impairment of goodwill 2. Recognition of revenue",
+   "schwere": "mittel"
+  },
+  {
+   "beschreibung": "Firmenwert 732,3 Mio. € nach Zukäufen",
+   "seite": 283,
+   "zitat": "Goodwill €k 166,398 193,521 193,538 345,938 397,592 448,313 469,650 554,197 732,330",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Wachstumsannahmen stecken in den Werthaltigkeitstests der Firmenwerte?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": 19.3,
+   "seite": 271,
+   "zitat": "1. Impairment of goodwill 2. Recognition of revenue",
+   "anmerkung": "Firmenwert 732,3 Mio. € (S. 283) / Bilanzsumme 3.803,2 Mio. € (S. 108)"
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

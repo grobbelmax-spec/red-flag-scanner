@@ -1,0 +1,62 @@
+{
+ "begruendung": "Wandelanleihe über 300 Mio. € mit sieben Jahren Laufzeit platziert, kurzfristige Kredite zurückgeführt. Die Liquidität übersteigt die Finanzschulden; kein Covenant-Thema.",
+ "funde": [
+  {
+   "beschreibung": "Wandelanleihe 300 Mio. €, Laufzeit sieben Jahre",
+   "seite": 9,
+   "zitat": "vertible bond with a total nominal value of €300 million and a term of seven years",
+   "schwere": "niedrig"
+  },
+  {
+   "beschreibung": "Kurzfristige Finanzschulden zurückgeführt",
+   "seite": 109,
+   "zitat": "the slump in current financial liabilities from €111.4 million to €16.4 million",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

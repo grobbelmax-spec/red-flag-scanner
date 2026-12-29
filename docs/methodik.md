@@ -114,7 +114,7 @@ sonst kein Hinweis auf hohes Risiko. Gelbe Bereiche allein lösen kein Urteil au
 
 - **Berichte mitten in der Krise** (Leoni 2022, Gerresheimer 2025, BigBear.ai 2024) und ein gesunder
   Vergleich (Nemetschek 2025): prüft, ob vorhandene Warnsignale vollständig und belegt gefunden werden.
-- **Ex-ante-Backtest** über 12 Berichte: prüft, ob Warnsignale schon im Jahr *vor* einer Krise sichtbar sind,
+- **Ex-ante-Backtest** über 22 Berichte (13 spätere Krisenfälle, 9 Vergleichsunternehmen): prüft, ob Warnsignale schon im Jahr *vor* einer Krise sichtbar sind,
   mit vorab festgelegten Regeln. Details: [backtest/ergebnisse.md](../backtest/ergebnisse.md).
 - **Net Debt** stimmte in den abgeglichenen Fällen (Leoni 2022, Gerresheimer 2025, Nemetschek 2025, Jungheinrich 2023) mit der Angabe des Unternehmens überein.
 

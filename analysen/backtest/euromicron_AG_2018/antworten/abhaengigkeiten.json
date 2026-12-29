@@ -1,0 +1,40 @@
+{
+ "begruendung": "Nur ein Kunde liegt über 10 % des Umsatzes; der genaue Anteil wird nicht genannt.",
+ "funde": [
+  {
+   "beschreibung": "Ein Kunde mit mehr als 10 % Umsatzanteil",
+   "seite": 67,
+   "zitat": "lediglich mit einem Kunden mehr als 10 % des Gesamtumsatzes erzielt wird",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist der Umsatzanteil des größten Kunden genau?"
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

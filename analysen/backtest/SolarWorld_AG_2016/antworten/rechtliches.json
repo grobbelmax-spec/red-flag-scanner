@@ -1,0 +1,47 @@
+{
+ "begruendung": "Im Rechtsstreit mit dem Siliziumlieferanten Hemlock wurde der Klage über 585 Mio. USD zzgl. Zinsen in erster Instanz stattgegeben. Der Bericht selbst nennt mögliche bestandsgefährdende Folgen.",
+ "funde": [
+  {
+   "beschreibung": "Erstinstanzliches Urteil im Hemlock-Verfahren über 585 Mio. USD zzgl. Zinsen",
+   "seite": 31,
+   "zitat": "wurde am 26. Juli 2016 in einem erstinstanzlichen Urteil der Klage Hemlocks in Höhe von 585 Mio. USD zzgl. 208 Mio. USD Zinsen stattgegeben",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Verfahren könnte laut Bericht bestandsgefährdend sein",
+   "seite": 73,
+   "zitat": "aufgrund ihrer Höhe ebenfalls bestandsgefährdende Folgen haben",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie wird das Risiko einer Vollstreckung des US-Urteils in Deutschland eingeschätzt?",
+  "Gibt es Vergleichsgespräche mit Hemlock?"
+ ],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": true,
+   "seite": 73,
+   "zitat": "aufgrund ihrer Höhe ebenfalls bestandsgefährdende Folgen haben",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": true,
+   "seite": 31,
+   "zitat": "wurde am 26. Juli 2016 in einem erstinstanzlichen Urteil der Klage Hemlocks in Höhe von 585 Mio. USD zzgl. 208 Mio. USD Zinsen stattgegeben",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}
