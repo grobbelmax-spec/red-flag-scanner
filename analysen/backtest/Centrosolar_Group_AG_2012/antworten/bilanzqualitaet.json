@@ -1,0 +1,58 @@
+{
+ "begruendung": "Der Geschäftswert sank von 49,4 auf 13,0 Mio. €, vor allem durch hohe Abschreibungen im Segment Solar Integrated Systems (45,6 auf 13,0 Mio. €). Das entspricht rund 41 % des Eigenkapitals zu Jahresbeginn.",
+ "funde": [
+  {
+   "beschreibung": "Hohe Abschreibungen auf Geschäftswerte",
+   "seite": 97,
+   "zitat": "Inland 12.961 39.821 0 3.790 12.961 43.611",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche Planannahmen stecken im verbleibenden Geschäftswert?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": 41.3,
+   "seite": 97,
+   "zitat": "Gesamt 12.961 45.638 0 3.790 12.961 49.429",
+   "anmerkung": "Geschäftswert Solar Integrated Systems von 45,6 auf 13,0 Mio. € gesunken = 32,7 Mio. €, geteilt durch Eigenkapital zu Jahresbeginn 79,2 Mio. € = 41,3 %"
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

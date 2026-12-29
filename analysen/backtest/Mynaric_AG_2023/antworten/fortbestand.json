@@ -54,6 +54,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": true,
+   "seite": 130,
+   "zitat": "das Eigenkapital auf minus EUR 49,3 Mio belaufen",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

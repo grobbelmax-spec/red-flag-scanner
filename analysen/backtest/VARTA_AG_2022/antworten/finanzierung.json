@@ -66,6 +66,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 19.0,
+   "seite": 52,
+   "zitat": "Die Eigenkapitalquote lag zum Stichtag bei 19,0 %",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

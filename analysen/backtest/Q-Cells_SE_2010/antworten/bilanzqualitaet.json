@@ -1,0 +1,58 @@
+{
+ "begruendung": "Die Deutsche Prüfstelle für Rechnungslegung (DPR) hat im Konzernabschluss 2008 und Halbjahresabschluss 2009 drei Fehler festgestellt; sie wurden 2010 rückwirkend nach IAS 8 korrigiert. Wertminderungen 2010 nur 10,5 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "DPR-Fehlerfeststellungen, rückwirkende Korrektur nach IAS 8",
+   "seite": 123,
+   "zitat": "drei Fehlerfeststellungen getroffen, die in Übereinstimmung mit IAS 8",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche Bereiche betrafen die Fehler, und wie wurden die Kontrollen angepasst?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": true,
+   "seite": 123,
+   "zitat": "drei Fehlerfeststellungen getroffen, die in Übereinstimmung mit IAS 8",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

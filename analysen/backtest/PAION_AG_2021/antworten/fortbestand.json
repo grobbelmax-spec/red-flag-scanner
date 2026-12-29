@@ -1,0 +1,64 @@
+{
+ "begruendung": "Der Jahresverlust von 21,8 Mio. € ist größer als das Eigenkapital zu Jahresbeginn (21,3 Mio. €); das Eigenkapital fiel trotz Kapitalerhöhung auf 7,0 Mio. €. Der Vorstand nennt eine mögliche Insolvenz bei Finanzierungsschwierigkeiten oder ausbleibenden Zahlungen von Lizenznehmern und stützt die Liquidität für 12 Monate auf die aktuelle Planung.",
+ "funde": [
+  {
+   "beschreibung": "Insolvenz als mögliches Risiko genannt",
+   "seite": 38,
+   "zitat": "failure to receive expected payments from licensees, e.g. milestone or royalty payments, or from subsidiaries, e.g. loan repayments, could lead to",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Liquidität für 12 Monate nur laut Planung",
+   "seite": 44,
+   "zitat": "assumes that it will have sufficient cash for the next 12 months, taking into account the current planning",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie lange reicht die Liquidität, wenn Meilensteinzahlungen der Lizenznehmer ausbleiben?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": true,
+   "seite": 38,
+   "zitat": "failure to receive expected payments from licensees, e.g. milestone or royalty payments, or from subsidiaries, e.g. loan repayments, could lead to",
+   "anmerkung": "führt laut Bericht möglicherweise zur Insolvenz"
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": true,
+   "seite": 44,
+   "zitat": "assumes that it will have sufficient cash for the next 12 months, taking into account the current planning",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": 102.3,
+   "seite": 20,
+   "zitat": "with a net loss of KEUR 21,786 after a net profit of KEUR 2,222",
+   "anmerkung": "21,8 Mio. € Verlust geteilt durch Eigenkapital zu Jahresbeginn 21,3 Mio. € (S. 20) = 102,3 %"
+  }
+ }
+}

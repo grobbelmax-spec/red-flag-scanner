@@ -1,0 +1,70 @@
+{
+ "begruendung": "Nettofinanzverbindlichkeiten von 330,7 Mio. € beim 1,8-Fachen des EBITDA (182,2 Mio. €). 2010 wurde die Finanzierung durch Kapitalerhöhung, neue Wandelanleihe (bis 2015) und Teilrückkauf der im Februar 2012 fälligen Wandelanleihe neu aufgestellt. Eigenkapitalquote 40,5 %.",
+ "funde": [
+  {
+   "beschreibung": "Rest der Wandelanleihe 2007/2012 im Februar 2012 fällig",
+   "seite": 76,
+   "zitat": "Rückkauf von 57,2 % der im Februar 2012 fälligen Wandelschuldverschreibung",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie wird der verbleibende Teil der Wandelanleihe 2012 zurückgezahlt?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 40.5,
+   "seite": 76,
+   "zitat": "Eigenkapitalquote 40,5 % 33,1 %",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

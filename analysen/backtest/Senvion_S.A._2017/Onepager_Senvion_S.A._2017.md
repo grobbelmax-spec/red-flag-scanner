@@ -6,15 +6,17 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 | Kategorie | Ampel | Kurzbegründung |
 |---|---|---|
-| Fortbestand (Going Concern) | 🟢 | Kein Hinweis des Abschlussprüfers oder des Managements auf eine Gefährdung der Fortführung. Die Liquidität liegt bei 235,2 Mio. €. |
-| Finanzierung und Covenants | 🟢 | Die Finanzierung wurde 2017 mit einer Anleihe über 400 Mio. € bis 2022 neu aufgestellt. Kein Covenant-Ereignis, keine kurzfristigen Fälligkeiten; der Verschuldungsgrad ist moderat. |
+| Fortbestand (Going Concern) | 🟡 | Kein Hinweis des Abschlussprüfers oder des Managements auf eine Gefährdung der Fortführung. Die Liquidität liegt bei 235,2 Mio. €. |
+| Finanzierung und Covenants | 🟡 | Die Finanzierung wurde 2017 mit einer Anleihe über 400 Mio. € bis 2022 neu aufgestellt. Kein Covenant-Ereignis, keine kurzfristigen Fälligkeiten; der Verschuldungsgrad ist moderat. |
 | Abhängigkeiten (Kunden, Lieferanten, Personen) | 🟢 | Der Bericht nennt keine Umsatzanteile einzelner Kunden und keine ausdrückliche Konzentration als wesentliches Risiko. |
 | Rechtsstreitigkeiten und Eventualverbindlichkeiten | 🟢 | Rückstellungen für Rechtsstreitigkeiten und Schiedsverfahren stiegen um 17,4 Mio. €, ein konkretes wesentliches Verfahren wird nicht benannt. |
 | Bilanzqualität und Sondereffekte | 🟡 | Das Unternehmen steuert über ein bereinigtes EBITDA; Reorganisationsaufwand von 54,1 Mio. € entspricht rund 36 % des bereinigten EBITDA. Dazu kommen gestiegene Gewährleistungsrückstellungen wegen technischer Probleme. Das Eigenkapital sank auf 230,1 Mio. € (Quote 12,7 %). |
 
 ## Fortbestand (Going Concern)
 
-*Ampel nach Regelwerk:* keine Regel ausgelöst
+*Ampel nach Regelwerk:* 🟡 Jahresverlust 25–50 % des Eigenkapitals
+
+- *verlust prozent eigenkapital:* 27,8 (Verlust 92,9 Mio. € geteilt durch Eigenkapital zu Jahresbeginn 333,8 Mio. € (S. 30) = 27,8 %), S. 42: „Net result for the period –92,923 –65,274“
 
 - **[niedrig]** Liquidität weiterhin hoch, alle Zahlungsverpflichtungen erfüllt (S. 30): „In the 2017 financial year, the Group was able to meet all payment obligations at all times“
 
@@ -23,7 +25,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
-*Ampel nach Regelwerk:* keine Regel ausgelöst
+*Ampel nach Regelwerk:* 🟡 Eigenkapitalquote unter 15 %; 🟡 Operativer Cashflow negativ
+
+- *eigenkapitalquote:* 12,7, S. 30: „Equity ratio in % 12.7 15.9“
+- *operativer cashflow negativ:* ja, S. 31: „the Group reports a cash flow from operating activities of EUR –91.2 m“
 
 - **[niedrig]** Refinanzierung über eine Anleihe mit Fälligkeit 2022 (S. 36): „EUR 400.0 m 3.875% senior secured notes due in 2022“
 - **[mittel]** Liquidität halbiert (S. 30): „At EUR 235.2 m (previous period: EUR 441.1 m), cash and cash equivalents remain at a high level“

@@ -1,0 +1,58 @@
+{
+ "begruendung": "Uneingeschränkter Bestätigungsvermerk. Einziger Key Audit Matter ist die Umsatzrealisierung wegen der Vielfalt der Leistungen; das ist bei Softwarefirmen üblich und wird nicht als ungewöhnlich beschrieben.",
+ "funde": [
+  {
+   "beschreibung": "Key Audit Matter Umsatzrealisierung (IFRS 15)",
+   "seite": 231,
+   "zitat": "the matter of most significance in our audit was as follows: 1. Revenue recognition",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie hoch ist der Anteil der Umsätze aus langfristigen Fertigungsaufträgen?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

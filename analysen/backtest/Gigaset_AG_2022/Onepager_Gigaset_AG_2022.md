@@ -27,9 +27,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
-*Ampel nach Regelwerk:* 🔴 Covenant-Bruch, Waiver oder Covenant-Aussetzung
+*Ampel nach Regelwerk:* 🔴 Covenant-Bruch, Waiver oder Covenant-Aussetzung; 🟡 Eigenkapitalquote unter 15 %
 
 - *covenant ereignis:* ja, S. 103: „the covenant as of December 31, 2021, was not complied with“
+- *eigenkapitalquote:* 12,9, S. 32: „This corresponds to an equity ratio of 12.9%“
 
 - **[hoch]** Covenant zum 31.12.2021 nicht eingehalten (S. 103): „the covenant as of December 31, 2021, was not complied with“
 - **[hoch]** Covenants 2022 absehbar nicht erfüllbar (S. 104): „It was already foreseeable before the end of the year that the agreed covenants could not be fulfilled“

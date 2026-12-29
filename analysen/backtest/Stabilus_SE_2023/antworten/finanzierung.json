@@ -1,0 +1,70 @@
+{
+ "begruendung": "Die Covenants wurden jederzeit eingehalten; Nettoverschuldung nur das 0,3-Fache des bereinigten EBITDA. Operativer Cashflow 178,1 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Covenants jederzeit eingehalten",
+   "seite": 39,
+   "zitat": "The financial covenants in the facility agreement were complied with at all times",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie verändert die nach dem Stichtag vereinbarte DESTACO-Übernahme die Verschuldung?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": 0.3,
+   "seite": 4,
+   "zitat": "Net leverage ratio 0.3x 0.4x",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 53.4,
+   "seite": 4,
+   "zitat": "Equity ratio 53.4% 52.9%",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

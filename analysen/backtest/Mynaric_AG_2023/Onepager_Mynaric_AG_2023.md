@@ -14,10 +14,11 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
-*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🟡 Fortführung hängt an Planannahmen
+*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🟡 Fortführung hängt an Planannahmen; 🔴 Eigenkapital negativ
 
 - *pruefer hinweis unsicherheit:* ja, S. 130: „Wesentliche Unsicherheit im Zusammenhang mit der Fortführung der Unternehmenstätigkeit“
 - *fortfuehrung an planannahmen:* ja, S. 74: „ist der Konzern davon abhängig, weitere große öffentliche Projektausschreibungen zu gewinnen und entsprechende Vorauszahlungen aus den gewonnenen Ausschreibungen zu erhalten“
+- *eigenkapital negativ:* ja, S. 130: „das Eigenkapital auf minus EUR 49,3 Mio belaufen“
 
 - **[hoch]** Prüfer: wesentliche Unsicherheit zur Fortführung (S. 130): „Wesentliche Unsicherheit im Zusammenhang mit der Fortführung der Unternehmenstätigkeit“
 - **[hoch]** Negatives Eigenkapital und hoher Verlust (S. 130): „einen Konzernverlust in Höhe von EUR 93,5 Mio ausweist, während sich das Nettoumlaufvermögen des Konzerns zum 31. Dezember 2023 auf minus EUR 19,4 Mio und das Eigenkapital auf minus EUR 49,3 Mio belaufen“
@@ -29,9 +30,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
-*Ampel nach Regelwerk:* 🔴 Negatives EBITDA bei Nettoverschuldung (wie > 4,0x gewertet)
+*Ampel nach Regelwerk:* 🔴 Negatives EBITDA bei Nettoverschuldung (wie > 4,0x gewertet); 🟡 Operativer Cashflow negativ
 
 - *negatives ebitda mit nettoverschuldung:* ja (Betriebsverlust 79,2 Mio. € + Abschreibungen 11,6 Mio. € (S. 16) ergibt EBITDA ≈ −67,5 Mio. €; Darlehen 59,5 Mio. € > Zahlungsmittel 24,0 Mio. €), S. 16: „Das Betriebsergebnis in Form eines Betriebsverlust stieg auf T€ 79.163“
+- *operativer cashflow negativ:* ja (−29,0 Mio. €), S. 20: „Nettozahlungsmittel aus der laufenden Geschäftstätigkeit -28.984 -50.215“
 
 - **[hoch]** Betriebsverlust von 79,2 Mio. € (S. 16): „Das Betriebsergebnis in Form eines Betriebsverlust stieg auf T€ 79.163“
 - **[mittel]** Langfristige Darlehen von 59,5 Mio. € neu aufgenommen (S. 19): „Langfristige Darlehensverbindlichkeiten stiegen auf T€ 59.496 (31. Dezember 2022: 0 €)“

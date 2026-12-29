@@ -67,6 +67,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

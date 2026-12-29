@@ -1,0 +1,24 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": false,
+ "ebitda_berichtet": 0,
+ "ebitda_seite": 0,
+ "ebitda_zitat": "",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "EIB-Darlehen (langfristiger Teil)",
+   "betrag": 18.2,
+   "art": "finanzschulden",
+   "seite": 21,
+   "zitat": "(KEUR 18,199 including the performancebased, bullet payment component)"
+  },
+  {
+   "bezeichnung": "Zahlungsmittel",
+   "betrag": 6.4,
+   "art": "liquiditaet",
+   "seite": 46,
+   "zitat": "Cash and cash equivalents 6 6,439,521.59"
+  }
+ ]
+}

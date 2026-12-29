@@ -1,0 +1,64 @@
+{
+ "begruendung": "Der Abschlussprüfer weist pflichtgemäß auf die Bestandsgefährdung hin: Der Fortbestand hängt am Erfolg des neu ausgerichteten Restrukturierungsprogramms. Der Jahresfehlbetrag von 188,9 Mio. € zehrt rund zwei Drittel des Eigenkapitals zu Jahresbeginn (278,6 Mio. €) auf.",
+ "funde": [
+  {
+   "beschreibung": "Prüfer weist auf Bestandsgefährdung hin",
+   "seite": 113,
+   "zitat": "weisen wir pflichtgemäß auf die Ausführungen des Vorstands zur Bestandsgefährdung des Konzerns",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Fortbestand hängt am Restrukturierungsprogramm",
+   "seite": 113,
+   "zitat": "dass der Fortbestand des Konzerns von der erfolgreichen Umsetzung des neu ausgerichteten Restrukturierungsprogramms abhängt",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie weit ist der Umbau der Märkte, und wie hoch ist der Liquiditätsbedarf bis dahin?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": true,
+   "seite": 113,
+   "zitat": "weisen wir pflichtgemäß auf die Ausführungen des Vorstands zur Bestandsgefährdung des Konzerns",
+   "anmerkung": "Hinweis auf Bestandsgefährdung im Bestätigungsvermerk (Form vor ISA 570 n. F.)"
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": true,
+   "seite": 113,
+   "zitat": "dass der Fortbestand des Konzerns von der erfolgreichen Umsetzung des neu ausgerichteten Restrukturierungsprogramms abhängt",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": 67.8,
+   "seite": 53,
+   "zitat": "Konzernjahresfehlbetrag – 188.884 – 554.710",
+   "anmerkung": "188,9 Mio. € Jahresfehlbetrag geteilt durch Eigenkapital zu Jahresbeginn 278,6 Mio. € (S. 2) = 67,8 %"
+  }
+ }
+}

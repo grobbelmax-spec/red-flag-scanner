@@ -92,6 +92,18 @@
    "seite": 173,
    "zitat": "ein Restrukturierungsplan aufgestellt, der unter anderem durch einen Schuldenschnitt, eine Kapitalherabsetzung und eine anschließende Kapitalerhöhung die Refinanzierung des Konzerns sichern soll",
    "anmerkung": "Restrukturierungsplan mit Kapitalerhöhung"
+  },
+  "eigenkapitalquote": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

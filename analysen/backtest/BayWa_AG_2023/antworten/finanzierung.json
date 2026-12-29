@@ -66,6 +66,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 13.7,
+   "seite": 39,
+   "zitat": "The equity ratio was 13.7% (2022: 14.7%)",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

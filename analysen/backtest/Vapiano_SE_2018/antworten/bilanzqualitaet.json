@@ -1,0 +1,58 @@
+{
+ "begruendung": "Uneingeschränkter Bestätigungsvermerk. Großer Abstand zwischen bereinigtem EBITDA (29,0 Mio. €) und berichtetem EBITDA (−5,4 Mio. €); die Bereinigungen sind größer als das berichtete Ergebnis.",
+ "funde": [
+  {
+   "beschreibung": "Bereinigungen von 34,4 Mio. € beim EBITDA",
+   "seite": 2,
+   "zitat": "Bereinigtes EBITDA 29,0 38,8",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Bereinigungen sind wiederkehrend?"
+ ],
+ "fakten": {
+  "testat_eingeschraenkt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "korrektur_frueherer_abschluesse": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "schwaeche_kontrollsystem": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wertminderung_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bereinigungen_prozent_ebitda": {
+   "wert": 637.0,
+   "seite": 2,
+   "zitat": "Bereinigtes EBITDA 29,0 38,8 -25,3 % Bereinigte EBITDA-Marge 7,8 % 11,9 % Berichtetes EBITDA -5,4",
+   "anmerkung": "Bereinigungen 34,4 Mio. € (29,0 − (−5,4)) geteilt durch den Betrag des berichteten EBITDA 5,4 Mio. € = 637 %"
+  },
+  "kam_ermessen_prozent_bilanzsumme": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "umsatzrealisierung_ungewoehnlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

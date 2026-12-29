@@ -15,9 +15,10 @@ Gedacht für die frühe Phase eines Deals, **vor** dem Datenraum. Es ersetzt kei
 > **English summary:** An LLM-assisted screening tool that reads annual reports and flags due-diligence red flags
 > (going concern, covenants, concentration, litigation, accounting quality). Every finding is backed by a page
 > reference and a verbatim quote that the code verifies. The model only extracts evidenced facts; the traffic-light
-> rating is computed by deterministic rules in code. In an ex-ante backtest with pre-registered rules, the prior-year
-> report showed at least one red flag in 10 of 13 later crisis cases (6 rated "high risk"); none of 9 healthy
-> controls was rated "high risk", one showed a single red area (customer concentration).
+> rating is computed by deterministic rules in code. In an ex-ante backtest on 30 annual reports, the prior-year report
+> was rated at least "elevated risk" in 18 of 20 later crisis cases (11 "high risk"); none of 10 healthy controls was
+> rated "high risk". In the final round, run with rules committed before the reports were read, 5 of 7 crisis cases
+> were rated "high risk" and none was missed.
 
 ## Ergebnis auf einen Blick
 
@@ -25,17 +26,19 @@ Gedacht für die frühe Phase eines Deals, **vor** dem Datenraum. Es ersetzt kei
 
 | | |
 |---|---|
-| Spätere Krisenfälle mit rotem Bereich **im Bericht des Vorjahres** | **10 von 13** |
-| davon Gesamturteil „Hohes Risiko“ (2+ rote Bereiche) | 6 von 13 |
-| Gesunde Vergleichsunternehmen mit „Hohes Risiko“ | **0 von 9** |
-| Gesunde Vergleichsunternehmen mit einem roten Bereich | 1 von 9 (Kundenkonzentration) |
-| Reine Stichwortsuche ohne Bewertung (Vergleichsmaßstab) | 22 von 22 rot, trennt nicht |
+| Spätere Krisenfälle mit mindestens „Erhöhtes Risiko“ **im Bericht des Vorjahres** | **18 von 20** |
+| davon Gesamturteil „Hohes Risiko“ (2+ rote Bereiche) | 11 von 20 |
+| Gesunde Vergleichsunternehmen mit „Hohes Risiko“ | **0 von 10** |
+| Gesunde Vergleichsunternehmen mit einem roten Bereich | 1 von 10 (Kundenkonzentration) |
+| Letzte Runde mit vorab festgelegtem Regelwerk v2 (9 frische Berichte) | 5 von 7 Krisenfällen „Hohes Risiko“, keiner verfehlt, beide Vergleichsfirmen ohne Rot |
+| Reine Stichwortsuche ohne Bewertung (Vergleichsmaßstab) | 30 von 30 rot, trennt nicht |
 | Belegzitate, die der Code auf der genannten Seite bestätigt hat | alle (Abweichungen werden markiert) |
 
-Das Frühsignal kam bei allen Treffern aus der **Finanzierung**: Covenant-Brüche, Waiver, kurzfristige Fälligkeiten ohne
-Anschlussfinanzierung, Verschuldungsgrad über 4x. Spätere **Bilanzierungsskandale** (Adler, GRENKE) waren im
-Vorjahresbericht dagegen nicht erkennbar, ebenso wenig Krisen, die sich erst nach dem Bericht operativ
-aufbauten (Nanogate, Senvion: nur gelbe Signale). Methode, Auslegungen und Grenzen:
+Das Frühsignal kam fast immer aus **Finanzierung** und **Fortbestand**: Covenant-Brüche, Fälligkeiten ohne
+Anschlussfinanzierung, Schulden bei negativem EBITDA, Verluste, die das Eigenkapital aufzehren. Spätere
+**Bilanzierungsskandale** (Adler, GRENKE) waren im Vorjahresbericht dagegen nicht erkennbar; Nanogate und GRENKE
+bleiben verfehlt. Das Regelwerk wurde nach 22 Berichten einmal überarbeitet (v2) und vor der letzten Runde
+festgeschrieben; die Ergebnisse beider Fassungen stehen offen nebeneinander. Methode, Auslegungen und Grenzen:
 [backtest/ergebnisse.md](backtest/ergebnisse.md).
 
 ## Was der Scanner liefert
@@ -56,10 +59,10 @@ priorisierte Fragen an das Management und ein Anhang mit allen Belegstellen.
 |---|---|:---:|---|---|
 | **Leoni AG 2022** (Autozulieferer) | 2023 StaRUG-Sanierung | 4 von 5 | Prüferhinweis zur Fortführung, geplatzter Verkauf als Refinanzierungsbaustein, 603 Mio. € Wertminderungen, Untersuchung des Bundeskartellamts; Net Debt 1.384,9 Mio. € wie vom Unternehmen ausgewiesen | [Folien](analysen/Leoni_AG_2022/Folien_Leoni_AG_2022.pdf) · [Onepager](analysen/Leoni_AG_2022/Onepager_Leoni_AG_2022.md) |
 | **Gerresheimer AG 2025** (Pharma-Verpackung, damals MDAX) | Bilanzierungskrise, BaFin-Prüfung | 4 von 5 | Prüferhinweis zur Fortführung, ausgesetzte Covenants, zu früh erfasste Bill-and-Hold-Umsätze (IAS 8); Verschuldungsgrad konservativ 6,7x statt 4,95x | [Folien](analysen/Gerresheimer_AG_2025/Folien_Gerresheimer_AG_2025.pdf) · [Onepager](analysen/Gerresheimer_AG_2025/Onepager_Gerresheimer_AG_2025.md) |
-| **BigBear.ai 2024** (KI/Software, 10-K, englisch) | Restatement, hohe Verluste | 3 von 5 | Korrektur früherer Abschlüsse, Schwächen im Kontrollsystem, 4 Kunden mit 52 % des Umsatzes, Schulden bei negativem EBITDA; Adjusted EBITDA exakt nachgerechnet (−2,4 Mio. USD), konservativ −36,6 Mio. USD | [Folien](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pdf) · [Onepager](analysen/BigBear.ai_Holdings_2024/Onepager_BigBear.ai_Holdings_2024.md) |
+| **BigBear.ai 2024** (KI/Software, 10-K, englisch) | Restatement, hohe Verluste | 4 von 5 | Negatives Eigenkapital, Korrektur früherer Abschlüsse, Schwächen im Kontrollsystem, 4 Kunden mit 52 % des Umsatzes, Schulden bei negativem EBITDA; Adjusted EBITDA exakt nachgerechnet (−2,4 Mio. USD), konservativ −36,6 Mio. USD | [Folien](analysen/BigBear.ai_Holdings_2024/Folien_BigBear.ai_Holdings_2024.pdf) · [Onepager](analysen/BigBear.ai_Holdings_2024/Onepager_BigBear.ai_Holdings_2024.md) |
 | **Nemetschek SE 2025** (Software, MDAX) | gesund (Gegenprobe) | 0 von 5 | Keine roten Bereiche; Net Debt 107,5 Mio. € wie ausgewiesen, Verschuldungsgrad 0,3x | [Folien](analysen/Nemetschek_SE_2025/Folien_Nemetschek_SE_2025.pdf) · [Onepager](analysen/Nemetschek_SE_2025/Onepager_Nemetschek_SE_2025.md) |
 
-Die 22 Backtest-Analysen mit Folien, Onepagern und allen Bewertungen liegen unter [analysen/backtest/](analysen/backtest/).
+Die 30 Backtest-Analysen mit Folien, Onepagern und allen Bewertungen liegen unter [analysen/backtest/](analysen/backtest/).
 
 ## Methodik in Kürze
 
@@ -139,7 +142,8 @@ pytest
 ## Grenzen
 
 - Outside-in-Screening: Der Scanner sieht nur, was das Unternehmen selbst veröffentlicht.
-- Kleine Validierungsstichprobe (22 Berichte im Backtest); ein Plausibilitätstest, kein statistischer Beweis.
+- Kleine Validierungsstichprobe (30 Berichte im Backtest); ein Plausibilitätstest, kein statistischer Beweis.
+- Regelwerk v2 entstand in Kenntnis der ersten 22 Berichte; sauber getestet ist es nur an den 9 Berichten der letzten Runde.
 - Das Sprachmodell, das die Fakten herauszieht, kannte die Backtest-Fälle. Regeln im Code, Platzhalter statt
   Firmennamen und die Zitatprüfung verringern den Rückschaufehler, schließen ihn aber nicht aus.
 - Für Finanzdienstleister passen die Finanzierungskennzahlen nur eingeschränkt.

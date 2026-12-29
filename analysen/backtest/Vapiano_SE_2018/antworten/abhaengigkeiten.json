@@ -1,0 +1,31 @@
+{
+ "begruendung": "Restaurantgeschäft mit breiter Kundenbasis; keine Kundenkonzentration genannt.",
+ "funde": [],
+ "fragen_management": [],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

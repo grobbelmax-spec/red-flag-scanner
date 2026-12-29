@@ -29,10 +29,11 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
-*Ampel nach Regelwerk:* 🔴 Covenant-Bruch, Waiver oder Covenant-Aussetzung; 🔴 Negatives EBITDA bei Nettoverschuldung (wie > 4,0x gewertet)
+*Ampel nach Regelwerk:* 🔴 Covenant-Bruch, Waiver oder Covenant-Aussetzung; 🔴 Negatives EBITDA bei Nettoverschuldung (wie > 4,0x gewertet); 🟡 Operativer Cashflow negativ
 
 - *covenant ereignis:* ja, S. 70: „die vereinbarten Unternehmenskennzahlen (Covenants) nicht erreichen“
 - *negatives ebitda mit nettoverschuldung:* ja (EBITDA 2016 −25,8 Mio. €, Nettoverschuldung 302,4 Mio. € (S. 12)), S. 12: „EBITDA 40.815 -25.778 -66.593“
+- *operativer cashflow negativ:* ja, S. 52: „verschlechterte sich der Cashflow aus laufender Geschäftstätigkeit im Vergleich zum Vorjahr erheblich auf -40,4“
 
 - **[hoch]** Covenants 2016 verfehlt, Gläubiger verzichten nur unter Auflage einer Mindestliquidität (S. 70): „die vereinbarten Unternehmenskennzahlen (Covenants) nicht erreichen“
 - **[hoch]** Negatives EBITDA bei steigender Nettoverschuldung (S. 12): „Nettoverschuldung** 217.207 302.403“

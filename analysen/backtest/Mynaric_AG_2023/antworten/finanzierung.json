@@ -59,6 +59,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": true,
+   "seite": 20,
+   "zitat": "Nettozahlungsmittel aus der laufenden Geschäftstätigkeit -28.984 -50.215",
+   "anmerkung": "−29,0 Mio. €"
   }
  }
 }

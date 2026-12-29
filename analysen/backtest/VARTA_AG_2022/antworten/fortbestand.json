@@ -54,6 +54,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": 37.6,
+   "seite": 52,
+   "zitat": "Das Eigenkapital ist von 532,5 Mio. € zum 31. Dezember 2021 auf 239,5 Mio. €",
+   "anmerkung": "Konzernergebnis −200,4 Mio. € (S. 5) geteilt durch Eigenkapital zu Jahresbeginn 532,5 Mio. € = 37,6 %"
   }
  }
 }

@@ -1,0 +1,24 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": false,
+ "ebitda_berichtet": 0,
+ "ebitda_seite": 0,
+ "ebitda_zitat": "",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Finanzschulden",
+   "betrag": 4326.0,
+   "art": "finanzschulden",
+   "seite": 91,
+   "zitat": "Finanzschulden 4.326,0 4.878,3"
+  },
+  {
+   "bezeichnung": "Liquide Mittel",
+   "betrag": 142.4,
+   "art": "liquiditaet",
+   "seite": 91,
+   "zitat": "Liquide Mittel zum Stichtag 142,4 237,9"
+  }
+ ]
+}

@@ -14,10 +14,11 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
-*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🔴 Bestandsgefährdung eingetreten oder an Bedingungen geknüpft
+*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🔴 Bestandsgefährdung eingetreten oder an Bedingungen geknüpft; 🔴 Eigenkapital negativ
 
 - *pruefer hinweis unsicherheit:* ja, S. 191: „zeigen diese Ereignisse und Gegebenheiten, dass wesentliche Unsicherheiten bestehen, die bedeutsame Zweifel an der Fähigkeit des Unternehmens zur Fortführung der Unternehmenstätigkeit aufwerfen können“
 - *bestandsgefaehrdung akut:* ja, S. 102: „Wie oben beschrieben bestehen bestandsgefährdende Liquiditäts- und Finanzierungsrisiken.“
+- *eigenkapital negativ:* ja (Eigenkapital zum 31.12.2022 −378,0 Mio. €), S. 173: „Eigenkapital -377.957 229.412“
 
 - **[hoch]** Bestätigungsvermerk mit Hinweis auf wesentliche Unsicherheit zur Unternehmensfortführung (S. 191): „zeigen diese Ereignisse und Gegebenheiten, dass wesentliche Unsicherheiten bestehen, die bedeutsame Zweifel an der Fähigkeit des Unternehmens zur Fortführung der Unternehmenstätigkeit aufwerfen können“
 - **[hoch]** Vorstand bestätigt bestandsgefährdende Liquiditäts- und Finanzierungsrisiken (S. 102): „Wie oben beschrieben bestehen bestandsgefährdende Liquiditäts- und Finanzierungsrisiken.“

@@ -6,7 +6,7 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 | Kategorie | Ampel | Kurzbegründung |
 |---|---|---|
-| Fortbestand (Going Concern) | 🟢 | Kein Going-Concern-Hinweis; das Management hält die Liquidität für die nächsten 12 Monate für ausreichend. Die Liquidität von 50,1 Mio. USD reicht beim operativen Mittelabfluss von 38,1 Mio. USD rechnerisch länger als 12 Monate. Trotzdem hoher Nettoverlust von 295,5 Mio. USD. |
+| Fortbestand (Going Concern) | 🔴 | Kein Going-Concern-Hinweis; das Management hält die Liquidität für die nächsten 12 Monate für ausreichend. Die Liquidität von 50,1 Mio. USD reicht beim operativen Mittelabfluss von 38,1 Mio. USD rechnerisch länger als 12 Monate. Trotzdem hoher Nettoverlust von 295,5 Mio. USD. |
 | Finanzierung und Covenants | 🔴 | Schulden von 200,8 Mio. USD, fast ausschließlich Wandelanleihen, bei negativem EBITDA (konservativ −36,6 Mio. USD laut QoE). Ein Verschuldungsgrad ist damit nicht darstellbar. Der Zinssatz steigt, wenn Liquiditätsbedingungen verfehlt werden. |
 | Abhängigkeiten (Kunden, Lieferanten, Personen) | 🔴 | Vier Kunden stehen jeweils für über 10 % des Umsatzes, zusammen 52 %. Ein großer Teil des Geschäfts hängt an Verträgen mit der US-Regierung, die BigBear.ai auch für Kostenüberschreitungen haftbar machen kann. |
 | Rechtsstreitigkeiten und Eventualverbindlichkeiten | 🟢 | Laut Item 3 gibt es nur gewöhnliche Rechtsstreitigkeiten ohne erwartete wesentliche Auswirkung. Im Adjusted EBITDA werden allerdings Kosten für nicht wiederkehrende Rechtsstreitigkeiten von 1,1 Mio. USD herausgerechnet. |
@@ -14,7 +14,9 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
-*Ampel nach Regelwerk:* keine Regel ausgelöst
+*Ampel nach Regelwerk:* 🔴 Eigenkapital negativ
+
+- *eigenkapital negativ:* ja (Eigenkapital zum 31.12.2024 negativ (−3,7 Mio. USD)), S. 93: „Total stockholders’ equity (deficit) (3,714) (29,999)“
 
 - **[niedrig]** Management hält Liquidität für die nächsten 12 Monate für ausreichend (S. 79): „we believe that our cash from operating activities generated from continuing operations during the year will be adequate for the next 12 months to meet our anticipated uses of cash flow“
 - **[mittel]** Verfügbare Liquidität nur 50,1 Mio. USD, keine freien Kreditlinien (S. 79): „Available borrowings from our existing credit facilities — — Total available liquidity $ 50,141 $ 32,557“
@@ -26,7 +28,9 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
-*Ampel nach Regelwerk:* 🔴 Negatives EBITDA bei Nettoverschuldung (wie > 4,0x gewertet)
+*Ampel nach Regelwerk:* 🔴 Negatives EBITDA bei Nettoverschuldung (wie > 4,0x gewertet); 🟡 Operativer Cashflow negativ
+
+- *operativer cashflow negativ:* ja (−38,1 Mio. USD), S. 82: „Net cash used in operating activities (38,119) (18,307) (48,918)“
 
 - **[mittel]** Schulden von 200,8 Mio. USD, fast ausschließlich Wandelanleihen (S. 80): „2026 Convertible Notes $ 17,668 $ 200,000 2029 Convertible Notes 182,332 —“
 - **[mittel]** Zinssatz steigt auf bis zu 10 %, wenn Liquiditätsbedingungen verfehlt werden (S. 80): „the interest rate will be (i) 9.00% per annum, if interest is paid in cash and (ii) 10.00% per annum“

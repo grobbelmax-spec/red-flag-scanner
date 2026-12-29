@@ -66,6 +66,18 @@
    "seite": 126,
    "zitat": "Dazu gehören zum einen Maßnahmen zur Beschaffung von Liqui­ dität am Kapitalmarkt, zum anderen werden Desinvestmentmaßnahmen zum Verkauf nicht­ strategischer Assets geprüft",
    "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

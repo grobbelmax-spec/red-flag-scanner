@@ -54,6 +54,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": true,
+   "seite": 93,
+   "zitat": "Total stockholders’ equity (deficit) (3,714) (29,999)",
+   "anmerkung": "Eigenkapital zum 31.12.2024 negativ (−3,7 Mio. USD)"
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

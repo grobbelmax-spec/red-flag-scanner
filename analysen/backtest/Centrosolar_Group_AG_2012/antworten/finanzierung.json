@@ -1,0 +1,76 @@
+{
+ "begruendung": "Negatives EBITDA (−19,4 Mio. €) bei einer Nettofinanzposition von −76,5 Mio. €. Die Eigenkapitalquote fiel von 36,8 % auf 5,1 %, der operative Cashflow ist negativ. Die Anleihe über 50 Mio. € soll in Eigenkapital gewandelt werden; dazu ist eine Kapitalerhöhung vorgesehen.",
+ "funde": [
+  {
+   "beschreibung": "Negatives EBITDA bei Nettofinanzverschuldung",
+   "seite": 2,
+   "zitat": "EBITDA (19.378) -10,3 (10.403) -4,4",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Anleihe soll in Eigenkapital gewandelt werden",
+   "seite": 46,
+   "zitat": "otierte anleihe über nominal 50 Mio. EUr in Eigenkapital in Form von aktien zu wandeln",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie viel Liquidität bringt die Kapitalerhöhung, und wann?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": true,
+   "seite": 2,
+   "zitat": "EBITDA (19.378) -10,3 (10.403) -4,4",
+   "anmerkung": "EBITDA −19,4 Mio. €, Nettofinanzposition −76,5 Mio. € (S. 2)"
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": true,
+   "seite": 11,
+   "zitat": "die aufnahme neuer Mittel im Wege einer Kapitalerhöhung mit Bezugsrechten vorgesehen",
+   "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 5.1,
+   "seite": 42,
+   "zitat": "reduzierung der Eigenkapitalquote von 36,8 % auf 5,1 %",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": true,
+   "seite": 44,
+   "zitat": "In den fortgeführten Geschäftsbereichen blieb der operative Cash Flow weitgehend unverändert bei -13,6 Mio. EUr",
+   "anmerkung": ""
+  }
+ }
+}

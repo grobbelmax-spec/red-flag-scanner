@@ -62,14 +62,16 @@ Der Code ([`bausteine/regeln.py`](../bausteine/regeln.py)) prüft jedes Zitat un
 
 | Bereich | Rot, wenn … | Gelb, wenn … |
 |---|---|---|
-| Fortbestand | Prüfer oder Management nennen wesentliche Unsicherheit; Bestandsgefährdung eingetreten oder an Bedingungen geknüpft | Bestandsgefährdung als mögliches Risiko; Fortführung hängt an Planannahmen; Liquidität < 12 Monate |
-| Finanzierung | Covenant-Bruch, Waiver oder Aussetzung; wesentliche Fälligkeit ≤ 24 Monate ohne gesicherte Refinanzierung; Verschuldungsgrad > 4,0x; negatives EBITDA bei Nettoverschuldung | Verschuldungsgrad 3,0–4,0x; knapper Covenant-Spielraum; Finanzierung hängt an Kapitalmaßnahmen oder Verkäufen |
+| Fortbestand | Prüfer oder Management nennen wesentliche Unsicherheit; Bestandsgefährdung eingetreten oder an Bedingungen geknüpft; *v2:* Eigenkapital negativ; Jahresverlust > 50 % des Eigenkapitals zu Jahresbeginn | Bestandsgefährdung als mögliches Risiko; Fortführung hängt an Planannahmen; Liquidität < 12 Monate; *v2:* Jahresverlust 25–50 % des Eigenkapitals |
+| Finanzierung | Covenant-Bruch, Waiver oder Aussetzung; wesentliche Fälligkeit ≤ 24 Monate ohne gesicherte Refinanzierung; Verschuldungsgrad > 4,0x; negatives EBITDA bei Nettoverschuldung | Verschuldungsgrad 3,0–4,0x; knapper Covenant-Spielraum; Finanzierung hängt an Kapitalmaßnahmen oder Verkäufen; *v2:* Eigenkapitalquote < 15 % (nicht für Finanzdienstleister); operativer Cashflow negativ |
 | Abhängigkeiten | ein Kunde ≥ 20 % des Umsatzes; größte Kunden zusammen ≥ 50 %; Wegfall eines Hauptkunden | ein Kunde 10–20 %; Konzentration ausdrücklich als wesentliches Risiko benannt |
 | Rechtliches | laufende behördliche Untersuchung; Verfahren laut Bericht wesentlich | konkret benanntes Verfahren; Vorwürfe Dritter |
 | Bilanzqualität | eingeschränktes Testat; Korrektur früherer Abschlüsse; wesentliche Kontrollschwäche; Wertminderungen > 10 % des Eigenkapitals | Bereinigungen > 20 % des EBITDA; Key Audit Matter mit Ermessen ≥ 15 % der Bilanzsumme; ungewöhnliche Umsatzrealisierung |
 
 Ergänzend:
-- **Ein Fakt ohne bestätigtes Zitat zählt nicht** und wird im Onepager als „nicht gewertet“ markiert.
+- **Ein Fakt ohne bestätigtes Zitat zählt nicht** und wird im Onepager als „nicht gewertet“ markiert. Seit v2 muss das
+  Zitat außerdem mindestens 15 Zeichen lang sein; bei Zahlen muss es eine Zahl enthalten (Ziffer oder ausgeschrieben),
+  und steht der Wert nicht selbst darin, muss die Anmerkung die Rechnung erklären.
 - Liegt eine QoE-Rechnung vor, hat ihr Verschuldungsgrad (Net Debt weit / konservatives EBITDA) Vorrang vor der
   Angabe im Bericht. Auch der Anteil der Bereinigungen am EBITDA wird, wenn nicht direkt genannt, aus der QoE berechnet.
 - Bei **Finanzdienstleistern** (Banken, Leasing) gelten die Verschuldungsregeln nicht.
@@ -78,7 +80,8 @@ Ergänzend:
 Der Vorteil gegenüber einer Ampel aus dem Ermessen des Modells: Jede Ampel ist nachvollziehbar und reproduzierbar,
 dieselben Fakten führen immer zur selben Bewertung, und jede Frage wird bei jedem Bericht beantwortet. Bei der
 Umstellung hat genau das Fakten zutage gebracht, die vorher übersehen wurden (siehe
-[backtest/ergebnisse.md](../backtest/ergebnisse.md#neubewertung-mit-regelwerk-im-code)).
+[backtest/ergebnisse.md](../backtest/ergebnisse.md)). Regelwerk v2 (mit *v2* markiert) kam nach 22 Backtest-Berichten
+dazu und wurde vor der letzten Runde festgeschrieben.
 
 ## 6. Quality of Earnings light
 
@@ -99,7 +102,8 @@ So wird sichtbar, wie stark das Bild des Managements von einer vorsichtigen Sich
 ## 7. Gesamturteil
 
 Eine feste Regel statt Ermessen: ab zwei roten Bereichen **Hohes Risiko**, bei genau einem **Erhöhtes Risiko**,
-sonst kein Hinweis auf hohes Risiko. Gelbe Bereiche allein lösen kein Urteil aus.
+seit v2 auch bei drei oder mehr gelben Bereichen **Erhöhtes Risiko** (Häufung schwacher Signale),
+sonst kein Hinweis auf hohes Risiko.
 
 ## 8. Betriebsarten
 
@@ -114,8 +118,8 @@ sonst kein Hinweis auf hohes Risiko. Gelbe Bereiche allein lösen kein Urteil au
 
 - **Berichte mitten in der Krise** (Leoni 2022, Gerresheimer 2025, BigBear.ai 2024) und ein gesunder
   Vergleich (Nemetschek 2025): prüft, ob vorhandene Warnsignale vollständig und belegt gefunden werden.
-- **Ex-ante-Backtest** über 22 Berichte (13 spätere Krisenfälle, 9 Vergleichsunternehmen): prüft, ob Warnsignale schon im Jahr *vor* einer Krise sichtbar sind,
-  mit vorab festgelegten Regeln. Details: [backtest/ergebnisse.md](../backtest/ergebnisse.md).
+- **Ex-ante-Backtest** über 30 Berichte (20 spätere Krisenfälle, 10 Vergleichsunternehmen): prüft, ob Warnsignale schon im Jahr *vor* einer Krise sichtbar sind,
+  mit vorab festgelegten Regeln (Regelwerk v2 vor der letzten Runde festgeschrieben). Details: [backtest/ergebnisse.md](../backtest/ergebnisse.md).
 - **Net Debt** stimmte in den abgeglichenen Fällen (Leoni 2022, Gerresheimer 2025, Nemetschek 2025, Jungheinrich 2023) mit der Angabe des Unternehmens überein.
 
 ## 10. Grenzen

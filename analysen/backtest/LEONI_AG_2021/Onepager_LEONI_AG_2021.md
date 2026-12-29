@@ -28,9 +28,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
-*Ampel nach Regelwerk:* 🔴 Wesentliche Fälligkeit in ≤ 24 Monaten ohne gesicherte Refinanzierung; 🔴 Verschuldungsgrad über 4,0x
+*Ampel nach Regelwerk:* 🔴 Wesentliche Fälligkeit in ≤ 24 Monaten ohne gesicherte Refinanzierung; 🔴 Verschuldungsgrad über 4,0x; 🟡 Eigenkapitalquote unter 15 %
 
 - *faelligkeit ohne refinanzierung:* ja, S. 98: „there will be a need to refinance by the end of 2022 at the latest“
+- *eigenkapitalquote:* 6,7, S. 66: „the equity ratio stood at 6.7 percent“
 
 - **[hoch]** Refinanzierung spätestens Ende 2022 nötig (S. 98): „there will be a need to refinance by the end of 2022 at the latest“
 - **[hoch]** Net Financial Debt 1.434 Mio. EUR (S. 179): „Net financial debt 1,433,880 1,410,575“

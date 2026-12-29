@@ -41,6 +41,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": 27.8,
+   "seite": 42,
+   "zitat": "Net result for the period –92,923 –65,274",
+   "anmerkung": "Verlust 92,9 Mio. € geteilt durch Eigenkapital zu Jahresbeginn 333,8 Mio. € (S. 30) = 27,8 %"
   }
  }
 }

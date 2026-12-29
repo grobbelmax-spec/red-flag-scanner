@@ -67,6 +67,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": true,
+   "seite": 173,
+   "zitat": "Eigenkapital -377.957 229.412",
+   "anmerkung": "Eigenkapital zum 31.12.2022 −378,0 Mio. €"
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

@@ -24,9 +24,10 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Finanzierung und Covenants
 
-*Ampel nach Regelwerk:* 🔴 Verschuldungsgrad über 4,0x
+*Ampel nach Regelwerk:* 🔴 Verschuldungsgrad über 4,0x; 🟡 Eigenkapitalquote unter 15 %
 
 - *verschuldungsgrad:* 6,2 (Adjusted net debt / EBITDA), S. 40: „Adjusted net debt / EBITDA 6.2 4.0“
+- *eigenkapitalquote:* 13,7, S. 39: „The equity ratio was 13.7% (2022: 14.7%)“
 
 - **[hoch]** Adjusted Net Debt / EBITDA 6,2x (S. 40): „Adjusted net debt / EBITDA 6.2 4.0“
 - **[hoch]** Zielspanne für den Verschuldungsgrad verfehlt (S. 40): „The above-mentioned target range was not achieved in the financial year 2023“

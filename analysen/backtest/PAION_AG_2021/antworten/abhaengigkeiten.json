@@ -1,0 +1,40 @@
+{
+ "begruendung": "Umsatz stammt vor allem aus Lizenzen und Wirkstoffverkäufen an Lizenznehmer eines einzigen Produkts (Remimazolam); Prozentanteile einzelner Kunden werden nicht genannt.",
+ "funde": [
+  {
+   "beschreibung": "Abhängigkeit von einem Produkt und von Lizenznehmern",
+   "seite": 38,
+   "zitat": "failure to receive expected payments from licensees",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie verteilt sich der Umsatz auf die Lizenznehmer?"
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

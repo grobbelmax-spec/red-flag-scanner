@@ -1,0 +1,70 @@
+{
+ "begruendung": "Das EBITDA ist deutlich negativ (EBIT −22,1 Mio. €, kaum Abschreibungen), während eine Nettoverschuldung von rund 13 Mio. € besteht (EIB-Darlehen 18,2 Mio. € und Finanzschulden 1,3 Mio. € gegen 6,4 Mio. € Kasse). Operativer Cashflow −21,2 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Negatives EBITDA bei Nettoverschuldung aus dem EIB-Darlehen",
+   "seite": 21,
+   "zitat": "carrying amount of the non-current portion of the EIB loan",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche Auflagen hat das EIB-Darlehen, und ab wann wird getilgt?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": true,
+   "seite": 20,
+   "zitat": "earnings before interest and taxes (EBIT) of KEUR -22,079",
+   "anmerkung": "EBIT −22,1 Mio. €, Abschreibungen gering (Prognose 2022: 1,5–2 Mio. €), EBITDA also deutlich negativ; Nettoverschuldung 18,2 + 1,3 − 6,4 = 13,1 Mio. € (S. 21, 46, 47)"
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 19.0,
+   "seite": 21,
+   "zitat": "The equity ratio as at 31 December 2021 is 19.0%",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": true,
+   "seite": 22,
+   "zitat": "Cash flow from operating activities -21,178 906 -22,084",
+   "anmerkung": "−21,2 Mio. €"
+  }
+ }
+}

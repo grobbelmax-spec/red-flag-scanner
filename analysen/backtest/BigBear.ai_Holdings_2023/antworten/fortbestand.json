@@ -48,6 +48,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": true,
+   "seite": 90,
+   "zitat": "Total stockholders’ deficit (67,335) (37,872)",
+   "anmerkung": "Eigenkapital zum 31.12.2023 negativ (−67,3 Mio. USD)"
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

@@ -1,0 +1,17 @@
+{
+ "einheit": "Mio. EUR",
+ "ebitda_gefunden": true,
+ "ebitda_berichtet": -5.4,
+ "ebitda_seite": 2,
+ "ebitda_zitat": "Berichtetes EBITDA -5,4 15,8",
+ "anpassungen": [],
+ "net_debt_posten": [
+  {
+   "bezeichnung": "Nettoverschuldung laut Bericht",
+   "betrag": 173.7,
+   "art": "finanzschulden",
+   "seite": 2,
+   "zitat": "Nettoverschuldung 173,7 116,2"
+  }
+ ]
+}

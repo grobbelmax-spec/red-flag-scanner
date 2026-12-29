@@ -72,6 +72,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": true,
+   "seite": 82,
+   "zitat": "Net cash used in operating activities (38,119) (18,307) (48,918)",
+   "anmerkung": "−38,1 Mio. USD"
   }
  }
 }

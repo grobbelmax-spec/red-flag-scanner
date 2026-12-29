@@ -1,0 +1,64 @@
+{
+ "begruendung": "Fehlende Liquidität führte 2012 zwischenzeitlich zu einer bestandsgefährdenden Situation. Der Prüfer weist auf die Risiken der bis 31.03.2014 vereinbarten Anschlussfinanzierung hin. Der Konzernverlust von 44,5 Mio. € zehrt rund 61 % des Eigenkapitals zu Jahresbeginn auf.",
+ "funde": [
+  {
+   "beschreibung": "Bestandsgefährdende Situation durch fehlende Liquidität",
+   "seite": 30,
+   "zitat": "führten zwischenzeitlich aufgrund fehlender Liquidität zu einer bestandsgefährdenden Situation für das Unternehmen",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Prüfer weist auf Risiken der Anschlussfinanzierung hin",
+   "seite": 113,
+   "zitat": "Ohne unsere Beurteilung einzuschränken weisen wir auf die Darstellung im Lagebericht hin",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie entwickelt sich die Liquidität bis zum Ende der Brückenfinanzierung?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": true,
+   "seite": 113,
+   "zitat": "Ohne unsere Beurteilung einzuschränken weisen wir auf die Darstellung im Lagebericht hin, wo die Risiken im Zusammenhang mit der bis zum 31. März 2014 vereinbarten Anschlussfinanzierung dargestellt sind",
+   "anmerkung": "Hinweis des Prüfers auf Finanzierungsrisiken (Form vor ISA 570 n. F.)"
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": true,
+   "seite": 30,
+   "zitat": "führten zwischenzeitlich aufgrund fehlender Liquidität zu einer bestandsgefährdenden Situation für das Unternehmen",
+   "anmerkung": "Bestandsgefährdung im Jahr eingetreten"
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": 61.4,
+   "seite": 30,
+   "zitat": "Konzernergebnis – 44,5 – 10,7",
+   "anmerkung": "44,5 Mio. € Verlust geteilt durch Eigenkapital zu Jahresbeginn 72,5 Mio. € (S. 37) = 61,4 %"
+  }
+ }
+}

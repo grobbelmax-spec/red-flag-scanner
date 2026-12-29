@@ -1,0 +1,31 @@
+{
+ "begruendung": "Ein Verfahren vor dem LG München I läuft (Anfechtung); Rückstellungen für Rechtsstreitigkeiten nur 0,1 Mio. €. Kein wesentliches Verfahren genannt.",
+ "funde": [],
+ "fragen_management": [],
+ "fakten": {
+  "behoerdliche_untersuchung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_wesentlich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verfahren_benannt": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "vorwuerfe_dritter": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

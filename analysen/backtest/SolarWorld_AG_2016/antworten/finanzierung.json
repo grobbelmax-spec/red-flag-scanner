@@ -60,6 +60,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": true,
+   "seite": 52,
+   "zitat": "verschlechterte sich der Cashflow aus laufender Geschäftstätigkeit im Vergleich zum Vorjahr erheblich auf -40,4",
+   "anmerkung": ""
   }
  }
 }

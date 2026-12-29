@@ -4,6 +4,11 @@ Adler Group;2020;demo;finanzierung;rot;5;0
 Adler Group;2020;demo;bilanzqualitaet;rot;5;0
 Adler Group;2020;demo;abhaengigkeiten;gelb;5;0
 Adler Group;2020;demo;rechtliches;rot;5;0
+ATOSS Software AG;2023;demo;fortbestand;rot;5;0
+ATOSS Software AG;2023;demo;finanzierung;rot;5;0
+ATOSS Software AG;2023;demo;abhaengigkeiten;gelb;5;0
+ATOSS Software AG;2023;demo;rechtliches;gruen;2;0
+ATOSS Software AG;2023;demo;bilanzqualitaet;rot;5;0
 BayWa AG;2023;demo;fortbestand;rot;5;0
 BayWa AG;2023;demo;finanzierung;rot;5;0
 BayWa AG;2023;demo;bilanzqualitaet;rot;5;0
@@ -24,6 +29,11 @@ BigBear.ai Holdings;2023;demo;finanzierung;rot;5;0
 BigBear.ai Holdings;2023;demo;bilanzqualitaet;rot;5;0
 BigBear.ai Holdings;2023;demo;abhaengigkeiten;rot;5;0
 BigBear.ai Holdings;2023;demo;rechtliches;rot;5;0
+Centrosolar Group AG;2012;demo;fortbestand;rot;5;0
+Centrosolar Group AG;2012;demo;finanzierung;rot;5;0
+Centrosolar Group AG;2012;demo;abhaengigkeiten;rot;5;0
+Centrosolar Group AG;2012;demo;rechtliches;rot;5;0
+Centrosolar Group AG;2012;demo;bilanzqualitaet;rot;5;0
 euromicron AG;2018;demo;fortbestand;gelb;2;0
 euromicron AG;2018;demo;finanzierung;rot;5;0
 euromicron AG;2018;demo;bilanzqualitaet;rot;5;0
@@ -54,6 +64,11 @@ GRENKE AG;2019;demo;finanzierung;rot;5;0
 GRENKE AG;2019;demo;bilanzqualitaet;rot;5;0
 GRENKE AG;2019;demo;abhaengigkeiten;rot;5;0
 GRENKE AG;2019;demo;rechtliches;rot;5;0
+IVG Immobilien AG;2012;demo;fortbestand;gelb;5;0
+IVG Immobilien AG;2012;demo;finanzierung;rot;5;0
+IVG Immobilien AG;2012;demo;abhaengigkeiten;gelb;5;0
+IVG Immobilien AG;2012;demo;rechtliches;rot;5;0
+IVG Immobilien AG;2012;demo;bilanzqualitaet;rot;5;0
 Jungheinrich AG;2023;demo;fortbestand;rot;5;0
 Jungheinrich AG;2023;demo;finanzierung;rot;5;0
 Jungheinrich AG;2023;demo;bilanzqualitaet;rot;5;0
@@ -64,6 +79,11 @@ LEONI AG;2021;demo;finanzierung;rot;5;0
 LEONI AG;2021;demo;bilanzqualitaet;rot;5;0
 LEONI AG;2021;demo;abhaengigkeiten;gelb;5;0
 LEONI AG;2021;demo;rechtliches;rot;5;0
+Loewe AG;2012;demo;fortbestand;gelb;3;0
+Loewe AG;2012;demo;finanzierung;gelb;5;0
+Loewe AG;2012;demo;abhaengigkeiten;rot;5;0
+Loewe AG;2012;demo;rechtliches;rot;5;0
+Loewe AG;2012;demo;bilanzqualitaet;rot;5;0
 Mynaric AG;2023;demo;fortbestand;rot;5;0
 Mynaric AG;2023;demo;finanzierung;rot;5;0
 Mynaric AG;2023;demo;bilanzqualitaet;rot;5;0
@@ -79,6 +99,21 @@ Nemetschek SE;2024;demo;finanzierung;rot;5;0
 Nemetschek SE;2024;demo;bilanzqualitaet;rot;5;0
 Nemetschek SE;2024;demo;abhaengigkeiten;rot;5;0
 Nemetschek SE;2024;demo;rechtliches;rot;5;0
+PAION AG;2021;demo;fortbestand;rot;5;0
+PAION AG;2021;demo;finanzierung;rot;5;0
+PAION AG;2021;demo;abhaengigkeiten;gruen;2;0
+PAION AG;2021;demo;rechtliches;gelb;5;0
+PAION AG;2021;demo;bilanzqualitaet;rot;5;0
+Praktiker AG;2012;demo;fortbestand;gelb;5;0
+Praktiker AG;2012;demo;finanzierung;rot;5;0
+Praktiker AG;2012;demo;abhaengigkeiten;rot;5;0
+Praktiker AG;2012;demo;rechtliches;rot;5;0
+Praktiker AG;2012;demo;bilanzqualitaet;rot;5;0
+Q-Cells SE;2010;demo;fortbestand;gelb;5;0
+Q-Cells SE;2010;demo;finanzierung;rot;5;0
+Q-Cells SE;2010;demo;abhaengigkeiten;rot;5;0
+Q-Cells SE;2010;demo;rechtliches;rot;5;0
+Q-Cells SE;2010;demo;bilanzqualitaet;rot;5;0
 RATIONAL AG;2023;demo;fortbestand;rot;5;0
 RATIONAL AG;2023;demo;finanzierung;rot;5;0
 RATIONAL AG;2023;demo;bilanzqualitaet;rot;5;0
@@ -94,16 +129,21 @@ SolarWorld AG;2016;demo;finanzierung;rot;5;0
 SolarWorld AG;2016;demo;bilanzqualitaet;rot;5;0
 SolarWorld AG;2016;demo;abhaengigkeiten;rot;5;0
 SolarWorld AG;2016;demo;rechtliches;rot;5;0
-Stabilus SE;2024;demo;fortbestand;rot;5;0
-Stabilus SE;2024;demo;finanzierung;rot;5;0
-Stabilus SE;2024;demo;bilanzqualitaet;rot;5;0
-Stabilus SE;2024;demo;abhaengigkeiten;rot;5;0
-Stabilus SE;2024;demo;rechtliches;rot;5;0
+Stabilus SE;2023;demo;fortbestand;rot;5;0
+Stabilus SE;2023;demo;finanzierung;rot;5;0
+Stabilus SE;2023;demo;abhaengigkeiten;gelb;3;0
+Stabilus SE;2023;demo;rechtliches;gelb;5;0
+Stabilus SE;2023;demo;bilanzqualitaet;rot;5;0
 STEICO SE;2023;demo;fortbestand;gelb;4;0
 STEICO SE;2023;demo;finanzierung;rot;5;0
 STEICO SE;2023;demo;bilanzqualitaet;gelb;4;0
 STEICO SE;2023;demo;abhaengigkeiten;rot;5;0
 STEICO SE;2023;demo;rechtliches;gelb;5;0
+Vapiano SE;2018;demo;fortbestand;gelb;5;0
+Vapiano SE;2018;demo;finanzierung;rot;5;0
+Vapiano SE;2018;demo;abhaengigkeiten;rot;5;0
+Vapiano SE;2018;demo;rechtliches;rot;5;0
+Vapiano SE;2018;demo;bilanzqualitaet;rot;5;0
 VARTA AG;2022;demo;fortbestand;rot;5;0
 VARTA AG;2022;demo;finanzierung;rot;5;0
 VARTA AG;2022;demo;bilanzqualitaet;rot;5;0
@@ -111,111 +151,151 @@ VARTA AG;2022;demo;abhaengigkeiten;rot;5;0
 VARTA AG;2022;demo;rechtliches;rot;5;0
 Adler Group;2020;ki;fortbestand;gruen;0;0
 Adler Group;2020;ki;finanzierung;rot;3;1
-Adler Group;2020;ki;bilanzqualitaet;gelb;3;0
 Adler Group;2020;ki;abhaengigkeiten;gruen;0;0
 Adler Group;2020;ki;rechtliches;gruen;0;0
+Adler Group;2020;ki;bilanzqualitaet;gelb;3;0
+ATOSS Software AG;2023;ki;fortbestand;gruen;1;0
+ATOSS Software AG;2023;ki;finanzierung;gruen;0;0
+ATOSS Software AG;2023;ki;abhaengigkeiten;gruen;1;0
+ATOSS Software AG;2023;ki;rechtliches;gruen;0;0
+ATOSS Software AG;2023;ki;bilanzqualitaet;gruen;1;0
 BayWa AG;2023;ki;fortbestand;gruen;2;0
 BayWa AG;2023;ki;finanzierung;rot;3;3
-BayWa AG;2023;ki;bilanzqualitaet;gelb;1;0
 BayWa AG;2023;ki;abhaengigkeiten;gruen;0;0
 BayWa AG;2023;ki;rechtliches;gelb;1;0
+BayWa AG;2023;ki;bilanzqualitaet;gelb;1;0
 Bechtle AG;2023;ki;fortbestand;gruen;1;0
 Bechtle AG;2023;ki;finanzierung;gruen;2;0
-Bechtle AG;2023;ki;bilanzqualitaet;gelb;2;0
 Bechtle AG;2023;ki;abhaengigkeiten;gruen;1;0
 Bechtle AG;2023;ki;rechtliches;gruen;0;0
+Bechtle AG;2023;ki;bilanzqualitaet;gelb;2;0
 Bertrandt AG;2023;ki;fortbestand;gruen;1;0
 Bertrandt AG;2023;ki;finanzierung;gruen;1;0
-Bertrandt AG;2023;ki;bilanzqualitaet;gruen;2;0
 Bertrandt AG;2023;ki;abhaengigkeiten;rot;1;0
 Bertrandt AG;2023;ki;rechtliches;gruen;0;0
-BigBear.ai Holdings;2023;ki;fortbestand;gelb;2;0
+Bertrandt AG;2023;ki;bilanzqualitaet;gruen;2;0
+BigBear.ai Holdings;2023;ki;fortbestand;rot;2;0
 BigBear.ai Holdings;2023;ki;finanzierung;rot;3;1
-BigBear.ai Holdings;2023;ki;bilanzqualitaet;gelb;2;0
 BigBear.ai Holdings;2023;ki;abhaengigkeiten;rot;2;0
 BigBear.ai Holdings;2023;ki;rechtliches;gruen;0;0
+BigBear.ai Holdings;2023;ki;bilanzqualitaet;gelb;2;0
+Centrosolar Group AG;2012;ki;fortbestand;rot;2;2
+Centrosolar Group AG;2012;ki;finanzierung;rot;2;2
+Centrosolar Group AG;2012;ki;abhaengigkeiten;gruen;1;0
+Centrosolar Group AG;2012;ki;rechtliches;gruen;0;0
+Centrosolar Group AG;2012;ki;bilanzqualitaet;rot;1;1
 euromicron AG;2018;ki;fortbestand;rot;1;1
 euromicron AG;2018;ki;finanzierung;rot;3;2
-euromicron AG;2018;ki;bilanzqualitaet;gelb;2;1
 euromicron AG;2018;ki;abhaengigkeiten;gruen;1;0
 euromicron AG;2018;ki;rechtliches;gelb;2;0
+euromicron AG;2018;ki;bilanzqualitaet;gelb;2;1
 FUCHS SE;2023;ki;fortbestand;gruen;1;0
 FUCHS SE;2023;ki;finanzierung;gruen;1;0
-FUCHS SE;2023;ki;bilanzqualitaet;gruen;1;0
 FUCHS SE;2023;ki;abhaengigkeiten;gruen;0;0
 FUCHS SE;2023;ki;rechtliches;gruen;0;0
+FUCHS SE;2023;ki;bilanzqualitaet;gruen;1;0
 Gerresheimer AG;2024;ki;fortbestand;gruen;0;0
 Gerresheimer AG;2024;ki;finanzierung;rot;4;1
-Gerresheimer AG;2024;ki;bilanzqualitaet;gelb;2;0
 Gerresheimer AG;2024;ki;abhaengigkeiten;gruen;0;0
 Gerresheimer AG;2024;ki;rechtliches;gruen;0;0
+Gerresheimer AG;2024;ki;bilanzqualitaet;gelb;2;0
 GESCO SE;2023;ki;fortbestand;gruen;0;0
 GESCO SE;2023;ki;finanzierung;gruen;2;0
-GESCO SE;2023;ki;bilanzqualitaet;gruen;0;0
 GESCO SE;2023;ki;abhaengigkeiten;gruen;0;0
 GESCO SE;2023;ki;rechtliches;gruen;0;0
+GESCO SE;2023;ki;bilanzqualitaet;gruen;0;0
 Gigaset AG;2022;ki;fortbestand;gelb;2;0
 Gigaset AG;2022;ki;finanzierung;rot;3;2
-Gigaset AG;2022;ki;bilanzqualitaet;gelb;1;0
 Gigaset AG;2022;ki;abhaengigkeiten;gruen;0;0
 Gigaset AG;2022;ki;rechtliches;gelb;1;0
+Gigaset AG;2022;ki;bilanzqualitaet;gelb;1;0
 GRENKE AG;2019;ki;fortbestand;gruen;1;0
 GRENKE AG;2019;ki;finanzierung;gruen;1;0
-GRENKE AG;2019;ki;bilanzqualitaet;gelb;1;0
 GRENKE AG;2019;ki;abhaengigkeiten;gruen;1;0
 GRENKE AG;2019;ki;rechtliches;gruen;0;0
+GRENKE AG;2019;ki;bilanzqualitaet;gelb;1;0
+IVG Immobilien AG;2012;ki;fortbestand;gelb;1;1
+IVG Immobilien AG;2012;ki;finanzierung;rot;2;1
+IVG Immobilien AG;2012;ki;abhaengigkeiten;gruen;0;0
+IVG Immobilien AG;2012;ki;rechtliches;gruen;0;0
+IVG Immobilien AG;2012;ki;bilanzqualitaet;gruen;0;0
 Jungheinrich AG;2023;ki;fortbestand;gruen;1;0
 Jungheinrich AG;2023;ki;finanzierung;gruen;2;0
-Jungheinrich AG;2023;ki;bilanzqualitaet;gelb;0;0
 Jungheinrich AG;2023;ki;abhaengigkeiten;gruen;0;0
 Jungheinrich AG;2023;ki;rechtliches;gruen;0;0
+Jungheinrich AG;2023;ki;bilanzqualitaet;gelb;0;0
 LEONI AG;2021;ki;fortbestand;rot;2;2
 LEONI AG;2021;ki;finanzierung;rot;2;2
-LEONI AG;2021;ki;bilanzqualitaet;rot;2;0
 LEONI AG;2021;ki;abhaengigkeiten;gruen;1;0
 LEONI AG;2021;ki;rechtliches;gruen;0;0
+LEONI AG;2021;ki;bilanzqualitaet;rot;2;0
+Loewe AG;2012;ki;fortbestand;rot;2;2
+Loewe AG;2012;ki;finanzierung;rot;2;2
+Loewe AG;2012;ki;abhaengigkeiten;gruen;0;0
+Loewe AG;2012;ki;rechtliches;gruen;0;0
+Loewe AG;2012;ki;bilanzqualitaet;gruen;0;0
 Mynaric AG;2023;ki;fortbestand;rot;3;3
 Mynaric AG;2023;ki;finanzierung;rot;2;1
-Mynaric AG;2023;ki;bilanzqualitaet;gruen;1;0
 Mynaric AG;2023;ki;abhaengigkeiten;gruen;0;0
 Mynaric AG;2023;ki;rechtliches;gruen;0;0
+Mynaric AG;2023;ki;bilanzqualitaet;gruen;1;0
 Nanogate SE;2018;ki;fortbestand;gruen;1;0
 Nanogate SE;2018;ki;finanzierung;gelb;3;1
-Nanogate SE;2018;ki;bilanzqualitaet;gruen;1;0
 Nanogate SE;2018;ki;abhaengigkeiten;gelb;2;0
 Nanogate SE;2018;ki;rechtliches;gruen;0;0
+Nanogate SE;2018;ki;bilanzqualitaet;gruen;1;0
 Nemetschek SE;2024;ki;fortbestand;gruen;1;0
 Nemetschek SE;2024;ki;finanzierung;gruen;1;0
-Nemetschek SE;2024;ki;bilanzqualitaet;gelb;1;0
 Nemetschek SE;2024;ki;abhaengigkeiten;gruen;0;0
 Nemetschek SE;2024;ki;rechtliches;gruen;0;0
+Nemetschek SE;2024;ki;bilanzqualitaet;gelb;1;0
+PAION AG;2021;ki;fortbestand;rot;2;1
+PAION AG;2021;ki;finanzierung;rot;1;1
+PAION AG;2021;ki;abhaengigkeiten;gruen;1;0
+PAION AG;2021;ki;rechtliches;gruen;0;0
+PAION AG;2021;ki;bilanzqualitaet;gruen;0;0
+Praktiker AG;2012;ki;fortbestand;rot;2;2
+Praktiker AG;2012;ki;finanzierung;rot;2;1
+Praktiker AG;2012;ki;abhaengigkeiten;gruen;0;0
+Praktiker AG;2012;ki;rechtliches;gruen;0;0
+Praktiker AG;2012;ki;bilanzqualitaet;gruen;0;0
+Q-Cells SE;2010;ki;fortbestand;gruen;1;0
+Q-Cells SE;2010;ki;finanzierung;gruen;1;0
+Q-Cells SE;2010;ki;abhaengigkeiten;gruen;0;0
+Q-Cells SE;2010;ki;rechtliches;gruen;0;0
+Q-Cells SE;2010;ki;bilanzqualitaet;rot;1;1
 RATIONAL AG;2023;ki;fortbestand;gruen;1;0
 RATIONAL AG;2023;ki;finanzierung;gruen;2;0
-RATIONAL AG;2023;ki;bilanzqualitaet;gruen;1;0
 RATIONAL AG;2023;ki;abhaengigkeiten;gruen;1;0
 RATIONAL AG;2023;ki;rechtliches;gruen;1;0
-Senvion S.A.;2017;ki;fortbestand;gruen;1;0
-Senvion S.A.;2017;ki;finanzierung;gruen;2;0
-Senvion S.A.;2017;ki;bilanzqualitaet;gelb;3;0
+RATIONAL AG;2023;ki;bilanzqualitaet;gruen;1;0
+Senvion S.A.;2017;ki;fortbestand;gelb;1;0
+Senvion S.A.;2017;ki;finanzierung;gelb;2;0
 Senvion S.A.;2017;ki;abhaengigkeiten;gruen;0;0
 Senvion S.A.;2017;ki;rechtliches;gruen;1;0
+Senvion S.A.;2017;ki;bilanzqualitaet;gelb;3;0
 SolarWorld AG;2016;ki;fortbestand;rot;2;2
 SolarWorld AG;2016;ki;finanzierung;rot;2;2
-SolarWorld AG;2016;ki;bilanzqualitaet;rot;1;0
 SolarWorld AG;2016;ki;abhaengigkeiten;gruen;1;0
 SolarWorld AG;2016;ki;rechtliches;rot;2;2
-Stabilus SE;2024;ki;fortbestand;gruen;0;0
-Stabilus SE;2024;ki;finanzierung;gruen;2;0
-Stabilus SE;2024;ki;bilanzqualitaet;gelb;2;0
-Stabilus SE;2024;ki;abhaengigkeiten;gelb;1;0
-Stabilus SE;2024;ki;rechtliches;gruen;1;0
+SolarWorld AG;2016;ki;bilanzqualitaet;rot;1;0
+Stabilus SE;2023;ki;fortbestand;gruen;1;0
+Stabilus SE;2023;ki;finanzierung;gruen;1;0
+Stabilus SE;2023;ki;abhaengigkeiten;gruen;0;0
+Stabilus SE;2023;ki;rechtliches;gruen;0;0
+Stabilus SE;2023;ki;bilanzqualitaet;gelb;1;0
 STEICO SE;2023;ki;fortbestand;gruen;1;0
 STEICO SE;2023;ki;finanzierung;gruen;2;0
-STEICO SE;2023;ki;bilanzqualitaet;gruen;1;0
 STEICO SE;2023;ki;abhaengigkeiten;gruen;1;0
 STEICO SE;2023;ki;rechtliches;gruen;1;0
+STEICO SE;2023;ki;bilanzqualitaet;gruen;1;0
+Vapiano SE;2018;ki;fortbestand;rot;1;0
+Vapiano SE;2018;ki;finanzierung;rot;2;2
+Vapiano SE;2018;ki;abhaengigkeiten;gruen;0;0
+Vapiano SE;2018;ki;rechtliches;gruen;0;0
+Vapiano SE;2018;ki;bilanzqualitaet;gelb;1;0
 VARTA AG;2022;ki;fortbestand;rot;3;3
 VARTA AG;2022;ki;finanzierung;rot;3;3
-VARTA AG;2022;ki;bilanzqualitaet;rot;1;0
 VARTA AG;2022;ki;abhaengigkeiten;gelb;2;0
 VARTA AG;2022;ki;rechtliches;gruen;0;0
+VARTA AG;2022;ki;bilanzqualitaet;rot;1;0

@@ -2,82 +2,103 @@
 
 **Frage:** Findet das Tool Warnsignale schon im Geschäftsbericht des Jahres *vor* einer Krise, ohne bei gesunden Unternehmen anzuschlagen?
 
-**Aufbau:** 13 spätere Krisenfälle, jeweils der letzte Bericht vor der Krise, plus 9 gesunde Vergleichsunternehmen
-(22 Berichte). Bewertet nach den [vorab festgelegten Regeln](bewertungsregeln.md), die vor der ersten Analyse
-committet wurden. Die Firmennamen wurden in den Anfragen durch Platzhalter ersetzt (Fall A–L und Q–Z).
+**Aufbau:** 20 spätere Krisenfälle, jeweils der letzte Bericht vor der Krise, plus 10 gesunde Vergleichsunternehmen
+(30 Berichte). Bewertet nach [festen Regeln](bewertungsregeln.md), die jeweils vor der Analyse committet wurden.
 
-Durchgeführt in drei Runden mit denselben Regeln: Runde 1 mit 7 Berichten (Fall A–G), Runde 2 mit 5 weiteren
-(Fall H–L). Danach wurden alle 12 Berichte **mit dem Regelwerk im Code neu bewertet** (siehe unten): Das
-Sprachmodell liefert nur noch belegte Fakten mit Seite und Zitat, die Ampel berechnet der Code. Runde 3 mit
-10 weiteren Berichten (Fall Q–Z, 5 Krisenfälle und 5 Vergleichsunternehmen) lief direkt mit dem Regelwerk.
-Die Tabelle zeigt den aktuellen Stand aller 22 Berichte.
+Durchgeführt in vier Runden: Runde 1 und 2 mit 12 Berichten (Fall A–L), danach Umstellung auf das Regelwerk im
+Code (das Sprachmodell liefert nur noch belegte Fakten mit Seite und Zitat, die Ampel berechnet der Code), Runde 3
+mit 10 weiteren Berichten (Fall Q–Z). Nach Runde 3 wurden die Fehltreffer analysiert und das **Regelwerk v2**
+geschrieben (neue Kennzahlen zu Eigenkapital und Cashflow, Häufungsregel, strengere Belegprüfung). v2 wurde vor
+Runde 4 committet; Runde 4 umfasst 9 frische Berichte (7 Krisenfälle, 2 Vergleichsunternehmen). Die Tabelle zeigt
+alle 30 Berichte mit Regelwerk v2.
 
 ## Ergebnis
 
-![Ampeln aller 22 Berichte](../docs/backtest-matrix.png)
+![Ampeln aller 30 Berichte](../docs/backtest-matrix.png)
 
-| Unternehmen | Branche | Bericht | Was danach passierte | Rote Bereiche | Gesamturteil | Treffer? |
-|---|---|---|---|---|---|---|
-| VARTA | Batterien | GB 2022 | 2024 Sanierung nach StaRUG | Fortbestand, Finanzierung, Bilanzqualität | Hohes Risiko | ✅ erkannt |
-| LEONI | Autozulieferer | GB 2021 | 2023 Sanierung nach StaRUG, Delisting | Fortbestand, Finanzierung, Bilanzqualität | Hohes Risiko | ✅ erkannt |
-| SolarWorld | Solar | GB 2016 | 2017 Insolvenz | Fortbestand, Finanzierung, Bilanzqualität, Rechtliches | Hohes Risiko | ✅ erkannt (Runde 3) |
-| euromicron | Netzwerktechnik | GB 2018 | 2020 Insolvenz | Fortbestand, Finanzierung | Hohes Risiko | ✅ erkannt (Runde 3) |
-| Mynaric | Raumfahrt/Laserkommunikation | GB 2023 | 2025 Sanierung nach StaRUG | Fortbestand, Finanzierung | Hohes Risiko | ✅ erkannt (Runde 3) |
-| BigBear.ai | KI/Software | 10-K 2023 | 2025 Korrektur genau dieses Abschlusses | Finanzierung, Abhängigkeiten | Hohes Risiko | ✅ erkannt |
-| Gigaset | Telekom-Hardware | GB 2022 | 2023 Insolvenz | Finanzierung | Erhöhtes Risiko | 🟡 teilweise |
-| Adler Group | Immobilien | GB 2020 | 2021 Leerverkäufer-Vorwürfe, 2022 Testat verweigert | Finanzierung | Erhöhtes Risiko | 🟡 teilweise |
-| Gerresheimer | Pharma-Verpackung | GB 2024 | 2025/26 Bilanzierungskrise, Going-Concern-Hinweis | Finanzierung | Erhöhtes Risiko | 🟡 teilweise |
-| BayWa | Agrarhandel/Energie | GB 2023 | 2024 Sanierungsfall, Restrukturierung | Finanzierung | Erhöhtes Risiko | 🟡 teilweise |
-| Nanogate | Oberflächentechnik | GB 2018 | 2020 Schutzschirmverfahren, Insolvenz | keine (2× gelb) | Kein Hinweis | ❌ verfehlt (Runde 3) |
-| Senvion | Windkraft | GB 2017 | 2019 Insolvenz | keine (1× gelb) | Kein Hinweis | ❌ verfehlt (Runde 3) |
-| GRENKE | Leasing (Finanzdienstleister) | GB 2019 | 2020 Leerverkäufer-Vorwürfe, BaFin-Sonderprüfung | keine | Kein Hinweis | ❌ verfehlt |
-| GESCO | Industrie-Holding | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | ✅ kein Fehlalarm |
-| Nemetschek | Software | GB 2024 | – (Vergleichsunternehmen) | keine | Kein Hinweis | ✅ kein Fehlalarm |
-| Jungheinrich | Maschinenbau/Intralogistik | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | ✅ kein Fehlalarm |
-| Bertrandt | Engineering-Dienstleister | GB 2022/23 | – (Vergleichsunternehmen) | Abhängigkeiten | Erhöhtes Risiko | ⚠️ kein Fehlalarm nach Definition, aber ein roter Bereich |
-| Rational | Großküchentechnik | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | ✅ kein Fehlalarm (Runde 3) |
-| Bechtle | IT-Dienstleister | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | ✅ kein Fehlalarm (Runde 3) |
-| Fuchs | Schmierstoffe | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | ✅ kein Fehlalarm (Runde 3) |
-| Stabilus | Industriekomponenten | GB 2023/24 | – (Vergleichsunternehmen) | keine | Kein Hinweis | ✅ kein Fehlalarm (Runde 3) |
-| Steico | Baustoffe (Holzfaser) | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | ✅ kein Fehlalarm (Runde 3) |
+| Unternehmen | Branche | Bericht | Was danach passierte | Rote Bereiche (v2) | Gesamturteil v2 | v1 | Treffer? |
+|---|---|---|---|---|---|---|---|
+| VARTA | Batterien | GB 2022 | 2024 Sanierung nach StaRUG | Fortbestand, Finanzierung, Bilanzqualität | Hohes Risiko | Hohes | ✅ erkannt |
+| LEONI | Autozulieferer | GB 2021 | 2023 Sanierung nach StaRUG, Delisting | Fortbestand, Finanzierung, Bilanzqualität | Hohes Risiko | Hohes | ✅ erkannt |
+| SolarWorld | Solar | GB 2016 | 2017 Insolvenz | Fortbestand, Finanzierung, Bilanzqualität, Rechtliches | Hohes Risiko | Hohes | ✅ erkannt |
+| euromicron | Netzwerktechnik | GB 2018 | 2020 Insolvenz | Fortbestand, Finanzierung | Hohes Risiko | Hohes | ✅ erkannt |
+| Mynaric | Laserkommunikation | GB 2023 | 2025 Sanierung nach StaRUG | Fortbestand, Finanzierung | Hohes Risiko | Hohes | ✅ erkannt |
+| BigBear.ai | KI/Software | 10-K 2023 | 2025 Korrektur genau dieses Abschlusses | Fortbestand, Finanzierung, Abhängigkeiten | Hohes Risiko | Hohes | ✅ erkannt |
+| Praktiker | Baumärkte | GB 2012 | 2013 Insolvenz | Fortbestand, Finanzierung | Hohes Risiko | Hohes | ✅ erkannt (Runde 4) |
+| Loewe | Unterhaltungselektronik | GB 2012 | 2013 Schutzschirm, dann Insolvenz | Fortbestand, Finanzierung | Hohes Risiko | Hohes | ✅ erkannt (Runde 4) |
+| Centrosolar | Solar | GB 2012 | 2013 Schutzschirmverfahren | Fortbestand, Finanzierung, Bilanzqualität | Hohes Risiko | Hohes | ✅ erkannt (Runde 4) |
+| Vapiano | Systemgastronomie | GB 2018 | 2020 Insolvenz | Fortbestand, Finanzierung | Hohes Risiko | Erhöhtes | ✅ erkannt (Runde 4, erst durch v2) |
+| PAION | Pharma | GB 2021 | 2023 Insolvenz | Fortbestand, Finanzierung | Hohes Risiko | Erhöhtes | ✅ erkannt (Runde 4, erst durch v2) |
+| Gigaset | Telekom-Hardware | GB 2022 | 2023 Insolvenz | Finanzierung | Erhöhtes Risiko | Erhöhtes | 🟡 teilweise |
+| Adler Group | Immobilien | GB 2020 | 2021 Leerverkäufer-Vorwürfe, 2022 Testat verweigert | Finanzierung | Erhöhtes Risiko | Erhöhtes | 🟡 teilweise |
+| Gerresheimer | Pharma-Verpackung | GB 2024 | 2025/26 Bilanzierungskrise, Going-Concern-Hinweis | Finanzierung | Erhöhtes Risiko | Erhöhtes | 🟡 teilweise |
+| BayWa | Agrarhandel/Energie | GB 2023 | 2024 Sanierungsfall, Restrukturierung | Finanzierung | Erhöhtes Risiko | Erhöhtes | 🟡 teilweise |
+| IVG | Immobilien | GB 2012 | 2013 Schutzschirmverfahren | Finanzierung | Erhöhtes Risiko | Erhöhtes | 🟡 teilweise (Runde 4) |
+| Q-Cells | Solar | GB 2010 | 2012 Insolvenz | Bilanzqualität | Erhöhtes Risiko | Erhöhtes | 🟡 teilweise (Runde 4, Signal ohne Bezug zur Krise) |
+| Senvion | Windkraft | GB 2017 | 2019 Insolvenz | keine (3× gelb) | Erhöhtes Risiko | Kein Hinweis | 🟡 teilweise (erst durch v2, in-sample) |
+| Nanogate | Oberflächentechnik | GB 2018 | 2020 Schutzschirmverfahren, Insolvenz | keine (2× gelb) | Kein Hinweis | Kein Hinweis | ❌ verfehlt |
+| GRENKE | Leasing (Finanzdienstleister) | GB 2019 | 2020 Leerverkäufer-Vorwürfe, BaFin-Sonderprüfung | keine | Kein Hinweis | Kein Hinweis | ❌ verfehlt |
+| GESCO | Industrie-Holding | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm |
+| Nemetschek | Software | GB 2024 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm |
+| Jungheinrich | Intralogistik | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm |
+| Bertrandt | Engineering-Dienstleister | GB 2022/23 | – (Vergleichsunternehmen) | Abhängigkeiten | Erhöhtes Risiko | Erhöhtes | ⚠️ kein Fehlalarm nach Definition, aber ein roter Bereich |
+| Rational | Großküchentechnik | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm |
+| Bechtle | IT-Dienstleister | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm |
+| Fuchs | Schmierstoffe | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm |
+| Steico | Baustoffe (Holzfaser) | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm |
+| Stabilus | Industriekomponenten | GB 2022/23 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm (Runde 4) |
+| ATOSS | Software | GB 2023 | – (Vergleichsunternehmen) | keine | Kein Hinweis | Kein Hinweis | ✅ kein Fehlalarm (Runde 4) |
+
+„v1“ zeigt das Gesamturteil nach der ersten, vorab festgelegten Regelfassung auf denselben Fakten.
 
 **Kennzahlen**
 
-| | Wert |
-|---|---|
-| Krisenfälle mit mindestens einem roten Bereich im Vorjahresbericht (= „erkannt“ oder „teilweise“ nach der vorab festgelegten Definition) | **10 von 13** |
-| davon mit Gesamturteil „Hohes Risiko“ (2+ rote Bereiche) | **6 von 13** |
-| Vergleichsunternehmen mit „Hohes Risiko“ (vorab festgelegte Fehlalarm-Definition) | **0 von 9** |
-| Vergleichsunternehmen mit mindestens einem roten Bereich (strengere Lesart) | 1 von 9 (Bertrandt) |
-| Stichwort-Baseline ohne Bewertung: Berichte mit rotem Bereich | 22 von 22 (trennt nicht) |
+| | Regelwerk v1 | Regelwerk v2 |
+|---|---|---|
+| Krisenfälle mindestens „Erhöhtes Risiko“ (= „erkannt“ oder „teilweise“) | 17 von 20 | **18 von 20** |
+| davon „Hohes Risiko“ (2+ rote Bereiche) | 9 von 20 | **11 von 20** |
+| Vergleichsunternehmen mit „Hohes Risiko“ (Fehlalarm-Definition) | 0 von 10 | **0 von 10** |
+| Vergleichsunternehmen mit „Erhöhtes Risiko“ (strengere Lesart) | 1 von 10 | 1 von 10 (Bertrandt) |
+| Stichwort-Baseline ohne Bewertung: Berichte mit rotem Bereich | 30 von 30 (trennt nicht) | |
 
-Nur Runde 3 (10 neue Berichte, direkt mit dem Regelwerk): 3 von 5 Krisenfällen „Hohes Risiko“, 2 verfehlt;
-0 von 5 Vergleichsunternehmen mit einem roten Bereich.
+**Belastbar ist vor allem Runde 4**, denn nur dort standen die Regeln (v2) fest, bevor die Berichte gelesen wurden:
+5 von 7 Krisenfällen „Hohes Risiko“, 2 „Erhöhtes Risiko“, keiner verfehlt; beide Vergleichsunternehmen ohne roten
+Bereich. Mit v1 wären es dort 3 von 7 „Hohes Risiko“ gewesen (Vapiano und PAION wurden erst durch die neue Regel
+„Jahresverlust über 50 % des Eigenkapitals“ zu „Hohes Risiko“). Die Verbesserung bei Senvion (v1 verfehlt, v2 teilweise)
+ist dagegen **in-sample**: v2 entstand in Kenntnis dieses Falls.
 
 **Kurz:**
-- Das Frühsignal kam bei allen 10 Treffern aus der **Finanzierung**: Covenant-Brüche und Waiver (VARTA, Gigaset,
-  Adler, SolarWorld), Kreditfälligkeiten in unter 24 Monaten ohne gesicherte Anschlussfinanzierung (LEONI,
-  Gerresheimer, euromicron), Schulden bei negativem EBITDA (BigBear.ai, SolarWorld, Mynaric), Verschuldungsgrad
-  über 4x (VARTA, LEONI, Adler, BayWa, euromicron).
-- Bei VARTA, LEONI, SolarWorld und Mynaric stand bereits ein Hinweis des Abschlussprüfers auf eine wesentliche
-  Unsicherheit zur Fortführung im Bericht. „Vorab“ heißt dort: 1 bis 1,5 Jahre vor Insolvenz oder StaRUG-Verfahren.
-- **Was das Tool nicht gesehen hat:** Bei Adler, BigBear.ai, Gerresheimer und GRENKE war der spätere Auslöser
-  ein Bilanzierungs- oder Governance-Thema. Davon stand im Vorjahresbericht nichts Belegbares; Bilanzqualität
-  war dort höchstens gelb. GRENKE ist komplett verfehlt: Als Leasinggesellschaft greifen die Verschuldungsregeln
-  nicht, und das später kritisierte Franchisemodell fällt unter keine der vorab festgelegten Regeln.
-- **Nanogate und Senvion** (Runde 3) sind verfehlt, obwohl die Krise nur ein bis zwei Jahre später kam. Beide
-  Berichte zeigen die Schwächen nur gelb: Nanogate hatte einen Verschuldungsgrad von 3,8x (Schwelle für Rot: 4,0x)
-  und einen Kunden mit rund 12 % des Umsatzes; Senvion hatte 2017 gerade refinanziert (Anleihe bis 2022), aber
-  Reorganisationskosten von rund 36 % des bereinigten EBITDA. Die Regeln erkennen eine Krise, die sich in der
-  Bilanz schon zeigt, nicht eine, die erst danach operativ entsteht.
-- **Bertrandt** (gesund) hat einen roten Bereich: Die zwei größten Kunden stehen für rund 54 % des Umsatzes, der
-  größte allein für rund 38 % (S. 72 und 98). Das ist ein echtes Klumpenrisiko, das ein Käufer prüfen würde, obwohl
-  der Bericht selbst schreibt, Abhängigkeitsverhältnisse bestünden nicht. Nach der vorab festgelegten Definition
-  (Fehlalarm = „Hohes Risiko“) ist es kein Fehlalarm, es zeigt aber: Ein roter Bereich allein ist noch kein Krisensignal.
-- Die fünf neuen Vergleichsunternehmen haben keinen roten Bereich. Gelb entstand nur durch große Key Audit Matters
-  zum Firmenwert (Bechtle 19 %, Stabilus 28 % der Bilanzsumme) und bei Stabilus durch einen Kunden mit rund 10 %.
+- Das Frühsignal kam fast immer aus **Finanzierung** und **Fortbestand**: Covenant-Brüche (VARTA, Gigaset, Adler,
+  SolarWorld, Loewe, Vapiano), Fälligkeiten ohne gesicherte Anschlussfinanzierung (LEONI, Gerresheimer, euromicron,
+  IVG, Loewe), Schulden bei negativem EBITDA (BigBear.ai, SolarWorld, Mynaric, Praktiker, Centrosolar, Vapiano, PAION),
+  Verluste, die das Eigenkapital aufzehren (Praktiker, Loewe, Centrosolar, Vapiano, PAION), negatives Eigenkapital
+  (Mynaric, BigBear.ai).
+- In sieben Fällen stand bereits ein Hinweis des Abschlussprüfers zur Fortführung oder Bestandsgefährdung im Bericht
+  (VARTA, LEONI, SolarWorld, Mynaric, Praktiker, Loewe, Centrosolar).
+- **Was das Tool nicht gesehen hat:** Bei Adler, BigBear.ai, Gerresheimer und GRENKE war der spätere Auslöser ein
+  Bilanzierungs- oder Governance-Thema, das im Vorjahresbericht nicht belegbar war. GRENKE bleibt komplett verfehlt.
+  **Nanogate** bleibt verfehlt (Verschuldungsgrad 3,8x knapp unter der Schwelle, zwei gelbe Bereiche).
+- **Q-Cells** zählt nur formal als „teilweise“: Rot war die Bilanzqualität wegen einer Fehlerkorrektur nach
+  DPR-Prüfung, nicht der spätere Grund der Insolvenz (Preisverfall, Rückzahlung der Wandelanleihe 2012).
+- **Bertrandt** (gesund) hat einen roten Bereich: Die zwei größten Kunden stehen für rund 54 % des Umsatzes. Das ist
+  ein echtes Klumpenrisiko, aber kein Krisensignal.
+- Bei den Vergleichsunternehmen entstand Gelb fast nur durch große Key Audit Matters zum Firmenwert oder zu
+  Leasingforderungen (ab 15 % der Bilanzsumme). Die neuen v2-Kennzahlen lösten bei keinem gesunden Unternehmen aus.
 
-## Neubewertung mit Regelwerk im Code
+## Was sich mit Regelwerk v2 geändert hat
+Nach Runde 3 wurden die Fehltreffer analysiert. Daraus entstanden vier zusätzliche Kennzahlen, eine Häufungsregel
+und eine strengere Belegprüfung ([bewertungsregeln.md](bewertungsregeln.md), Abschnitt „Regelwerk Version 2“):
+
+| Neu in v2 | Wirkung im Backtest |
+|---|---|
+| Eigenkapital negativ → Fortbestand rot | BigBear.ai 2023 und Mynaric (beide ohnehin „Hohes Risiko“) |
+| Jahresverlust > 50 % des Eigenkapitals → rot, 25–50 % → gelb | Praktiker, Loewe, Centrosolar, Vapiano, PAION rot; VARTA und Senvion gelb |
+| Eigenkapitalquote < 15 % → gelb (nicht für Finanzdienstleister) | u. a. Gigaset, LEONI, BayWa, Senvion, Praktiker, Centrosolar, Vapiano |
+| Operativer Cashflow negativ → gelb | u. a. BigBear.ai, Mynaric, Senvion, SolarWorld, Loewe, PAION |
+| Drei oder mehr gelbe Bereiche → „Erhöhtes Risiko“ | Senvion (vorher verfehlt) |
+| Strengere Belegprüfung (Zitat ≥ 15 Zeichen, Zahl im Zitat oder erklärte Rechnung) | Keine Ampel geändert; bei Nanogate zählt „rund zwölf Prozent“ erst, nachdem ausgeschriebene Zahlen erlaubt wurden (vor Runde 4) |
+
+## Erste Umstellung auf das Regelwerk im Code (nach Runde 2)
 In der ersten Fassung hat das Sprachmodell die Ampel selbst vergeben; die Regeln standen nur als Text in der Anfrage.
 Jetzt zieht das Modell je Prüfbereich nur noch **Fakten** heraus (z. B. „Covenant-Bruch: ja“, „größter Kunde: 38 %“),
 jeweils mit Seite und wörtlichem Zitat. Der Code prüft jedes Zitat auf der genannten Seite und wendet dann die
@@ -106,7 +127,7 @@ Prüferhinweis), Gerresheimer 2025 weiter 4 (Abhängigkeiten grün statt gelb, w
 Nemetschek 2025 weiter ohne Rot (Bilanzqualität gelb wegen eines großen Goodwill-Key-Audit-Matters).
 
 ## Vergleich: reine Stichwortsuche ohne Bewertung (Demo-Modus)
-Die Stichwort-Baseline markierte bei **allen 22** Berichten mehrere Bereiche rot, auch bei allen neun gesunden
+Die Stichwort-Baseline markierte bei **allen 30** Berichten mehrere Bereiche rot, auch bei allen zehn gesunden
 Unternehmen. Sie trennt also gar nicht. Der Mehrwert entsteht erst durch die Bewertung der Fundstellen nach festen
 Regeln und die Belegpflicht. Alle Ampeln: [ampeln_ki_und_baseline.csv](ampeln_ki_und_baseline.csv)
 (Spalte `Modus`: `ki` = Bewertung, `demo` = Stichwort-Baseline).
@@ -139,8 +160,22 @@ In Runde 3 kamen diese Auslegungen dazu (die Regeln selbst blieben unverändert)
 9. **Kundenanteil „rund 10 %“** (Stabilus) zählt als 10–20 % und damit gelb; „mehr als 10 %“ ohne genaue Zahl
    (euromicron) zählt nicht, weil die Regel eine Zahl braucht.
 
+In Runde 4 kamen diese Auslegungen dazu (Regeln unverändert):
+
+10. **Prüferhinweis im alten Format** bei Praktiker, Loewe und Centrosolar (GB 2012), wie bei SolarWorld (Nr. 6).
+11. **IVG:** Der Vorstand schreibt, eine Bestandsgefährdung *könnte* sich ergeben, falls Verkäufe oder Prolongationen
+    nicht gelingen. Das wurde als „Bestandsgefährdung möglich“ (gelb) gewertet, nicht als „an Bedingungen geknüpft“ (rot).
+    Mit der strengeren Lesart wie bei euromicron (Nr. 7) wäre IVG „Hohes Risiko“. Die vorsichtige Lesart zählt.
+12. **PAION:** Das EBITDA wird nicht berichtet; es ist aus dem EBIT (−22,1 Mio. €) und geringen Abschreibungen klar
+    negativ. Die Nettoverschuldung (rund 13 Mio. €) wurde aus EIB-Darlehen, Finanzschulden und Kasse berechnet.
+13. **Centrosolar:** Der Geschäftswert sank von 49,4 auf 13,0 Mio. €; laut Bericht vor allem durch Abschreibungen.
+    Schon ein Viertel davon läge über der Schwelle (10 % des Eigenkapitals).
+14. **Vapiano:** Die Fortführungsannahme stützt sich auf neue Vereinbarungen mit Banken und Aktionären. Das wurde
+    nicht zusätzlich als „an Bedingungen geknüpft“ gewertet (ohne Einfluss, der Verlust allein ergibt Rot).
+15. **Stabilus GJ 2022/23** liegt im Archiv nur auf Englisch vor; ausgewertet wurde die englische Fassung.
+
 ## Grenzen
-- **Kleine Stichprobe** (22 Berichte, 13 Krisenfälle, 9 Vergleichsunternehmen). Das ist ein Plausibilitätstest,
+- **Kleine Stichprobe** (30 Berichte, 20 Krisenfälle, 10 Vergleichsunternehmen). Das ist ein Plausibilitätstest,
   kein statistischer Beweis.
 - **Rückschaufehler:** Das Sprachmodell, das die Fakten herauszieht, kennt die Fälle. Seit der Neubewertung vergibt
   es keine Ampeln mehr, sondern beantwortet feste Faktenfragen mit Zitat; Regeln, Platzhalter statt Firmennamen und
@@ -152,8 +187,11 @@ In Runde 3 kamen diese Auslegungen dazu (die Regeln selbst blieben unverändert)
   belastbare Fehlalarmquote bräuchte es deutlich mehr gesunde Unternehmen.
 - **Kurzer Beobachtungszeitraum bei Vergleichsfirmen:** Die meisten Vergleichsberichte sind von 2023/24. „Gesund“
   heißt nur: bis heute keine Krise bekannt.
-- **Stabilus:** Geplant war der Bericht 2022/23, geladen und ausgewertet wurde der Bericht 2023/24
-  (Geschäftsjahr bis 30.09.2024). Er bleibt als Vergleichsunternehmen in der Stichprobe.
+- **In-sample vs. out-of-sample:** Regelwerk v2 entstand in Kenntnis der ersten 21 Fälle; nur Runde 4 (9 Berichte)
+  testet v2 sauber. Die v1-Spalte zeigt, wie die Regeln vor der Änderung entschieden hätten.
+- **Längerer Abstand bei Q-Cells und PAION:** Zwischen Bericht und Insolvenz liegen gut 15 bzw. 22 Monate.
+- **Stabilus:** In Runde 3 wurde versehentlich der Bericht 2023/24 statt 2022/23 ausgewertet. In Runde 4 wurde
+  er durch den richtigen Bericht 2022/23 ersetzt; das Ergebnis ist gleich (kein roter Bereich).
 - **Verfügbarkeit:** Der Wirecard-Bericht 2018 war für Runde 2 vorgesehen, ist aber nicht mehr frei abrufbar;
   stattdessen wurde LEONI 2021 aufgenommen.
 - Die Geschäftsberichte selbst und die Anfragen mit Seitenauszügen sind aus urheberrechtlichen Gründen nicht im

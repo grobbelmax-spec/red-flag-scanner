@@ -1,0 +1,38 @@
+{
+ "begruendung": "Kein Kunde steht für 10 % oder mehr des Umsatzes.",
+ "funde": [
+  {
+   "beschreibung": "Kein Kunde mit 10 % oder mehr des Umsatzes",
+   "seite": 206,
+   "zitat": "no single customer accounted for a proportion of 10 percent or more of total revenues",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

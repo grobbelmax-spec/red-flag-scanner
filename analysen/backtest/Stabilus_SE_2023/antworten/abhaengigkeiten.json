@@ -1,0 +1,33 @@
+{
+ "begruendung": "Breite Kundenbasis in Automotive und Industrie; keine Kundenkonzentration als wesentliches Risiko genannt.",
+ "funde": [],
+ "fragen_management": [
+  "Wie hoch ist der Umsatzanteil der größten Automobilhersteller?"
+ ],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

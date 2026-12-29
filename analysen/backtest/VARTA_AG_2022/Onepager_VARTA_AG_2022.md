@@ -14,10 +14,11 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 
 ## Fortbestand (Going Concern)
 
-*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🔴 Bestandsgefährdung eingetreten oder an Bedingungen geknüpft
+*Ampel nach Regelwerk:* 🔴 Prüfer oder Management: wesentliche Unsicherheit zur Fortführung; 🔴 Bestandsgefährdung eingetreten oder an Bedingungen geknüpft; 🟡 Jahresverlust 25–50 % des Eigenkapitals
 
 - *pruefer hinweis unsicherheit:* ja, S. 187: „Wesentliche Unsicherheit im Zusammenhang mit der Fortführung der Unternehmenstätigkeit“
 - *bestandsgefaehrdung akut:* ja (Sanierungsvereinbarung), S. 64: „auf den Abschluss einer Sanierungsvereinbarung mit den finanzierenden Banken“
+- *verlust prozent eigenkapital:* 37,6 (Konzernergebnis −200,4 Mio. € (S. 5) geteilt durch Eigenkapital zu Jahresbeginn 532,5 Mio. € = 37,6 %), S. 52: „Das Eigenkapital ist von 532,5 Mio. € zum 31. Dezember 2021 auf 239,5 Mio. €“
 
 - **[hoch]** Prüfer: wesentliche Unsicherheit zur Fortführung (S. 187): „Wesentliche Unsicherheit im Zusammenhang mit der Fortführung der Unternehmenstätigkeit“
 - **[hoch]** Bestandsgefährdendes Risiko im Sinne des HGB (S. 187): „die ein bestandsgefährdendes Risiko im Sinne des § 322 Abs. 2 Satz 3 HGB darstellt“
@@ -32,6 +33,7 @@ Outside-in-Screening auf Basis des Geschäftsberichts, ersetzt keine Due Diligen
 *Ampel nach Regelwerk:* 🔴 Covenant-Bruch, Waiver oder Covenant-Aussetzung; 🔴 Verschuldungsgrad über 4,0x
 
 - *covenant ereignis:* ja (Waiver), S. 115: „Die Darlehensgeber haben diesem Zweiten Waiverantrag mehrheitlich zugestimmt“
+- *eigenkapitalquote:* 19,0, S. 52: „Die Eigenkapitalquote lag zum Stichtag bei 19,0 %“
 
 - **[hoch]** Waiver wegen Verstoß gegen Finanzkennzahlen (S. 115): „Die Darlehensgeber haben diesem Zweiten Waiverantrag mehrheitlich zugestimmt“
 - **[hoch]** Covenants nicht mehr erreichbar (S. 122): „da die vereinbarten Covenants nicht mehr zu erreichen waren“

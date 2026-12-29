@@ -1,0 +1,58 @@
+{
+ "begruendung": "Der Vorstand nennt eine mögliche Bestandsgefährdung: Für die Tilgungen 2013/14 sind Verkäufe von Immobilien und Kavernen nötig, bei den Bankkrediten geht er von Prolongationen aus. Gelingt das nicht, könnte der Bestand gefährdet sein. Kein Hinweis des Prüfers.",
+ "funde": [
+  {
+   "beschreibung": "Bestandsgefährdung möglich, falls Verkäufe nicht gelingen",
+   "seite": 105,
+   "zitat": "Sollte dieses nicht im geplanten Umfang gelingen, könnte sich eine Bestandsgefährdung für die Gesellschaft ergeben",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche Verkäufe sind für die Tilgungen 2013/14 schon vertraglich gesichert?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": true,
+   "seite": 105,
+   "zitat": "Sollte dieses nicht im geplanten Umfang gelingen, könnte sich eine Bestandsgefährdung für die Gesellschaft ergeben",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": true,
+   "seite": 105,
+   "zitat": "Bei den Bankenfinanzierungen geht die Gesellschaft von einer Prolongation der Kredite oder Anschlussfinanzie",
+   "anmerkung": "Fortbestand hängt an geplanten Prolongationen und Verkäufen"
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

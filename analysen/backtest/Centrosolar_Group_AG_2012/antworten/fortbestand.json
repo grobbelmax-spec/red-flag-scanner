@@ -1,0 +1,64 @@
+{
+ "begruendung": "Der Prüfer weist darauf hin, dass der Bestand der Gruppe durch Risiken bedroht ist. Der Vorstand spricht von einer bestandsgefährdenden Unternehmenssituation und hält den Fortbestand nur für überwiegend wahrscheinlich, abhängig vom Restrukturierungsprogramm. Der Konzernverlust von 72,0 Mio. € zehrt das Eigenkapital (79,2 Mio. € zu Jahresbeginn) fast ganz auf.",
+ "funde": [
+  {
+   "beschreibung": "Prüfer: Bestand der Gruppe durch Risiken bedroht",
+   "seite": 132,
+   "zitat": "Ohne diese Beurteilung einzuschränken, weisen wir darauf hin, dass der Bestand der Unternehmensgruppe",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Bestandsgefährdende Unternehmenssituation, Restrukturierungsprogramm",
+   "seite": 46,
+   "zitat": "der dadurch verursachten bestandsgefährdenden Unternehmenssituation",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche Sanierungsbeiträge der Anleihegläubiger und Banken sind schon verbindlich?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": true,
+   "seite": 132,
+   "zitat": "Ohne diese Beurteilung einzuschränken, weisen wir darauf hin, dass der Bestand der Unternehmensgruppe",
+   "anmerkung": "Hinweis auf Bestandsgefährdung im Bestätigungsvermerk (Form vor ISA 570 n. F.)"
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": true,
+   "seite": 46,
+   "zitat": "der dadurch verursachten bestandsgefährdenden Unternehmenssituation",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": true,
+   "seite": 132,
+   "zitat": "ein Verfehlen der dem Restrukturierungsprogramm zugrunde gelegten Unternehmensplanung",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": 90.9,
+   "seite": 119,
+   "zitat": "Konzernjahresüberschuss/ -fehlbetrag [in TEUR] -71.965 -16.813",
+   "anmerkung": "72,0 Mio. € Verlust geteilt durch Eigenkapital zu Jahresbeginn 79,2 Mio. € (S. 2) = 90,9 %"
+  }
+ }
+}

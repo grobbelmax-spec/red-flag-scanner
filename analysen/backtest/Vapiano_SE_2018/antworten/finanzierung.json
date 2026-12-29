@@ -1,0 +1,76 @@
+{
+ "begruendung": "Die Financial Covenants wurden nicht eingehalten; die in Anspruch genommene Kreditlinie von 66 Mio. € ist deshalb kurzfristig ausgewiesen. Nettoverschuldung 173,7 Mio. € beim 6,6-Fachen des bereinigten EBITDA; das berichtete EBITDA ist negativ. Eigenkapitalquote 13,3 %.",
+ "funde": [
+  {
+   "beschreibung": "Covenants nicht eingehalten, Kreditlinie kurzfristig",
+   "seite": 49,
+   "zitat": "aufgrund der Nichteinhaltung der Financial Covenants der aus der Revolving Credit Facility",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Nettoverschuldung 6,6-faches bereinigtes EBITDA",
+   "seite": 2,
+   "zitat": "Nettoverschuldung/bereinigtes EBITDA (in Jahren) 6,6 3,0",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Wie lange laufen die Stillhaltezusagen der Banken?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": true,
+   "seite": 49,
+   "zitat": "aufgrund der Nichteinhaltung der Financial Covenants der aus der Revolving Credit Facility",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": 6.6,
+   "seite": 2,
+   "zitat": "Nettoverschuldung/bereinigtes EBITDA (in Jahren) 6,6 3,0",
+   "anmerkung": "auf bereinigtes EBITDA; berichtetes EBITDA negativ"
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": true,
+   "seite": 2,
+   "zitat": "Berichtetes EBITDA -5,4 15,8",
+   "anmerkung": "berichtetes EBITDA −5,4 Mio. €, Nettoverschuldung 173,7 Mio. €"
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 13.3,
+   "seite": 49,
+   "zitat": "Entsprechend hat sich die Eigenkapitalquote auf 13,3 % (Vorjahr: 37,4 %) reduziert",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

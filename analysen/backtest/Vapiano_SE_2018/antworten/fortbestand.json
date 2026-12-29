@@ -1,0 +1,58 @@
+{
+ "begruendung": "Der berichtete Periodenverlust von 101,0 Mio. € zehrt rund 77 % des Eigenkapitals zu Jahresbeginn (131,1 Mio. €) auf. Die Fortführungsannahme stützt der Vorstand ausdrücklich auf neue Vereinbarungen mit Banken und Aktionären (Gesellschafterdarlehen, Öffnung der Kreditlinie). Kein Fortführungshinweis des Prüfers.",
+ "funde": [
+  {
+   "beschreibung": "Fortführungsannahme stützt sich auf neue Finanzierungsvereinbarungen",
+   "seite": 92,
+   "zitat": "Unter Berücksichtigung dieser Vereinbarungen erfolgte die Aufstellung des Konzernabschlusses",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Bedingungen enthalten die Vereinbarungen mit den Banken, und bis wann gelten sie?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": 77.0,
+   "seite": 2,
+   "zitat": "Berichtetes Periodenergebnis -101,0 -29,6",
+   "anmerkung": "101,0 Mio. € Verlust geteilt durch Eigenkapital zu Jahresbeginn 131,1 Mio. € (S. 2) = 77,0 %"
+  }
+ }
+}

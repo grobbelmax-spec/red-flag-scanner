@@ -1,0 +1,76 @@
+{
+ "begruendung": "2013 und 2014 stehen erhebliche Refinanzierungen und Tilgungen an; die Prolongationen sind nicht gesichert, sondern geplant. Die Tilgung soll aus Verkäufen kommen. Finanzschulden 4,3 Mrd. € bei einer Bilanzsumme von 6,1 Mrd. €.",
+ "funde": [
+  {
+   "beschreibung": "Erhebliche Refinanzierungen 2013/14 nicht gesichert",
+   "seite": 105,
+   "zitat": "die aus den erheblichen Refinanzierungen und Tilgungen resultieren können, die in den Jahren 2013 und 2014 anstehen",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Tilgung hängt an Verkäufen von Immobilien und Kavernen",
+   "seite": 105,
+   "zitat": "die Veräußerung von Immobilien, Kavernen und ande",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Welche Kredite werden 2013/14 fällig, und wie weit sind die Gespräche zur Prolongation?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": true,
+   "seite": 105,
+   "zitat": "die aus den erheblichen Refinanzierungen und Tilgungen resultieren können, die in den Jahren 2013 und 2014 anstehen",
+   "anmerkung": "Prolongation wird nur angenommen, nicht als gesichert berichtet"
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": true,
+   "seite": 105,
+   "zitat": "Für die Erbringung der Tilgungsleistungen wird voraussichtlich wie in der Vergangenheit die Veräußerung von Immobilien",
+   "anmerkung": "Tilgung aus Verkäufen von Vermögenswerten"
+  },
+  "eigenkapitalquote": {
+   "wert": 20.8,
+   "seite": 91,
+   "zitat": "Eigenkapitalquote in % 20,8 20,1",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

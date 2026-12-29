@@ -1,0 +1,38 @@
+{
+ "begruendung": "Keine Kundenkonzentration: Der größte Kunde steht für 2,2 % des Umsatzes.",
+ "funde": [
+  {
+   "beschreibung": "Größter Kunde 2,2 % des Umsatzes",
+   "seite": 94,
+   "zitat": "Der größte Kunde im Konzern hat einen Umsatzanteil von 2,2 %",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [],
+ "fakten": {
+  "groesster_kunde_prozent": {
+   "wert": 2.2,
+   "seite": 94,
+   "zitat": "Der größte Kunde im Konzern hat einen Umsatzanteil von 2,2 %",
+   "anmerkung": ""
+  },
+  "top_kunden_prozent": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "wegfall_hauptkunde": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "konzentration_wesentliches_risiko": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

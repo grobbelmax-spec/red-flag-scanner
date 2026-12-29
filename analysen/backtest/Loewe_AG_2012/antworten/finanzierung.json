@@ -1,0 +1,76 @@
+{
+ "begruendung": "Die Covenants des Konsortialkredits wurden im zweiten Halbjahr 2012 gebrochen; seitdem läuft eine Brückenfinanzierung, die Anschlussfinanzierung ist nur bis 31.03.2014 vereinbart. Der operative Cashflow ist mit −13,5 Mio. € negativ, die Eigenkapitalquote fiel auf 15,3 %.",
+ "funde": [
+  {
+   "beschreibung": "Covenants gebrochen, Brückenfinanzierung",
+   "seite": 38,
+   "zitat": "konnten die im Konsortialkreditvertrag vereinbarten Covenants nicht eingehalten werden",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Anschlussfinanzierung nur bis 31.03.2014",
+   "seite": 113,
+   "zitat": "der bis zum 31. März 2014 vereinbarten Anschlussfinanzierung",
+   "schwere": "hoch"
+  }
+ ],
+ "fragen_management": [
+  "Welche Auflagen enthält die Brückenfinanzierung, und wie sieht die Finanzierung nach März 2014 aus?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": true,
+   "seite": 38,
+   "zitat": "konnten die im Konsortialkreditvertrag vereinbarten Covenants nicht eingehalten werden",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": true,
+   "seite": 113,
+   "zitat": "Risiken im Zusammenhang mit der bis zum 31. März 2014 vereinbarten Anschlussfinanzierung",
+   "anmerkung": "Finanzierung nur bis 31.03.2014 gesichert"
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 15.3,
+   "seite": 37,
+   "zitat": "Die Eigenkapitalquote reduzierte sich von 35,6 % auf 15,3 %",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": true,
+   "seite": 60,
+   "zitat": "Cashflow aus laufender Geschäftstätigkeit – 13.529 35.807",
+   "anmerkung": "−13,5 Mio. €"
+  }
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "begruendung": "Laut Vorstand ergaben sich im Berichtszeitraum keine bestandsgefährdenden Risiken. 2010 positives Ergebnis aus fortzuführenden Geschäftsbereichen (90,9 Mio. €) und Liquidität von 473,9 Mio. €.",
+ "funde": [
+  {
+   "beschreibung": "Keine bestandsgefährdenden Risiken laut Vorstand",
+   "seite": 103,
+   "zitat": "Weder aus den Einzelrisiken noch aus der Gesamtrisikoposition des Konzerns ergaben sich im Berichtszeitraum bestandsgefährdende Risiken",
+   "schwere": "niedrig"
+  }
+ ],
+ "fragen_management": [
+  "Wie entwickeln sich Preise und Margen, falls der Modulpreisverfall anhält?"
+ ],
+ "fakten": {
+  "pruefer_hinweis_unsicherheit": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_akut": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "bestandsgefaehrdung_moeglich": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "fortfuehrung_an_planannahmen": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "liquiditaet_unter_12_monaten": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "eigenkapital_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verlust_prozent_eigenkapital": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  }
+ }
+}

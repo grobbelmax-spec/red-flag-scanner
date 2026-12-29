@@ -60,6 +60,18 @@
    "seite": null,
    "zitat": "",
    "anmerkung": ""
+  },
+  "eigenkapitalquote": {
+   "wert": 12.7,
+   "seite": 30,
+   "zitat": "Equity ratio in % 12.7 15.9",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": true,
+   "seite": 31,
+   "zitat": "the Group reports a cash flow from operating activities of EUR –91.2 m",
+   "anmerkung": ""
   }
  }
 }

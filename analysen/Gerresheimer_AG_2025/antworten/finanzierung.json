@@ -79,6 +79,18 @@
    "seite": 65,
    "zitat": "Zudem basiert diese auf dem erfolgreichen Abschluss des Verkaufs der US-Tochter Centor, um den erwarteten Mittelzufluss im Rahmen der geplanten Restrukturierung der Finanzierung nutzen zu können",
    "anmerkung": "Verkauf der US-Tochter Centor"
+  },
+  "eigenkapitalquote": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
   }
  }
 }

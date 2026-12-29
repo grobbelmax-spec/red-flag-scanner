@@ -1,0 +1,76 @@
+{
+ "begruendung": "Das EBITDA ist mit −47,3 Mio. € negativ bei einer Nettoverschuldung von 491,0 Mio. €. Die Eigenkapitalquote liegt bei 9,2 %, der operative Cashflow bei −114,7 Mio. €. Covenants sind an Fortschritte der Restrukturierung geknüpft; ein Teil der Kreditlinie hängt an der Kapitalerhöhung 2013.",
+ "funde": [
+  {
+   "beschreibung": "Negatives EBITDA bei Nettoverschuldung von 491 Mio. €",
+   "seite": 21,
+   "zitat": "Ende 2012 machte die Nettoverschuldung 491,0 Millionen Euro aus",
+   "schwere": "hoch"
+  },
+  {
+   "beschreibung": "Covenants an Restrukturierungsfortschritte geknüpft",
+   "seite": 42,
+   "zitat": "Kann die Praktiker AG diese Bedingungen nicht erfüllen, besteht das Risiko, dass Darlehen vorzeitig zurückgezahlt werden müssen",
+   "schwere": "mittel"
+  }
+ ],
+ "fragen_management": [
+  "Wie groß ist der Abstand zu den Covenants, insbesondere zur Mindestliquidität?"
+ ],
+ "fakten": {
+  "covenant_ereignis": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "faelligkeit_ohne_refinanzierung": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "verschuldungsgrad": {
+   "wert": null,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "negatives_ebitda_mit_nettoverschuldung": {
+   "wert": true,
+   "seite": 103,
+   "zitat": "ergebnis vor finanzergebnis, ertragsteuern und abschreibungen (ebitda) – 55.478 5.128 8.388 – 41.962 – 5.382 0 – 47.344",
+   "anmerkung": "Konzern-EBITDA 2012 −47,3 Mio. €, Nettoverschuldung 491,0 Mio. € (S. 21)"
+  },
+  "finanzdienstleister": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "covenant_spielraum_knapp": {
+   "wert": false,
+   "seite": null,
+   "zitat": "",
+   "anmerkung": ""
+  },
+  "abhaengig_von_kapitalmassnahmen": {
+   "wert": true,
+   "seite": 10,
+   "zitat": "nach erfolgreicher Kapitalerhöhung 2013 zusätzlich 20,0 Millionen Euro bereitzustellen",
+   "anmerkung": "Teil der Finanzierung hängt an einer weiteren Kapitalerhöhung"
+  },
+  "eigenkapitalquote": {
+   "wert": 9.2,
+   "seite": 21,
+   "zitat": "Das entspricht einer Eigenkapitalquote von 9,2 Prozent",
+   "anmerkung": ""
+  },
+  "operativer_cashflow_negativ": {
+   "wert": true,
+   "seite": 56,
+   "zitat": "Cashflow aus laufender Geschäftstätigkeit 32a/101 – 114.665 – 79.196",
+   "anmerkung": "−114,7 Mio. €"
+  }
+ }
+}
