@@ -36,7 +36,7 @@ belegt ist. Was nicht im Bericht steht, zählt nicht.
 Die Tabelle oben ist Version 1 und bleibt als vorab festgelegte Fassung stehen. Nach Runde 3 wurden die
 Fehltreffer analysiert (Nanogate, Senvion, GRENKE verfehlt; mehrere Fälle nur „teilweise“). Daraus entstanden
 diese Ergänzungen. **Sie sind also in Kenntnis der bisherigen 22 Fälle entstanden** und werden vor der Analyse der
-8 Berichte aus Runde 4 committet. Belastbar ist die Wirkung von Version 2 nur für Runde 4.
+9 frischen Berichte aus Runde 4 committet. Belastbar ist die Wirkung von Version 2 nur für Runde 4.
 
 | Bereich | Neu: Rot | Neu: Gelb |
 |---|---|---|
@@ -47,7 +47,14 @@ diese Ergänzungen. **Sie sind also in Kenntnis der bisherigen 22 Fälle entstan
 „Hohes Risiko“ bleibt unverändert bei zwei oder mehr roten Bereichen; die Fehlalarm-Definition bleibt gleich.
 
 **Strengere Belegprüfung:** Ein Zitat muss mindestens 15 Zeichen lang sein. Bei Zahlen muss das Zitat eine Zahl
-enthalten; steht der Wert nicht selbst im Zitat, muss die Anmerkung die Rechnung erklären. Sonst zählt der Fakt nicht.
+enthalten (als Ziffer oder ausgeschrieben, etwa „zwölf Prozent“); steht der Wert nicht selbst im Zitat, muss die
+Anmerkung die Rechnung erklären. Sonst zählt der Fakt nicht.
+
+**Runde 4 (festgelegt vor der Analyse):** 7 Krisenfälle (Praktiker 2012, IVG Immobilien 2012, Loewe 2012,
+Centrosolar 2012, Vapiano 2018, Q-Cells 2010, Paion 2021) und 2 Vergleichsfirmen (ATOSS Software 2023 sowie
+Stabilus GJ 2022/23, der eigentlich geplante Jahrgang; der versehentlich ausgewertete Bericht 2023/24 entfällt).
+Damit umfasst der Backtest am Ende 30 Berichte: 20 Krisenfälle und 10 Vergleichsfirmen. Bei Q-Cells und Paion liegen
+zwischen Bericht und Insolvenz mehr als 12 Monate; das wird offen ausgewiesen.
 
 Begründung der Auswahl: Negatives Eigenkapital, Verluste, die das Eigenkapital aufzehren, eine dünne Eigenkapitaldecke
 und ein negativer operativer Cashflow sind Standard-Warnsignale der Kreditanalyse. Sie gelten unabhängig von

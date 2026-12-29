@@ -193,8 +193,30 @@ def fakten_anleitung(bereich: str) -> str:
 MINDESTLAENGE_ZITAT = 15
 
 
+# Ausgeschriebene Zahlen wie „rund zwölf Prozent“ (Deutsch und Englisch; „ein“/„one“ fehlen bewusst, weil sie meist Artikel sind)
+ZAHLWOERTER = {
+    "eins": 1, "zwei": 2, "drei": 3, "vier": 4, "fünf": 5, "sechs": 6, "sieben": 7,
+    "acht": 8, "neun": 9, "zehn": 10, "elf": 11, "zwölf": 12, "dreizehn": 13, "vierzehn": 14,
+    "fünfzehn": 15, "sechzehn": 16, "siebzehn": 17, "achtzehn": 18, "neunzehn": 19, "zwanzig": 20,
+    "dreißig": 30, "vierzig": 40, "fünfzig": 50, "sechzig": 60, "siebzig": 70, "achtzig": 80,
+    "neunzig": 90, "hundert": 100,
+    "two": 2, "three": 3, "four": 4, "five": 5, "six": 6, "seven": 7, "eight": 8,
+    "nine": 9, "ten": 10, "eleven": 11, "twelve": 12, "thirteen": 13, "fourteen": 14,
+    "fifteen": 15, "sixteen": 16, "seventeen": 17, "eighteen": 18, "nineteen": 19, "twenty": 20,
+    "thirty": 30, "forty": 40, "fifty": 50, "sixty": 60, "seventy": 70, "eighty": 80,
+    "ninety": 90, "hundred": 100,
+}
+
+
+def _zahlwoerter(text: str) -> list[float]:
+    """Ausgeschriebene Zahlen im Text als Werte (nur ganze Wörter)."""
+    return [float(ZAHLWOERTER[w]) for w in re.findall(r"[a-zäöüß]+", text.lower()) if w in ZAHLWOERTER]
+
+
 def _zahl_im_text(wert: float, text: str) -> bool:
-    """Steht der Wert (z. B. 38, 38,0 oder 38.0) im Text?"""
+    """Steht der Wert (z. B. 38, 38,0, 38.0 oder „zwölf“) im Text?"""
+    if any(abs(w - wert) < 0.051 for w in _zahlwoerter(text)):
+        return True
     ziffern = re.findall(r"\d+(?:[.,]\d+)?", text)
     for z in ziffern:
         try:
@@ -208,13 +230,13 @@ def _zahl_im_text(wert: float, text: str) -> bool:
 def beleg_ausreichend(fakt: dict, ist_zahl: bool) -> bool:
     """Regelwerk v2: strengere Belegprüfung zusätzlich zum wörtlichen Zitat.
     - Das Zitat muss mindestens 15 Zeichen lang sein (kein „ja“ oder Einzelwort).
-    - Bei Zahlen muss das Zitat eine Zahl enthalten. Steht der Wert nicht selbst im Zitat,
+    - Bei Zahlen muss das Zitat eine Zahl enthalten (Ziffern oder ausgeschrieben). Steht der Wert nicht selbst im Zitat,
       muss die Anmerkung erklären, wie er berechnet wurde."""
     zitat = " ".join(fakt.get("zitat", "").split())
     if len(zitat) < MINDESTLAENGE_ZITAT:
         return False
     if ist_zahl:
-        if not re.search(r"\d", zitat):
+        if not re.search(r"\d", zitat) and not _zahlwoerter(zitat):
             return False
         if not _zahl_im_text(float(fakt["wert"]), zitat) and not fakt.get("anmerkung", "").strip():
             return False

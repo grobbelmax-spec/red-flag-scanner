@@ -138,6 +138,13 @@ def test_zahl_braucht_zahl_im_zitat():
     assert beleg_ausreichend({"wert": 12.7, "zitat": "Die Eigenkapitalquote beträgt 12,7 %", "anmerkung": ""}, True)
 
 
+def test_ausgeschriebene_zahl_zaehlt():
+    f = {"wert": 12, "zitat": "Kein Kunde trägt mehr als rund zwölf Prozent bei", "anmerkung": ""}
+    assert beleg_ausreichend(f, True)
+    # „einer“ ist kein Zahlwort: ohne Ziffer oder Zahlwort zählt das Zitat nicht
+    assert not beleg_ausreichend({"wert": 12, "zitat": "Kein Kunde trägt einen großen Anteil bei", "anmerkung": ""}, True)
+
+
 def test_gerechnete_zahl_braucht_anmerkung():
     f = {"wert": 9.6, "zitat": "Development costs of EUR 174 m", "anmerkung": ""}
     assert not beleg_ausreichend(f, True)
