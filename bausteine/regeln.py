@@ -10,10 +10,15 @@ Vorteile:
 - Ein Fakt zählt nur, wenn sein Zitat auf der genannten Seite bestätigt ist.
 - Die Regeln stehen an einer Stelle und lassen sich ändern, ohne neu zu bewerten.
 
-Die Schwellen entsprechen backtest/bewertungsregeln.md.
+Die Schwellen entsprechen backtest/bewertungsregeln.md (Version 1 und Ergänzungen der Version 2).
 """
 
+import re
+
 from bausteine.ki_analyse import zitat_pruefen
+
+# Version des Regelwerks (v1: vorab festgelegt vor dem Backtest; v2: Ergänzungen nach Runde 3, siehe backtest/bewertungsregeln.md)
+REGELWERK_VERSION = 2
 
 # Fakten je Prüfbereich: (Name, Typ, Frage an das Modell)
 # Typ "ja_nein": wert true/false. Typ "zahl": wert Zahl oder null (nicht angegeben).
@@ -31,6 +36,11 @@ FAKTEN = {
          "Hängt die Fortführungsprognose laut Bericht ausdrücklich an Planannahmen?"),
         ("liquiditaet_unter_12_monaten", "ja_nein",
          "Reicht die Liquidität beim aktuellen Mittelabfluss rechnerisch weniger als 12 Monate?"),
+        # Regelwerk v2: klassische Bilanz-Warnsignale aus der Kreditanalyse
+        ("eigenkapital_negativ", "ja_nein", "Ist das Konzern-Eigenkapital zum Stichtag negativ?"),
+        ("verlust_prozent_eigenkapital", "zahl",
+         "Jahresfehlbetrag (Konzern) in Prozent des Eigenkapitals zu Beginn des Jahres; null bei Gewinn "
+         "oder wenn nicht berechenbar."),
     ],
     "finanzierung": [
         ("covenant_ereignis", "ja_nein",
@@ -47,6 +57,10 @@ FAKTEN = {
          "Wird der Spielraum zu Covenants als knapp beschrieben?"),
         ("abhaengig_von_kapitalmassnahmen", "ja_nein",
          "Hängt die Finanzierung laut Bericht an Kapitalmaßnahmen oder Verkäufen von Unternehmensteilen?"),
+        # Regelwerk v2
+        ("eigenkapitalquote", "zahl", "Eigenkapitalquote des Konzerns zum Stichtag in Prozent; null, wenn nicht angegeben."),
+        ("operativer_cashflow_negativ", "ja_nein",
+         "Ist der Cashflow aus laufender Geschäftstätigkeit im Berichtsjahr negativ?"),
     ],
     "abhaengigkeiten": [
         ("groesster_kunde_prozent", "zahl", "Umsatzanteil des größten Kunden in Prozent; null, wenn nicht angegeben."),
@@ -95,6 +109,12 @@ REGELN = [
      lambda b: b.ja("bestandsgefaehrdung_moeglich")),
     ("fortbestand", "gelb", "Fortführung hängt an Planannahmen", lambda b: b.ja("fortfuehrung_an_planannahmen")),
     ("fortbestand", "gelb", "Liquidität reicht weniger als 12 Monate", lambda b: b.ja("liquiditaet_unter_12_monaten")),
+    # Regelwerk v2
+    ("fortbestand", "rot", "Eigenkapital negativ", lambda b: b.ja("eigenkapital_negativ")),
+    ("fortbestand", "rot", "Jahresverlust über 50 % des Eigenkapitals",
+     lambda b: (b.zahl("verlust_prozent_eigenkapital") or 0) > 50),
+    ("fortbestand", "gelb", "Jahresverlust 25–50 % des Eigenkapitals",
+     lambda b: 25 < (b.zahl("verlust_prozent_eigenkapital") or 0) <= 50),
 
     ("finanzierung", "rot", "Covenant-Bruch, Waiver oder Covenant-Aussetzung", lambda b: b.ja("covenant_ereignis")),
     ("finanzierung", "rot", "Wesentliche Fälligkeit in ≤ 24 Monaten ohne gesicherte Refinanzierung",
@@ -108,6 +128,11 @@ REGELN = [
     ("finanzierung", "gelb", "Covenant-Spielraum knapp", lambda b: b.ja("covenant_spielraum_knapp")),
     ("finanzierung", "gelb", "Finanzierung hängt an Kapitalmaßnahmen oder Verkäufen",
      lambda b: b.ja("abhaengig_von_kapitalmassnahmen")),
+    # Regelwerk v2 (nicht für Banken, Leasing, Versicherungen)
+    ("finanzierung", "gelb", "Eigenkapitalquote unter 15 %",
+     lambda b: not b.ja("finanzdienstleister") and b.zahl("eigenkapitalquote") is not None
+     and b.zahl("eigenkapitalquote") < 15),
+    ("finanzierung", "gelb", "Operativer Cashflow negativ", lambda b: b.ja("operativer_cashflow_negativ")),
 
     ("abhaengigkeiten", "rot", "Ein Kunde ≥ 20 % des Umsatzes", lambda b: (b.zahl("groesster_kunde_prozent") or 0) >= 20),
     ("abhaengigkeiten", "rot", "Größte Kunden zusammen ≥ 50 % des Umsatzes",
@@ -165,6 +190,37 @@ def fakten_anleitung(bereich: str) -> str:
             "\"anmerkung\" erklären). Bei false oder null: seite null und zitat leer.\n" + "\n".join(zeilen))
 
 
+MINDESTLAENGE_ZITAT = 15
+
+
+def _zahl_im_text(wert: float, text: str) -> bool:
+    """Steht der Wert (z. B. 38, 38,0 oder 38.0) im Text?"""
+    ziffern = re.findall(r"\d+(?:[.,]\d+)?", text)
+    for z in ziffern:
+        try:
+            if abs(float(z.replace(",", ".")) - wert) < 0.051:
+                return True
+        except ValueError:
+            pass
+    return False
+
+
+def beleg_ausreichend(fakt: dict, ist_zahl: bool) -> bool:
+    """Regelwerk v2: strengere Belegprüfung zusätzlich zum wörtlichen Zitat.
+    - Das Zitat muss mindestens 15 Zeichen lang sein (kein „ja“ oder Einzelwort).
+    - Bei Zahlen muss das Zitat eine Zahl enthalten. Steht der Wert nicht selbst im Zitat,
+      muss die Anmerkung erklären, wie er berechnet wurde."""
+    zitat = " ".join(fakt.get("zitat", "").split())
+    if len(zitat) < MINDESTLAENGE_ZITAT:
+        return False
+    if ist_zahl:
+        if not re.search(r"\d", zitat):
+            return False
+        if not _zahl_im_text(float(fakt["wert"]), zitat) and not fakt.get("anmerkung", "").strip():
+            return False
+    return True
+
+
 class _Belege:
     """Hilfsobjekt für die Regeln: liefert nur belegte Fakten."""
 
@@ -176,7 +232,8 @@ class _Belege:
         f = self.fakten.get(name)
         if not f or f["wert"] in (False, None):
             return False
-        ok = f["seite"] is not None and zitat_pruefen(self.seiten, f["seite"], f["zitat"])
+        ok = (f["seite"] is not None and zitat_pruefen(self.seiten, f["seite"], f["zitat"])
+              and beleg_ausreichend(f, ist_zahl=not isinstance(f["wert"], bool)))
         f["zitat_geprueft"] = ok
         if not ok and name not in self.unbelegt:
             self.unbelegt.append(name)

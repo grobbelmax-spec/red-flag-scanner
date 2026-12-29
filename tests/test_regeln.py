@@ -16,7 +16,8 @@ def ampeln(*werte):
 @pytest.mark.parametrize("werte, erwartet", [
     (("rot", "rot", "gruen"), "rot"),        # ab 2 roten Bereichen: Hohes Risiko
     (("rot", "gelb", "gelb"), "gelb"),       # genau 1 roter Bereich: Erhöhtes Risiko
-    (("gelb", "gelb", "gelb"), "gruen"),     # gelb allein löst kein Urteil aus
+    (("gelb", "gelb", "gruen"), "gruen"),    # zwei gelbe Bereiche lösen kein Urteil aus
+    (("gelb", "gelb", "gelb"), "gelb"),      # Regelwerk v2: ab drei gelben Bereichen Erhöhtes Risiko
 ])
 def test_gesamturteil(werte, erwartet):
     assert gesamturteil(ampeln(*werte))[0] == erwartet

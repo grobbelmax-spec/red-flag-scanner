@@ -132,10 +132,14 @@ def _inhaltsfolie(praes, titel, untertitel, firma, jahr, nummer):
 def gesamturteil(ergebnisse: dict) -> tuple[str, str]:
     """Feste Regel statt Bauchgefühl: wie viele Kategorien sind rot?"""
     rot = sum(1 for e in ergebnisse.values() if e["ampel"] == "rot")
+    gelb = sum(1 for e in ergebnisse.values() if e["ampel"] == "gelb")
     if rot >= 2:
         return "rot", "Hohes Risiko: Vor jedem weiteren Prozessschritt ist eine vertiefte Due Diligence nötig."
     if rot == 1:
         return "gelb", "Erhöhtes Risiko: Die rote Kategorie gezielt vertieft prüfen."
+    # Regelwerk v2: Häufung – drei oder mehr gelbe Bereiche zählen wie ein roter
+    if gelb >= 3:
+        return "gelb", "Erhöhtes Risiko: Gelbe Warnsignale in mehreren Bereichen; gezielt vertieft prüfen."
     return "gruen", "Keine wesentlichen Red Flags im öffentlichen Bericht. Übliche Due Diligence genügt."
 
 
