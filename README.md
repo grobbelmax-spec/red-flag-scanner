@@ -2,6 +2,8 @@
 
 [![Tests](https://github.com/grobbelmax-spec/red-flag-scanner/actions/workflows/tests.yml/badge.svg)](https://github.com/grobbelmax-spec/red-flag-scanner/actions/workflows/tests.yml)
 
+> **Auf einen Blick (30 Sekunden):** [Projektseite mit allen Ergebnissen](https://grobbelmax-spec.github.io/red-flag-scanner/) · [English](https://grobbelmax-spec.github.io/red-flag-scanner/?lang=en)
+
 **KI-gestütztes Outside-in-Screening auf Due-Diligence-Warnsignale.** Der Scanner liest einen Geschäftsbericht,
 prüft ihn nach einem festen Prüfkatalog (Fortbestand, Finanzierung/Covenants, Abhängigkeiten, Rechtliches,
 Bilanzqualität) und erstellt einen Foliensatz im Stil eines Red-Flag-Reports. Jeder Fund ist mit Seitenzahl und
@@ -94,7 +96,7 @@ festgelegt und committet: [backtest/bewertungsregeln.md](backtest/bewertungsrege
 | `bausteine/kosten.py` | Kostenschätzung vor jedem API-Lauf |
 | `bausteine/bericht.py`, `bausteine/folien.py` | Onepager, Sammeltabelle und Foliensatz |
 | `bausteine/auswertung.py`, `auswerten.py` | Abgleich mit manueller Prüfung und Backtest |
-| `tests/` | 52 Tests für Regelwerk, Zitatprüfung, QoE-Rechnung, Gesamturteil, Vorfilter und Schemaprüfung |
+| `tests/` | 62 Tests für Regelwerk, Zitatprüfung, QoE-Rechnung, Gesamturteil, Vorfilter und Schemaprüfung |
 
 ## Installation
 
